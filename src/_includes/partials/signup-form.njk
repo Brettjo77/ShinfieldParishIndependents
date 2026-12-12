@@ -1,4 +1,5 @@
-{%- set consentText = "I agree to Shinfield Parish Independents keeping these details and contacting me about the campaign. I can ask for them to be deleted at any time. Read the privacy notice." -%}
+{#- consentText is both the visible label of the consent box and the wording recorded with each sign-up. Change it here only, so the two always match. -#}
+{%- set consentText = "I agree to Shinfield Parish Independents keeping my details and contacting me about the campaign" -%}
 {%- set connected = not (site.form.action | isPh) -%}
 {%- set recorded = site.form.action | phAttr -%}
 {%- if not connected and not build.isProduction %}
@@ -13,55 +14,54 @@
 <input type="hidden" name="consent_text" value="{{ consentText }}">
 <input type="hidden" name="{{ site.form.redirectField }}" value="{{ site.url }}/thank-you/">
 <div class="field" id="field-name">
-<label for="name">Your name (required)</label>
+<label for="name">Full name</label>
 <p class="field-error" id="name-error" hidden></p>
 <input id="name" name="name" type="text" autocomplete="name" required>
 </div>
 <div class="field" id="field-email">
-<label for="email">Email (required)</label>
+<label for="email">Email address</label>
 <p class="field-error" id="email-error" hidden></p>
 <input id="email" name="email" type="email" autocomplete="email" spellcheck="false" required>
 </div>
 <div class="field" id="field-ward">
-<label for="ward">Where you live (optional)</label>
-{%- if not site.wardsConfirmed %}
-<p class="field-hint" id="ward-hint">Ward names for 2027 to be confirmed.</p>
-{%- endif %}
-<select id="ward" name="ward"{% if not site.wardsConfirmed %} aria-describedby="ward-hint"{% endif %}>
-<option value="">Choose your ward</option>
+<fieldset class="checks" id="ward-group" aria-describedby="ward-hint">
+<legend>Which ward do you live in? (optional)</legend>
+<p class="field-hint" id="ward-hint">This helps us put you in touch with people near you.{% if not site.wardsConfirmed %} Ward names for 2027 are still to be confirmed.{% endif %}</p>
 {%- for ward in site.wards %}
-<option>{{ ward }}</option>
+<div class="check"><input type="radio" id="{% if loop.first %}ward{% else %}ward-{{ loop.index }}{% endif %}" name="ward" value="{{ ward }}"><label for="{% if loop.first %}ward{% else %}ward-{{ loop.index }}{% endif %}">{{ ward }}</label></div>
 {%- endfor %}
-<option>Not sure</option>
-<option>Outside the parish</option>
-</select>
+<div class="check"><input type="radio" id="ward-not-sure" name="ward" value="Not sure"><label for="ward-not-sure">I'm not sure</label></div>
+<div class="check"><input type="radio" id="ward-outside" name="ward" value="Outside the parish"><label for="ward-outside">I live outside the parish</label></div>
+</fieldset>
 </div>
 <div class="field" id="field-help">
-<fieldset class="checks" id="help">
-<legend>I'd like to (required, choose at least one)</legend>
+<fieldset class="checks" id="help" aria-describedby="help-hint">
+<legend>How would you like to help?</legend>
+<p class="field-hint" id="help-hint">Select all that apply.</p>
 <p class="field-error" id="help-error" hidden></p>
+<div class="check"><input type="checkbox" id="help-candidate" name="help" value="Find out about standing as a candidate" data-role="candidate"><label for="help-candidate">Find out about standing as a candidate</label></div>
 <div class="check"><input type="checkbox" id="help-join" name="help" value="Join as a supporter and hear about meetings" data-role="join"><label for="help-join">Join as a supporter and hear about meetings</label></div>
-<div class="check"><input type="checkbox" id="help-candidate" name="help" value="Think about standing as a candidate" data-role="candidate"><label for="help-candidate">Think about standing as a candidate</label></div>
 <div class="check"><input type="checkbox" id="help-advocate" name="help" value="Be an advocate and spread the word" data-role="advocate"><label for="help-advocate">Be an advocate and spread the word</label></div>
 <div class="check"><input type="checkbox" id="help-candidate-area" name="help" value="Help a candidate in my area"><label for="help-candidate-area">Help a candidate in my area</label></div>
 <div class="check"><input type="checkbox" id="help-leaflets" name="help" value="Deliver leaflets on my street"><label for="help-leaflets">Deliver leaflets on my street</label></div>
 <div class="check"><input type="checkbox" id="help-poster" name="help" value="Display a window poster at election time"><label for="help-poster">Display a window poster at election time</label></div>
-<div class="check"><input type="checkbox" id="help-steering" name="help" value="Join the steering group"><label for="help-steering">Join the steering group</label></div>
+<div class="check"><input type="checkbox" id="help-steering" name="help" value="Join the steering group" data-role="steering"><label for="help-steering">Join the steering group</label></div>
 <div class="check"><input type="checkbox" id="help-suggest" name="help" value="Suggest someone who would make a good councillor"><label for="help-suggest">Suggest someone who would make a good councillor</label></div>
 </fieldset>
 </div>
 <div class="field" id="field-message">
-<label for="message">Anything else? (optional)</label>
-<p class="field-hint" id="message-hint">Up to 500 characters.</p>
+<label for="message">Anything else you'd like to tell us? (optional)</label>
+<p class="field-hint" id="message-hint">For example, skills you could bring, or someone you think would make a good councillor. You can enter up to 500 characters.</p>
 <textarea id="message" name="message" rows="5" maxlength="500" aria-describedby="message-hint"></textarea>
 </div>
 <div class="field" id="field-consent">
+<p class="field-hint" id="consent-hint">We'll only use your details to contact you about the Shinfield Parish Independents campaign. Signing up shows you support a political group, so we need your clear agreement. You can ask us to delete your details at any time. <a href="/privacy/">Read our privacy notice</a>.</p>
 <p class="field-error" id="consent-error" hidden></p>
-<div class="check check-consent"><input type="checkbox" id="consent" name="consent" value="yes" required><label for="consent">I agree to Shinfield Parish Independents keeping these details and contacting me about the campaign. I can ask for them to be deleted at any time. Read the <a href="/privacy/">privacy notice</a>. (required)</label></div>
+<div class="check check-consent"><input type="checkbox" id="consent" name="consent" value="yes" required aria-describedby="consent-hint"><label for="consent">{{ consentText }}</label></div>
 </div>
 <div class="hp" aria-hidden="true">
 <label for="hp-field">Leave this empty</label>
 <input type="text" id="hp-field" name="{{ site.form.honeypotName }}" tabindex="-1" autocomplete="off">
 </div>
-<button class="btn" type="submit">Send</button>
+<button class="btn" type="submit">Send my details</button>
 </form>

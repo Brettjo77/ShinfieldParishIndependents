@@ -8,24 +8,19 @@ Do the steps **in this order**. GitHub warns that pointing DNS at Pages before t
 
 A production build stops until these have real values. The build log lists anything still missing.
 
-- [ ] **Imprint:** promoter name and address (`imprint` in `src/_data/site.json`). Check the wording against the Electoral Commission's current digital imprint guidance.
+- [ ] **Imprint:** promoter name and address (`imprint` in `src/_data/site.json`). Check the wording against the Electoral Commission's current digital imprint guidance. Use a correspondence address rather than a home address if you can.
 - [ ] **Correspondence address** (`postalAddress`).
 - [ ] **Sign-up form service:** create the account yourself (the spec suggests Formspree for the form, with a UK GDPR data processing agreement), then set `form.action`, `form.provider` and `form.dataLocation`. In the service, set the redirect after submit to `https://shinfieldparishindependents.co.uk/thank-you/` and the spam/honeypot field to `_gotcha`.
 - [ ] **Privacy notice:** read `/privacy/`, set `privacy.controller` and `privacy.retainUntil`, then delete the `reviewStatus` line at the top of `src/privacy.md`.
 - [ ] **Electoral Commission guidance link** for parish candidates (`links.ecCandidateGuidance`).
-- [ ] **Goals on the community pitch:** confirm the status wording in `src/_data/achievements.json`.
+- [ ] **Community pitch goals:** confirm the status wording in `src/_data/achievements.json`.
 - [ ] Re-check every item in `achievements.json` against its source, and the precept and Band D figures (`figures`, with today's date in `lastChecked`).
-- [ ] Optional (hidden until set): `surveyUrl` and `surveyProvider`, `facebook`, `wardCount`.
+- [ ] Optional (hidden until set): `surveyUrl` and `surveyProvider`, `facebook`.
 - [ ] Set up the mailbox contact@shinfieldparishindependents.co.uk (for example with GoDaddy or Microsoft 365 email on the new domain), and check it receives mail. The site already shows this address.
 
-## 0. Rename the repository (agreed 4 December 2026)
+## 0. Rename the repository: done
 
-Do this before turning on Pages, because the github.io test address uses the repository name.
-
-1. Open https://github.com/Brettjo77/ShinfieldParishFirst → **Settings** (top right of the repository) → **General**.
-2. Under **Repository name**, type `ShinfieldParishIndependents` → **Rename**.
-
-GitHub redirects the old address and old git links to the new name, so nothing breaks. Pull request #1 and its history move with it. If you pick a different name, use it wherever `ShinfieldParishIndependents` appears below.
+The repository is now `Brettjo77/ShinfieldParishIndependents`. GitHub redirects the old address and old git links to the new name.
 
 ## 1. Turn on GitHub Pages and test on the github.io address
 

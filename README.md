@@ -4,7 +4,7 @@ The website for **Shinfield Parish Independents**: independent residents standin
 
 It has two jobs: explain what Shinfield Parish Independents is and why it exists, and recruit candidates and advocates.
 
-The full specification is in [`docs/brief/SPF-WEBSITE-SPEC.md`](docs/brief/SPF-WEBSITE-SPEC.md).
+The original specification is in [`docs/brief/SPF-WEBSITE-SPEC.md`](docs/brief/SPF-WEBSITE-SPEC.md) (written before the rename from Shinfield Parish First; it is an older copy, and the current settings and steps are in this repository).
 
 ## For non-developers
 
@@ -16,7 +16,7 @@ The full specification is in [`docs/brief/SPF-WEBSITE-SPEC.md`](docs/brief/SPF-W
 
 The site is built with [Eleventy](https://www.11ty.dev/) into plain HTML pages. GitHub Actions builds, tests and publishes it to GitHub Pages whenever something is merged into `main`, and again every morning at 05:00 UTC so date-based content (the launch meeting notice, the polling day timeline) stays current.
 
-There is no database and no server. The site sets no cookies and loads nothing from other websites: fonts, images and scripts are all served from the site itself.
+There is no database and no server. The site sets no cookies and loads nothing from other websites (unless GoatCounter visit counting is turned on in `site.json`): fonts, images and scripts are all served from the site itself.
 
 ### Safety catches
 
@@ -39,7 +39,7 @@ npm run build                   # production build (fails while placeholders rem
 
 ## What the checks cover
 
-`npm test` runs: HTML validation (html-validate), internal link and anchor checks, imprint and disclaimer on every page, title/description/canonical checks, the colour contrast of every text and border pair in the tokens file, a no-tracking check (no third-party requests, no cookies), the sign-up form rules (unticked consent, labels, privacy link, honeypot), a check that internal material never appears, page weight, and Playwright browser tests: axe accessibility checks on every page at 360px and 1280px, no sideways scrolling at 320px, the skip link, the menu button with and without JavaScript, `?role=advocate` pre-ticking, and the form error summary.
+`npm test` runs: HTML validation (html-validate), internal link and anchor checks, imprint and disclaimer on every page, title/description/canonical checks, the colour contrast of every text and border pair in the tokens file, a no-tracking check (no third-party requests, no cookies), the sign-up form rules (unticked consent, labels, privacy link, honeypot), a check that internal material never appears, page weight, and Playwright browser tests: axe accessibility checks on every page at 360px and 1280px, no sideways scrolling at 320px, the skip link, the menu button with and without JavaScript, `?role=` pre-ticking, and the form error summary.
 
 Pull requests also run Lighthouse (mobile) on the Home, What a councillor does and Stand with us pages.
 
@@ -60,7 +60,7 @@ Lighthouse CI (`@lhci/cli`) runs in the pull request workflow only, with `npx`, 
 
 ```
 src/_data/site.json         all settings and placeholders
-src/_data/achievements.json Brett's council record, item by item, with status and source
+src/_data/achievements.json council decisions Brett worked on, item by item, with his recorded role, status and source
 src/_data/people.json       steering group (nobody is shown without "consent": true)
 src/*.md                    one file per page
 src/_includes/              page layout and shared pieces (header, footer, imprint, form, ballot)

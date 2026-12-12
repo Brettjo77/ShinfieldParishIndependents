@@ -27,7 +27,7 @@
   var form = document.querySelector("form[data-validate]");
   if (!form) return;
 
-  // ?role=advocate or ?role=candidate pre-ticks the matching box.
+  // ?role=candidate, join, advocate or steering pre-ticks the matching box.
   var role = new URLSearchParams(window.location.search).get("role");
   if (role) {
     var box = form.querySelector('input[data-role="' + role.replace(/[^a-z]/g, "") + '"]');
@@ -39,10 +39,12 @@
   var emailOk = function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); };
 
   var checks = [
-    { id: "name", field: "field-name", target: "name", test: function () { return form.name.value.trim() !== ""; }, msg: "Enter your name" },
-    { id: "email", field: "field-email", target: "email", test: function () { return emailOk(form.email.value.trim()); }, msg: "Enter an email address like name@example.com" },
-    { id: "help", field: "field-help", target: "help-join", test: function () { return form.querySelectorAll('input[name="help"]:checked').length > 0; }, msg: "Choose at least one way you'd like to help" },
-    { id: "consent", field: "field-consent", target: "consent", test: function () { return form.consent.checked; }, msg: "Tick the box to agree to us keeping your details" }
+    { id: "name", field: "field-name", target: "name", test: function () { return form.name.value.trim() !== ""; }, msg: "Enter your full name" },
+    // Email has two messages: one when it is empty, one when it is in the wrong format.
+    { id: "email", field: "field-email", target: "email", test: function () { return form.email.value.trim() !== ""; }, msg: "Enter your email address",
+      test2: function () { return emailOk(form.email.value.trim()); }, msg2: "Enter an email address in the correct format, like name@example.com" },
+    { id: "help", field: "field-help", target: "help-candidate", test: function () { return form.querySelectorAll('input[name="help"]:checked').length > 0; }, msg: "Select at least one way you'd like to help" },
+    { id: "consent", field: "field-consent", target: "consent", test: function () { return form.consent.checked; }, msg: "Select the box to agree to us keeping your details" }
   ];
 
   var describe = function (el, errorId, on) {
@@ -56,11 +58,16 @@
     var errors = [];
     checks.forEach(function (c) {
       var ok = c.test();
+      c.text = c.msg;
+      if (ok && c.test2) {
+        ok = c.test2();
+        c.text = c.msg2;
+      }
       var error = document.getElementById(c.id + "-error");
       var wrap = document.getElementById(c.field);
       var describedEl = document.getElementById(c.id === "help" ? "help" : c.target);
       error.hidden = ok;
-      error.textContent = ok ? "" : "Error: " + c.msg;
+      error.textContent = ok ? "" : "Error: " + c.text;
       wrap.classList.toggle("field-has-error", !ok);
       describe(describedEl, c.id + "-error", !ok);
       if (c.id !== "help") {
@@ -76,7 +83,7 @@
         var li = document.createElement("li");
         var a = document.createElement("a");
         a.href = "#" + c.target;
-        a.textContent = c.msg;
+        a.textContent = c.text;
         a.addEventListener("click", function (ev) {
           ev.preventDefault();
           document.getElementById(c.target).focus();

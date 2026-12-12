@@ -39,9 +39,9 @@
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
 {%- if build.env == "preview" %}
-<div class="preview-banner" role="note"><div class="wrap">Preview, not the live site. Yellow highlights are placeholders still to be filled in.</div></div>
+<div class="preview-banner" role="note"><div class="wrap">Preview, not the live site. Highlighted text in [[double brackets]] is a placeholder still to be filled in.</div></div>
 {%- elif build.env == "development" %}
-<div class="preview-banner" role="note"><div class="wrap">Development build. Yellow highlights are placeholders still to be filled in.</div></div>
+<div class="preview-banner" role="note"><div class="wrap">Development build. Highlighted text in [[double brackets]] is a placeholder still to be filled in.</div></div>
 {%- endif %}
 {% include "partials/header.njk" %}
 <main id="main" tabindex="-1">
