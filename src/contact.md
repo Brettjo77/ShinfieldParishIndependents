@@ -3,11 +3,11 @@ layout: layouts/base.njk
 title: "Contact · Shinfield Parish Independents"
 description: "Get in touch with Shinfield Parish Independents about the May 2027 parish council election, the parish council or getting involved. Email, Facebook or post."
 permalink: /contact/
-cta: advocate
+cta: stand
 ---
 <section class="section">
 <div class="wrap prose">
-<p class="eyebrow">Contact</p>
+<p class="eyebrow">Contact Shinfield Parish Independents</p>
 <h1>Get in touch</h1>
 
 Ask us anything about the election, the parish council or how to get involved. We'll give you a straight answer.
@@ -22,6 +22,6 @@ Ask us anything about the election, the parish council or how to get involved. W
 <li><strong>Post:</strong> {{ site.postalAddress | ph | safe }}</li>
 </ul>
 
-<p>Looking for Shinfield Parish Council itself? It has <a href="{{ site.links.parishCouncil }}">its own website</a> and office at the School Green Centre. We are a separate group.</p>
+<p>Need Shinfield Parish Council itself, for example to report a problem? Go to the <a href="{{ site.links.parishCouncil }}">Shinfield Parish Council website</a>. We are not the parish council and we can't act on its behalf.</p>
 </div>
 </section>

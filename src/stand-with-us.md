@@ -1,21 +1,21 @@
 ---
 layout: layouts/base.njk
 title: "Stand with us · Shinfield Parish Independents"
-description: "Stand for Shinfield Parish Council in May 2027 or back us as an advocate. Who can stand, the road to polling day, and how to put your name forward."
+description: "Stand as an independent for Shinfield Parish Council on 6 May 2027, or back us as an advocate. Who can stand, what it involves and how to put your name forward."
 permalink: /stand-with-us/
 ---
 <section class="section">
 <div class="wrap prose">
-<p class="eyebrow">Stand with us</p>
+<p class="eyebrow">Parish council election, {{ site.electionDateText }}</p>
 <h1>Stand with us</h1>
 
-There are three ways in: join us as a supporter, put yourself forward for a seat, or help as an advocate. Whichever you choose, we won't ask about your party politics. All we ask is that you put the parish first.
+There are 4 ways to help: join as a supporter, stand for a seat, back us as an advocate, or help run the group. Supporters and advocates don't need to tell us how they vote. Candidates sign a pledge that they are not members of any national party. Parish before party.
 
 <nav class="on-page" aria-label="On this page">
 <ul>
 <li><a href="/stand-with-us/?role=join#signup">Join as a supporter</a></li>
 <li><a href="#stand">Stand for a seat</a></li>
-<li><a href="#support">What we give you</a></li>
+<li><a href="#support">How we'll help you</a></li>
 <li><a href="#advocate">Be an advocate</a></li>
 <li><a href="#help-run">Help run the group</a></li>
 <li><a href="#signup">Put your name forward</a></li>
@@ -28,28 +28,37 @@ There are three ways in: join us as a supporter, put yourself forward for a seat
 <div class="wrap prose">
 <h2 id="stand">Could you be a parish councillor?</h2>
 
-You don't need experience. You need to care about the parish and be willing to give {{ site.timeCommitment }}.{% include "partials/contact-by.njk" %}
+Independents on Shinfield Parish Council have helped get real things moving: a 58-year lease for High Copse, a padel plan that 94% of 307 residents backed, and a cycling and BMX area at the Manor. We want that work to carry on, on a council that isn't run by one party. Having some councillors from parties is fine.
 
-We want a real cross-section of the parish: different ages, backgrounds, jobs and skills, from every ward, so that everyone brings something new. If you've run a club, a business, a budget or a busy household, you've got something to offer.
+Parish councillors decide how the parish precept (the parish's share of council tax) is spent. That covers things like sports pitches, play areas, open spaces, community halls, allotments and grants to local clubs and groups. The council also comments on planning applications, but Wokingham Borough Council makes the planning decisions. [Find out what a parish councillor does](/what-a-councillor-does/).
+
+You don't need experience. You need to care about the parish and be willing to give {{ site.timeCommitment }}. That's mostly weekday evening meetings, reading papers and talking to residents. If you've run a club, a business, a budget or a busy household, you already have the skills to help.{% include "partials/contact-by.njk" %}
 
 ## Who can stand
 
-You must be 18 or over on nomination day, a British, Irish or qualifying Commonwealth citizen or an eligible EU citizen, and meet at least one of these:
+From May 2027 the council has {{ site.seats }} seats in 5 wards: Shinfield Village 6, Spencers Wood and Three Mile Cross 5, Shinfield North 3, Grazeley 2 and Spencers Wood South 2.
+
+To stand, you must:
+
+- be 18 or over on the day you are nominated
+- be a British, Irish or qualifying Commonwealth citizen, or an EU citizen who is allowed to stand
+
+You must also meet at least 1 of these:
 
 - You are on the electoral register for the parish
 - You have lived in the parish, or within 3 miles (4.8km) of it, for the last 12 months
 - Your main place of work has been in the parish for the last 12 months
 - You have owned or rented land or premises in the parish for the last 12 months
 
-Some people are disqualified, for example employees of the parish council. We'll go through the full rules with you. {% if site.links.ecCandidateGuidance | isPh %}<span class="link-pending">Electoral Commission guidance for parish candidates {{ site.links.ecCandidateGuidance | ph | safe }}</span>{% else %}<a href="{{ site.links.ecCandidateGuidance }}">Electoral Commission guidance for parish candidates</a>{% endif %}
+Some people can't stand, for example people who work for the parish council. We'll go through the full rules with you. {% if site.links.ecCandidateGuidance | isPh %}<span class="link-pending">Electoral Commission guidance for parish candidates {{ site.links.ecCandidateGuidance | ph | safe }}</span>{% else %}<a href="{{ site.links.ecCandidateGuidance }}">Electoral Commission guidance for parish candidates</a>{% endif %}
 
 ## The road to 6 May
 
 <ol class="timeline">
 <li><strong>January 2027.</strong> Launch meeting, steering group formed, candidates start coming forward</li>
-<li><strong>February.</strong> Candidate conversations, a shared statement of what we stand for. The aim is all {{ site.seats }} candidates confirmed by the end of the month, with at least one in every ward</li>
+<li><strong>February.</strong> We talk with possible candidates and agree a short statement of what we stand for. The aim is to confirm all {{ site.seats }} candidates by the end of February, with at least 1 in every ward</li>
 <li><strong>March.</strong> Leaflets, door knocking, meeting residents in every ward</li>
-<li><strong>Early April.</strong> Nomination papers in. Deadline {{ site.nominationDeadlineText }}{% if not site.nominationDeadlineConfirmed %} (to be confirmed with Wokingham elections){% endif %}</li>
+<li><strong>Early April.</strong> Nomination papers handed in. Deadline: {{ site.nominationDeadlineText }}{% if not site.nominationDeadlineConfirmed %} (to be confirmed by Wokingham Borough Council's elections team){% endif %}</li>
 <li><strong>Thursday 6 May.</strong> Polling day{% if state.afterElection %} (held){% endif %}</li>
 </ol>
 </div>
@@ -57,17 +66,17 @@ Some people are disqualified, for example employees of the parish council. We'll
 
 <section class="section">
 <div class="wrap prose">
-<h2 id="support">What we give you</h2>
+<h2 id="support">How we'll help you</h2>
 
 - A shared name and emblem on the ballot paper{% if not site.ecRegistered %}, once we are registered with the Electoral Commission{% endif %}
-- Help with the paperwork: nomination papers, finding a proposer and seconder, and the spending return
+- Help with the paperwork: your nomination papers, finding 2 local voters to sign them (a proposer and seconder), and the spending form you fill in after the election
 - Shared material: leaflets, a local manifesto, the logo and this website
-- People to campaign with, and mentoring on how the council really works
+- People to campaign with, and an experienced councillor to show you how the parish council works
 
 ## What it costs
 
 - There is no deposit to stand for a parish council
-- The law caps what each candidate can spend at about £960 plus 8p per elector in their ward. The cap is lower when candidates share leaflets
+- There is a legal limit on what each candidate can spend on their campaign. It is a fixed amount plus a few pence for each voter in the ward. We'll tell you the exact figure for your ward. The limit is lower when candidates share leaflets or costs
 - After the election you fill in a short spending return, and we help with it
 
 ## The candidate pledge
@@ -75,7 +84,14 @@ Some people are disqualified, for example employees of the parish council. We'll
 Every candidate standing for Shinfield Parish Independents signs the same short pledge. It is a promise about how you work, not how you vote.
 
 <figure class="pull-quote">
-<blockquote><p>I live or work in Shinfield parish. I am not a member of any national political party. I will vote by conscience and evidence, attend council meetings, declare my interests, complete councillor training, and explain my decisions to residents in plain English.</p></blockquote>
+<blockquote><p>I live or work in Shinfield parish. I am not a member of any national political party. I will:</p>
+<ul>
+<li>vote on the evidence and my conscience</li>
+<li>go to council meetings</li>
+<li>declare my interests</li>
+<li>do councillor training</li>
+<li>explain my decisions to residents in plain English</li>
+</ul></blockquote>
 <figcaption>Candidate pledge (draft, to be adopted at our founding meeting)</figcaption>
 </figure>
 
@@ -83,9 +99,11 @@ Every candidate standing for Shinfield Parish Independents signs the same short 
 
 1. Use the form below or email us.{% include "partials/contact-by.njk" %}
 2. We have an informal chat about the role, with no commitment on either side.
-3. If you'd like to go ahead, you join as a member. Membership is free. Our draft rules ask candidates to have been members for 28 days before they are selected, so the sooner you join, the better.
-4. A short, friendly selection conversation with at least three committee members, and a check that you meet the legal rules for standing.
+3. If you'd like to go ahead, you join as a member. Membership is free. Under our draft rules, you need to be a member for 28 days before you can be selected. So the sooner you join, the better.
+4. You have a short, friendly selection chat with at least 3 members of the steering group. We also check that you meet the legal rules for standing.
 5. We help you with your nomination papers, and then we campaign together.
+
+<p><a class="btn" href="/stand-with-us/?role=candidate#signup">Put yourself forward to stand</a></p>
 
 </div>
 </section>
@@ -94,7 +112,7 @@ Every candidate standing for Shinfield Parish Independents signs the same short 
 <div class="wrap prose">
 <h2 id="advocate">Be an advocate</h2>
 
-You don't have to stand to make a difference. Advocates are residents who believe the parish council should be run by local people who answer to the parish. You don't need to join anything or belong to any party. You could:
+You don't have to stand to make a difference. Advocates are residents who want a parish council that gets things done for the parish and isn't run by one party. You don't need to join anything. You can belong to a party or none. You could:
 
 - Tell friends and neighbours what the parish council does and why this election matters
 - Share our posts on Facebook and in local groups
@@ -103,7 +121,7 @@ You don't have to stand to make a difference. Advocates are residents who believ
 - Come to a meeting and bring someone with you
 - Suggest someone who would make a good councillor
 
-Do as much or as little as you like. We'll never pass your details to anyone else.
+Do as much or as little as you like. We'll never sell your details or pass them to another party or campaign.
 
 <p><a class="btn btn-secondary" href="/stand-with-us/?role=advocate#signup">Sign up as an advocate</a></p>
 </div>
@@ -116,23 +134,23 @@ Do as much or as little as you like. We'll never pass your details to anyone els
 <p>The paperwork is the easy part. The hard part is a credible team and a good candidate in every ward. We need a steering group of 5 to 10 people, and a wider circle who can give a few hours when it counts. You can help without ever standing.</p>
 </div>
 <ul class="cards cards-4">
-<li class="card"><h3>Leader.</h3><p>The public face of the group and its contact with the Electoral Commission. Named on the Commission's public register.</p></li>
-<li class="card"><h3>Nominating Officer.</h3><p>Signs each candidate's certificate to use our name on the ballot. Named on the Commission's public register.</p></li>
-<li class="card"><h3>Treasurer.</h3><p>Keeps the accounts and receipts, and helps candidates with their spending returns.</p></li>
-<li class="card"><h3>Secretary.</h3><p>Meetings, notes, the membership list and the yearly Electoral Commission update.</p></li>
-<li class="card"><h3>Campaign coordinator.</h3><p>Leaflets, the delivery rota and the campaign calendar.</p></li>
-<li class="card"><h3>Website and social media.</h3><p>Keeps this site and our Facebook page up to date, and answers messages.</p></li>
-<li class="card"><h3>Ward organisers.</h3><p>One for each ward: knows the streets, finds deliverers and supports the candidates.</p></li>
-<li class="card"><h3>Deliverers and doorstep helpers.</h3><p>An hour or two a week in March and April. Every pair of hands counts.</p></li>
+<li class="card"><h3>Leader</h3><p>The public face of the group and its contact with the Electoral Commission. Named on the Commission's public register.</p></li>
+<li class="card"><h3>Nominating officer</h3><p>Signs each candidate's certificate to use our name on the ballot. Named on the Commission's public register.</p></li>
+<li class="card"><h3>Treasurer</h3><p>Keeps the accounts and receipts, and helps candidates with their spending returns.</p></li>
+<li class="card"><h3>Secretary</h3><p>Meetings, notes, the membership list and the yearly Electoral Commission update.</p></li>
+<li class="card"><h3>Campaign coordinator</h3><p>Leaflets, the delivery rota and the campaign calendar.</p></li>
+<li class="card"><h3>Website and social media</h3><p>Keeps this site and our Facebook page up to date, and answers messages.</p></li>
+<li class="card"><h3>Ward organisers</h3><p>One for each ward: knows the streets, finds deliverers and supports the candidates.</p></li>
+<li class="card"><h3>Deliverers and doorstep helpers</h3><p>An hour or two a week in March and April. Every pair of hands counts.</p></li>
 </ul>
-<p><a class="btn btn-secondary" href="/stand-with-us/?role=join#signup">Offer to help</a></p>
+<p><a class="btn btn-secondary" href="/stand-with-us/?role=steering#signup">Offer to help</a></p>
 </div>
 </section>
 
 <section class="section section-alt">
 <div class="wrap prose">
 <h2 id="signup">Put your name forward</h2>
-<p>Tell us how you'd like to help and we'll be in touch.</p>
+<p>Tell us how you'd like to help. We'll reply by email.</p>
 {% include "partials/signup-form.njk" %}
 </div>
 </section>
