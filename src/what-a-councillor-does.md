@@ -7,10 +7,10 @@ cta: stand
 ---
 <section class="section">
 <div class="wrap prose">
-<p class="eyebrow">Plain English</p>
+<p class="eyebrow">A plain English guide</p>
 <h1>What a parish councillor does</h1>
 
-Shinfield Parish Council is the most local level of government. Its councillors decide how a budget of about {{ site.figures.precept }} a year is spent, look after local facilities, and speak for residents to Wokingham Borough Council.
+Shinfield Parish Council is the most local level of government. Its councillors decide how a budget of about {{ site.figures.precept }} a year ({{ site.figures.preceptYear }}) is spent. They look after local facilities and speak up for residents to Wokingham Borough Council.
 
 The parish part of council tax for a Band D home is {{ site.figures.bandD }} in {{ site.figures.bandDYear }}. Councillors are unpaid volunteers.
 
@@ -25,15 +25,15 @@ The parish part of council tax for a Band D home is {{ site.figures.bandD }} in 
 <div class="panel panel-can">
 <h3>The parish council can</h3>
 <ul>
-<li>Set the parish precept and decide how it is spent</li>
+<li>Set the parish precept (its part of your council tax) and decide how it's spent</li>
 <li>Run and improve sports pitches, play areas, open spaces and community halls</li>
 <li>Look after allotments, benches, bins and noticeboards, and run community events</li>
-<li>Agree the leases and licences that let clubs use its land and buildings</li>
+<li>Agree leases and licences for land and buildings, like the 58-year High Copse lease with the University of Reading, and let clubs use them</li>
 <li>Make grants to local clubs and groups: about £30,000 a year, up to £5,000 each</li>
 <li>Comment on every planning application in the parish</li>
 <li>Shape planning through the Neighbourhood Plan</li>
-<li>Use its share of developer money (CIL) on local projects</li>
-<li>Act for the wellbeing of the parish under the General Power of Competence, where it qualifies</li>
+<li>Spend its share of the money developers pay towards local infrastructure (the Community Infrastructure Levy) on local projects</li>
+<li>Do almost anything a person can legally do for the good of the parish, if it qualifies for the General Power of Competence (<a href="#gpc">see why this matters in 2027</a>)</li>
 </ul>
 </div>
 <div class="panel panel-cannot">
@@ -42,7 +42,7 @@ The parish part of council tax for a Band D home is {{ site.figures.bandD }} in 
 <li>Decide planning applications. Wokingham Borough Council does, including Loddon Garden Village</li>
 <li>Fix roads, potholes or traffic. That's the borough</li>
 <li>Run schools, bin collections or social care</li>
-<li>Set the main council tax, only the parish part</li>
+<li>Set the borough's share of council tax. It only sets the parish part</li>
 </ul>
 </div>
 </div>
@@ -54,30 +54,34 @@ The parish part of council tax for a Band D home is {{ site.figures.bandD }} in 
 
 ## Where the parish has influence, but the borough decides
 
-- **Planning.** The parish council comments on every planning application in the parish, and Wokingham Borough Council decides. A specific, evidenced parish response carries real weight.
-- **The Neighbourhood Plan.** Shinfield's plan was made in 2017. It is led by the parish and has legal weight when planning decisions are made. The next council decides whether to review it.
+- **Planning.** The parish council comments on every planning application in the parish, and Wokingham Borough Council decides. A clear parish response, backed by evidence, can carry real weight.
+- **The Neighbourhood Plan.** Shinfield's plan came into force in 2017. The parish led it, and the borough must take it into account when it decides planning applications. The next council decides whether to review it.
 - **Everything else the borough runs.** Roads, schools, bins, social care and housing belong to the borough. Parish councillors press the borough on residents' behalf, and the parish office raises issues with borough officers directly.
 
 ## What the job involves
 
 A parish councillor is an unpaid, elected resident. Expect around {{ site.timeCommitment }}, mostly on weekday evenings, for a four-year term (May 2027 to May 2031). Many councillors also work full time.
 
-- **Full council meeting, plus papers:** monthly, 2 to 3 hours. Meetings are open to the public.
-- **One or two committees,** such as Facilities or Planning: monthly, about 2 hours each
+- **Full council meeting:** monthly, 2 to 3 hours, open to the public
+- **1 or 2 committees, such as Facilities or Planning:** monthly, about 2 hours each
 - **Reading emails and planning papers:** 2 to 4 hours a week
-- **Residents, clubs and site visits:** as needed
+- **Meeting residents and clubs, and site visits:** as needed
 
-Training is offered, and the Clerk is a qualified professional who advises the council.
+You'll be offered training, and the council's clerk, a qualified professional, advises councillors on the rules.
+
+## What this looks like in Shinfield
+
+The council has agreed a 58-year lease for the High Copse sports facility with the University of Reading. 307 residents replied to the padel consultation and 94% supported it. And there's a cycling and BMX area at the Manor, on a temporary licence from the University. [See more of the council's recent work](/about/#record).
 
 ## Why it matters in 2027
 
-The council grows to {{ site.seats }} seats in May 2027, so {{ site.majority }} councillors make a majority. Whoever holds those seats sets the parish's priorities for four years.
+The council grows from 15 to {{ site.seats }} seats in May 2027, so {{ site.majority }} councillors make a majority. Whoever holds those seats sets the parish's priorities for 4 years. That includes whether work like the High Copse expansion, the padel plan and the Manor cycling area carries on. We think the council works best when no single party holds the majority.
 
-### Why every seat needs a candidate
+<h3 id="gpc">Why every seat needs a candidate</h3>
 
-The General Power of Competence lets a parish council do almost anything an individual may lawfully do for the good of the parish. To keep it, at least two-thirds of councillors must be elected rather than co-opted, and the council must confirm it again after every election. If too few people stand and empty seats are filled by co-option, the new council could lose it. A contested election in every ward protects it.
+The General Power of Competence lets a parish council do almost anything an individual may lawfully do for the good of the parish. To use it, at least two-thirds of councillors must have been elected rather than co-opted (appointed by the council to fill an empty seat). The council must also have a qualified clerk, and must confirm the power again after each full election. If too few people stand and empty seats are filled by co-option, the new council could lose it. Having at least as many candidates as seats in every ward protects it.
 
-<p class="small-note">Sources: Shinfield Parish Council Annual Parish Meeting (April 2026) and Standing Orders (May 2026), Wokingham Borough Council council tax 2026-27, and the Parish Councils (General Power of Competence) (Prescribed Conditions) Order 2012.</p>
+<p class="small-note">Sources: <a href="{{ site.links.parishCouncil }}">Shinfield Parish Council</a> Annual Parish Meeting (April 2026) and Standing Orders (May 2026), Wokingham Borough Council council tax 2026-27, and <a href="https://www.legislation.gov.uk/uksi/2012/965/contents/made">the Parish Councils (General Power of Competence) (Prescribed Conditions) Order 2012</a>.</p>
 
 <p><a class="btn" href="/stand-with-us/">Could you stand?</a></p>
 </div>
