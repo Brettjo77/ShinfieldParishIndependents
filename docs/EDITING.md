@@ -8,7 +8,7 @@ Every fact that might change is here. Text in `[[double brackets]]` is a placeho
 
 | Setting | What it is |
 |---|---|
-| `imprint.promoter`, `imprint.address` | The election imprint shown at the foot of every page and on the share image. Required by law. If the promoter's address differs from SPI's, set `sameAddress` to `false` and fill in `spfAddress`. |
+| `imprint.promoter`, `imprint.address` | The election imprint shown at the foot of every page and on the share image. Required by law. If the promoter's address is different from the group's address, set `sameAddress` to `false` and fill in `spfAddress`. |
 | `email` | Contact email (currently contact@shinfieldparishindependents.co.uk). |
 | `postalAddress` | Correspondence address shown on Contact and Privacy. |
 | `facebook` | Facebook page address. Hidden until set. |
@@ -20,7 +20,7 @@ Every fact that might change is here. Text in `[[double brackets]]` is a placeho
 | `wardCount`, `wards`, `wardsConfirmed` | Wards for 2027. Set `wardsConfirmed` to `true` once Wokingham confirms them. |
 | `launchMeeting` | Date, venue, and `confirmed`. When `confirmed` is `true`, "(to be confirmed)" disappears and an "Add to your calendar" link appears. Set `isoDate` (YYYY-MM-DD) too: the notice disappears the day after. Set `show` to `false` to hide it. |
 | `figures` | Precept and Band D figures, and `lastChecked` (YYYY-MM-DD). Re-check before going live and at least every three months. |
-| `ecRegistered` | Set to `true` only when the Electoral Commission has registered SPI. The wording on Home and About changes automatically. |
+| `ecRegistered` | Set to `true` only when the Electoral Commission has registered SPI. The wording on Home, About, Stand with us and the ballot picture changes automatically. |
 | `nominationDeadlineText`, `nominationDeadlineConfirmed` | From Wokingham Borough Council elections. |
 | `analytics.enabled` | Leave `false` unless the group agrees to GoatCounter (no cookies). The privacy notice updates itself. |
 
@@ -28,7 +28,7 @@ Every fact that might change is here. Text in `[[double brackets]]` is a placeho
 
 Each page is one file (`index.md` is Home). Plain paragraphs are ordinary text; leave the lines in `<angle brackets>` and `{{ curly braces }}` alone unless you know what they do. The `description:` line at the top is what search engines and link previews show (keep it 120 to 160 characters).
 
-## Brett's record: `src/_data/achievements.json`
+## Council decisions Brett worked on: `src/_data/achievements.json`
 
 One block per item, in the order shown. Write `text` with the council as the subject (these are the council's decisions), and put Brett's recorded part, if any, in `role`. Fields: `title`, `text`, `role`, `status` (`complete`, `in-use`, `agreed`, `agreed-in-principle`, `in-progress`), `statusText`, `source`, `lastChecked`, `publish` (`true` or `false`).
 
