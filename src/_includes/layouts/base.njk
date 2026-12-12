@@ -25,7 +25,7 @@
 <meta property="og:image" content="{{ site.url }}/assets/img/share-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{{ site.name }}: {{ site.tagline }}. Shinfield Parish Council election, {{ site.electionDateText }}.">
+<meta property="og:image:alt" content="{{ site.name }}: parish before party. Standing in the Shinfield Parish Council election on {{ site.electionDateText }}.">
 <meta name="twitter:card" content="summary_large_image">
 <script>document.documentElement.className = "js";</script>
 <script src="/assets/js/site.js" defer></script>
@@ -39,9 +39,9 @@
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
 {%- if build.env == "preview" %}
-<div class="preview-banner" role="note"><div class="wrap">Preview, not the live site. Yellow highlights are placeholders still to be filled in.</div></div>
+<div class="preview-banner" role="note"><div class="wrap">Preview, not the live site. Highlighted text in [[double brackets]] is a placeholder still to be filled in.</div></div>
 {%- elif build.env == "development" %}
-<div class="preview-banner" role="note"><div class="wrap">Development build. Yellow highlights are placeholders still to be filled in.</div></div>
+<div class="preview-banner" role="note"><div class="wrap">Development build. Highlighted text in [[double brackets]] is a placeholder still to be filled in.</div></div>
 {%- endif %}
 {% include "partials/header.njk" %}
 <main id="main" tabindex="-1">

@@ -112,7 +112,7 @@ test("no tracking: no third-party requests and no cookies", () => {
   assert.deepEqual(problems, []);
 });
 
-test("sign-up form: consent unticked and required, required fields labelled, privacy link, honeypot", () => {
+test("sign-up form: consent unticked and required, required fields labelled, privacy link outside the label, honeypot", () => {
   const html = read(path.join(SITE, "stand-with-us/index.html"));
   const form = html.match(/<form[\s\S]*?<\/form>/)[0];
   assert.match(form, /method="POST"/);
@@ -125,7 +125,15 @@ test("sign-up form: consent unticked and required, required fields labelled, pri
   assert.match(form, /<fieldset[\s\S]*<legend>/);
   assert.match(form, /href="\/(?:[^"]*\/)?privacy\/"/);
   assert.match(form, /name="form_name" value="signup"/);
-  assert.match(form, /name="consent_text" value="I agree to Shinfield Parish Independents keeping these details/);
+  assert.match(form, /name="consent_text" value="I agree to Shinfield Parish Independents keeping my details/);
+  // The recorded consent wording must be exactly the label people see, and the label must not contain a link.
+  const recorded = form.match(/name="consent_text" value="([^"]+)"/)[1];
+  const label = form.match(/<label for="consent">([\s\S]*?)<\/label>/)[1];
+  assert.equal(label, recorded);
+  assert.ok(!/<a\b/.test(label), "no link inside the consent label");
+  assert.match(form, /<fieldset[^>]*>\s*<legend>Which ward do you live in\? \(optional\)<\/legend>/);
+  assert.match(form, /<input type="radio"[^>]*name="ward"/);
+  assert.match(form, /<button class="btn" type="submit">Send my details<\/button>/);
   assert.match(form, /class="hp" aria-hidden="true"[\s\S]*tabindex="-1"/);
   assert.match(form, /maxlength="500"/);
   assert.ok(!/type="tel"|name="phone"|name="address"|date of birth/i.test(form), "no extra personal fields");

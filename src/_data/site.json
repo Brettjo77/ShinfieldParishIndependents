@@ -49,12 +49,12 @@
   },
   "founder": {
     "name": "Brett Johnson",
-    "role": "Shinfield Parish Councillor and Chair of the Facilities Committee"
+    "role": "Shinfield parish councillor and chair of the council's Facilities Committee"
   },
   "launchMeeting": {
     "show": true,
     "confirmed": false,
-    "date": "Thursday 14 January 2027, 7.30pm",
+    "date": "Thursday 14 January 2027, 7:30pm to 9pm",
     "isoDate": "2027-01-14",
     "startTime": "19:30",
     "endTime": "21:00",
@@ -68,7 +68,7 @@
     "lastChecked": "2026-11-27"
   },
   "timeCommitment": "15 to 20 hours a month",
-  "nominationDeadlineText": "about Thursday 8 April 2027, 4pm",
+  "nominationDeadlineText": "4pm on Thursday 8 April 2027",
   "nominationDeadlineConfirmed": false,
   "candidateContactByText": "[[date to get in touch by if you want to stand, e.g. Friday 26 February 2027]]"
 }

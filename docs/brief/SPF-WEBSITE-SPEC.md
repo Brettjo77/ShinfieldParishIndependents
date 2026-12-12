@@ -1,3 +1,5 @@
+> **Older copy, superseded.** This is an older, redacted copy of the website specification, kept for history. It has been superseded by the project's current specification. Where they differ, the current specification and the settings in `src/_data/site.json` win. The primary domain is now `shinfieldparishindependents.co.uk` and the contact email is `contact@shinfieldparishindependents.co.uk`.
+
 # Shinfield Parish Independents website: build specification
 
 **For:** Claude Code (or any developer), building in `https://github.com/Brettjo77/ShinfieldParishFirst`
@@ -45,11 +47,11 @@ Tone: warm, plain English, short sentences, straight answers. Not partisan, neve
 
 | Domain | Role |
 |---|---|
-| `shinfieldparishfirst.org.uk` | **Primary.** Canonical URL for every page. |
-| `www.shinfieldparishfirst.org.uk` | Redirects to the primary (GitHub Pages does this automatically). |
-| `shinfieldparishfirst.co.uk` and `www.` | Permanent (301) redirect to the primary, set up in GoDaddy (section 10.4). |
+| `shinfieldparishindependents.co.uk` | **Primary.** Canonical URL for every page. |
+| `www.shinfieldparishindependents.co.uk` | Redirects to the primary (GitHub Pages does this automatically). |
+| `shinfieldparishfirst.org.uk`, `shinfieldparishfirst.co.uk` and their `www.` versions | Old addresses. Permanent (301) redirect to the primary, set up in GoDaddy (section 10.4). |
 
-Both domains are registered by Brett at GoDaddy. Canonical base URL in config: `https://shinfieldparishfirst.org.uk`. Email addresses are on hold (see placeholders); the site shows whatever `site.email` is set to.
+All these domains are registered by Brett at GoDaddy. Canonical base URL in config: `https://shinfieldparishindependents.co.uk`. Email addresses are on hold (see placeholders); the site shows whatever `site.email` is set to.
 
 ---
 
@@ -185,7 +187,7 @@ All variable facts live in `src/_data/site.json`. Templates never hard-code them
 {
   "name": "Shinfield Parish Independents",
   "tagline": "Parish before party",
-  "url": "https://shinfieldparishfirst.org.uk",
+  "url": "https://shinfieldparishindependents.co.uk",
   "lang": "en-GB",
   "electionDate": "2027-05-06",
   "electionDateText": "Thursday 6 May 2027",
@@ -567,7 +569,7 @@ Performance (helps older phones and poor signal): total page weight under 300 KB
 
 ### 9.1 Every page
 - Unique `<title>` (section 6 table) and `<meta name="description">` of 120 to 160 characters (Claude Code drafts, Brett approves).
-- `<link rel="canonical" href="https://shinfieldparishfirst.org.uk/...">`, always the primary domain and https.
+- `<link rel="canonical" href="https://shinfieldparishindependents.co.uk/...">`, always the primary domain and https.
 - `<meta name="viewport" content="width=device-width, initial-scale=1">` (never disable zoom).
 - `<meta name="theme-color">` from `--brand-primary`.
 - Favicons: SVG favicon from the mark, plus 32px PNG and 180px apple-touch-icon, generated from the logo source at build time or committed alongside it so a rebrand updates them.
@@ -599,14 +601,14 @@ GitHub warns that pointing DNS at Pages before the domain is added in GitHub let
 3. Add the custom domain in the repo's Pages settings (10.3).
 4. Change DNS at GoDaddy (10.3).
 5. Wait for the certificate, then tick Enforce HTTPS.
-6. Set up the .co.uk forwarding (10.4).
+6. Set up the forwarding from the old domains (10.4).
 
 All of steps 2 to 6 are Brett's clicks. Claude Code supplies this checklist in `docs/GOING-LIVE.md` and stops.
 
 Note on step 1: the project-site URL has a `/ShinfieldParishFirst/` path prefix. The build must handle a configurable path prefix (`PATH_PREFIX` env var, default `/`) so links work both there and on the custom domain. The deploy workflow uses `/` once the custom domain is set (a repository variable `PAGES_PATH_PREFIX`).
 
 ### 10.2 Verify the domain (stops takeovers)
-GitHub: profile picture → **Settings** → in the sidebar under "Code, planning, and automation" click **Pages** → **Add a domain** → enter `shinfieldparishfirst.org.uk` → **Add domain**. GitHub shows a TXT record. In GoDaddy add:
+GitHub: profile picture → **Settings** → in the sidebar under "Code, planning, and automation" click **Pages** → **Add a domain** → enter `shinfieldparishindependents.co.uk` → **Add domain**. GitHub shows a TXT record. In GoDaddy add:
 
 | Type | Name | Value | TTL |
 |---|---|---|---|
@@ -614,10 +616,10 @@ GitHub: profile picture → **Settings** → in the sidebar under "Code, plannin
 
 Wait, then click **Verify** in GitHub. Leave this TXT record in place permanently.
 
-### 10.3 Point shinfieldparishfirst.org.uk at GitHub Pages
-In the repo: **Settings → Pages**. Source: **GitHub Actions**. Custom domain: `shinfieldparishfirst.org.uk` → Save.
+### 10.3 Point shinfieldparishindependents.co.uk at GitHub Pages
+In the repo: **Settings → Pages**. Source: **GitHub Actions**. Custom domain: `shinfieldparishindependents.co.uk` → Save.
 
-Then GoDaddy: Domain Portfolio → `shinfieldparishfirst.org.uk` → **DNS** tab → **DNS Records**.
+Then GoDaddy: Domain Portfolio → `shinfieldparishindependents.co.uk` → **DNS** tab → **DNS Records**.
 
 **First delete** GoDaddy's default records: the `@` A record pointing to "Parked" (or any GoDaddy IP), and any existing `www` CNAME or forwarding on this domain. **Do not** add any wildcard (`*`) record. Leave NS and SOA records alone.
 
@@ -639,22 +641,22 @@ The `www` CNAME points to `brettjo77.github.io` with **no repository name** and 
 
 Email records (MX, SPI TXT) for the contact address are separate and must not be removed if Brett sets up email.
 
-Check: `dig shinfieldparishfirst.org.uk +noall +answer -t A` shows the four IPs; `dig www.shinfieldparishfirst.org.uk +noall +answer` shows the CNAME. DNS can take up to 24 hours.
+Check: `dig shinfieldparishindependents.co.uk +noall +answer -t A` shows the four IPs; `dig www.shinfieldparishindependents.co.uk +noall +answer` shows the CNAME. DNS can take up to 24 hours.
 
 **HTTPS:** once the Pages settings page shows the DNS check passed, the certificate can take up to 24 hours. Then tick **Enforce HTTPS**.
 
 With the Actions publishing method, **no `CNAME` file is needed** in the repo; the custom domain lives in the Pages settings. Do not add one.
 
-### 10.4 Redirect shinfieldparishfirst.co.uk
-GitHub Pages allows one custom domain per site, so the .co.uk redirect is done by GoDaddy forwarding (GoDaddy says forwarding over HTTPS is available on all forwarded domains at no extra cost).
+### 10.4 Redirect the old domains
+GitHub Pages allows one custom domain per site, so the redirects from the old domains are done by GoDaddy forwarding (GoDaddy says forwarding over HTTPS is available on all forwarded domains at no extra cost).
 
-GoDaddy: Domain Portfolio → `shinfieldparishfirst.co.uk` → **DNS** → **Forwarding** → **Add Forwarding**:
-- Domain (root): destination `https://` + `shinfieldparishfirst.org.uk`, type **Permanent (301)**. Not "Forward with masking". → Save.
+For each old domain (`shinfieldparishfirst.org.uk` and `shinfieldparishfirst.co.uk`), GoDaddy: Domain Portfolio → the domain → **DNS** → **Forwarding** → **Add Forwarding**:
+- Domain (root): destination `https://` + `shinfieldparishindependents.co.uk`, type **Permanent (301)**. Not "Forward with masking". → Save.
 - Then add forwarding for the **subdomain** `www` with the same destination and type (or set the `www` CNAME to `@`, which GoDaddy's help suggests for forwarding www too).
 
-Check after an hour: `curl -sI http://shinfieldparishfirst.co.uk`, `curl -sI https://shinfieldparishfirst.co.uk` and the `www.` versions each return 301 with `Location: https://shinfieldparishfirst.org.uk/`. If the `https://` version gives a certificate error, the fallback is a tiny second Pages repo (`spf-co-uk-redirect`) with the .co.uk as its custom domain and a redirect page (meta refresh plus canonical link); Claude Code can build that on request.
+Check after an hour: `curl -sI http://` and `https://` for each old domain and its `www.` version each return 301 with `Location: https://shinfieldparishindependents.co.uk/`. If the `https://` version gives a certificate error, the fallback is a tiny second Pages repo (`spf-co-uk-redirect`) with the old domain as its custom domain and a redirect page (meta refresh plus canonical link); Claude Code can build that on request.
 
-Deep paths on .co.uk (for example `/about/`) are not guaranteed to carry over; GoDaddy's pages do not say. That is acceptable: all printed material uses the .org.uk address.
+Deep paths on the old domains (for example `/about/`) are not guaranteed to carry over; GoDaddy's pages do not say. That is acceptable: all printed material uses the shinfieldparishindependents.co.uk address.
 
 ---
 
@@ -797,15 +799,15 @@ Brett (or Claude Code, reporting results) ticks each before the site goes on the
 - [ ] Fonts load from our domain.
 
 **SEO and sharing**
-- [ ] Each page has a unique title, description and canonical on `https://shinfieldparishfirst.org.uk`.
+- [ ] Each page has a unique title, description and canonical on `https://shinfieldparishindependents.co.uk`.
 - [ ] `sitemap.xml` and `robots.txt` load.
 - [ ] Sharing the home page on Facebook and WhatsApp shows the card with the imprint (check with Facebook's Sharing Debugger).
 
 **Domain and hosting**
 - [ ] Domain verified in Brett's GitHub account (TXT record in place).
-- [ ] `https://shinfieldparishfirst.org.uk` loads with a valid certificate; Enforce HTTPS is ticked.
-- [ ] `http://` and `www.` versions redirect to `https://shinfieldparishfirst.org.uk/`.
-- [ ] `http://` and `https://` `shinfieldparishfirst.co.uk` and `www.` redirect with 301 to the .org.uk.
+- [ ] `https://shinfieldparishindependents.co.uk` loads with a valid certificate; Enforce HTTPS is ticked.
+- [ ] `http://` and `www.` versions redirect to `https://shinfieldparishindependents.co.uk/`.
+- [ ] `http://` and `https://` versions of the old domains (`shinfieldparishfirst.org.uk`, `shinfieldparishfirst.co.uk`) and their `www.` versions redirect with 301 to `https://shinfieldparishindependents.co.uk/`.
 - [ ] No wildcard DNS records exist on either domain.
 - [ ] Deploy workflow runs green on push and on the daily schedule.
 

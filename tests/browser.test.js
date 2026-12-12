@@ -78,7 +78,7 @@ test("menu button opens and closes the navigation on a phone, and the nav shows 
   await noJs.close();
 });
 
-test("?role=advocate pre-ticks the advocate box; nothing is pre-ticked otherwise", async () => {
+test("?role= pre-ticks the matching box; nothing is pre-ticked otherwise", async () => {
   const page = await browser.newPage();
   await page.goto(base + "/stand-with-us/?role=advocate#signup");
   assert.equal(await page.isChecked("#help-advocate"), true);
@@ -87,6 +87,8 @@ test("?role=advocate pre-ticks the advocate box; nothing is pre-ticked otherwise
   assert.equal(await page.isChecked("#help-join"), true);
   await page.goto(base + "/stand-with-us/?role=candidate");
   assert.equal(await page.isChecked("#help-candidate"), true);
+  await page.goto(base + "/stand-with-us/?role=steering");
+  assert.equal(await page.isChecked("#help-steering"), true);
   await page.goto(base + "/stand-with-us/");
   assert.equal(await page.locator('input[type="checkbox"]:checked').count(), 0);
   await page.close();
@@ -100,15 +102,19 @@ test("submitting an empty form shows a focused error summary linked to each fiel
   assert.equal(await page.evaluate(() => document.activeElement.id), "error-summary");
   const links = await page.locator("#error-summary a").allTextContents();
   assert.deepEqual(links, [
-    "Enter your name",
-    "Enter an email address like name@example.com",
-    "Choose at least one way you'd like to help",
-    "Tick the box to agree to us keeping your details",
+    "Enter your full name",
+    "Enter your email address",
+    "Select at least one way you'd like to help",
+    "Select the box to agree to us keeping your details",
   ]);
   assert.match(await page.getAttribute("#email", "aria-describedby"), /email-error/);
   assert.equal(await page.getAttribute("#email", "aria-invalid"), "true");
   await page.click('#error-summary a[href="#email"]');
   assert.equal(await page.evaluate(() => document.activeElement.id), "email");
+  // A wrong-format email gets its own message.
+  await page.fill("#email", "name.example.com");
+  await page.click(".signup-form button[type=submit]");
+  assert.equal(await page.textContent("#email-error"), "Error: Enter an email address in the correct format, like name@example.com");
   const results = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"]).analyze();
   assert.deepEqual(results.violations.map((v) => v.id), []);
   await context.close();
