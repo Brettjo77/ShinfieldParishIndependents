@@ -1,11 +1,51 @@
 [
   {
+    "name": "Corinne Bowler",
+    "initials": "CB",
+    "ward": "Spencers Wood and Three Mile Cross",
+    "role": "Parish councillor",
+    "did": "[[One thing Corinne did, with the meeting date]]",
+    "quote": "[[One sentence in Corinne's own words]]",
+    "photo": "",
+    "consent": false
+  },
+  {
     "name": "Nigel Boyer",
     "initials": "NB",
     "ward": "Grazeley",
     "role": "Chairman of the parish council",
-    "did": "[[One thing Nigel did, with the meeting date: Nigel to supply]]",
+    "did": "[[One thing Nigel did, with the meeting date]]",
     "quote": "[[One sentence in Nigel's own words]]",
+    "photo": "",
+    "consent": false
+  },
+  {
+    "name": "Ian Clarke",
+    "initials": "IC",
+    "ward": "Spencers Wood and Three Mile Cross",
+    "role": "Parish councillor",
+    "did": "[[One thing Ian did, with the meeting date]]",
+    "quote": "[[One sentence in Ian's own words]]",
+    "photo": "",
+    "consent": false
+  },
+  {
+    "name": "Richard Hoyle",
+    "initials": "RH",
+    "ward": "Spencers Wood and Three Mile Cross",
+    "role": "Parish councillor",
+    "did": "[[One thing Richard did, with the meeting date]]",
+    "quote": "[[One sentence in Richard's own words]]",
+    "photo": "",
+    "consent": false
+  },
+  {
+    "name": "Peyman Jahromi",
+    "initials": "PJ",
+    "ward": "Shinfield Village",
+    "role": "Parish councillor",
+    "did": "[[One thing Peyman did, with the meeting date]]",
+    "quote": "[[One sentence in Peyman's own words]]",
     "photo": "",
     "consent": false
   },
@@ -14,8 +54,8 @@
     "initials": "LJ",
     "ward": "Shinfield Village",
     "role": "Vice Chairman of the parish council",
-    "did": "[[One thing Laurie did, with the meeting date: Laurie to supply]]",
-    "quote": "[[One sentence in Laurie's own words]]",
+    "did": "[[One thing Laurence did, with the meeting date]]",
+    "quote": "[[One sentence in Laurence's own words]]",
     "photo": "",
     "consent": false
   },
@@ -26,6 +66,46 @@
     "role": "Chair of the Facilities Committee",
     "did": "Seconded the offer of High Copse cricket to Shinfield Cricket Club. The committee agreed it unanimously on 1 April 2026.",
     "quote": "It's been rewarding, demanding and worthwhile.",
+    "photo": "",
+    "consent": false
+  },
+  {
+    "name": "Nadine Masseron",
+    "initials": "NM",
+    "ward": "Spencers Wood South",
+    "role": "Parish councillor",
+    "did": "[[One thing Nadine did, with the meeting date]]",
+    "quote": "[[One sentence in Nadine's own words]]",
+    "photo": "",
+    "consent": false
+  },
+  {
+    "name": "Zoran Matic",
+    "initials": "ZM",
+    "ward": "Shinfield Village",
+    "role": "Parish councillor",
+    "did": "[[One thing Zoran did, with the meeting date]]",
+    "quote": "[[One sentence in Zoran's own words]]",
+    "photo": "",
+    "consent": false
+  },
+  {
+    "name": "Ian Montgomery",
+    "initials": "IM",
+    "ward": "Shinfield North",
+    "role": "Parish councillor",
+    "did": "[[One thing Ian did, with the meeting date]]",
+    "quote": "[[One sentence in Ian's own words]]",
+    "photo": "",
+    "consent": false
+  },
+  {
+    "name": "Dawn Peer",
+    "initials": "DP",
+    "ward": "Spencers Wood South",
+    "role": "Parish councillor",
+    "did": "[[One thing Dawn did, with the meeting date]]",
+    "quote": "[[One sentence in Dawn's own words]]",
     "photo": "",
     "consent": false
   }

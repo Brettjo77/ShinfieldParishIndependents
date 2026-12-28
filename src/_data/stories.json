@@ -12,7 +12,10 @@
     "source": "Shinfield Parish Council news",
     "sourceUrl": "https://shinfieldparish.gov.uk/news/shinfield/sporting-events/a-new-place-for-our-young-people-to-play-football-in-shinfield/",
     "lastChecked": "2026-12-28",
-    "publish": true
+    "publish": true,
+    "photo": "",
+    "photoAlt": "",
+    "photoWanted": "the community pitch at High Copse"
   },
   {
     "id": "cricket",
@@ -27,7 +30,10 @@
     "source": "Facilities Committee, 1 April 2026, item 40.3",
     "sourceUrl": "https://shinfieldparish.gov.uk/?jet_download=c9cb8316c97adeb015fac728120dcddc3290d2a4#page=19",
     "lastChecked": "2026-12-28",
-    "publish": true
+    "publish": true,
+    "photo": "",
+    "photoAlt": "",
+    "photoWanted": "the cricket square at High Copse"
   },
   {
     "id": "bikes",
@@ -42,7 +48,10 @@
     "source": "Shinfield Parish Council news",
     "sourceUrl": "https://shinfieldparish.gov.uk/news/a-place-for-young-people-to-ride-their-bikes/",
     "lastChecked": "2026-12-28",
-    "publish": true
+    "publish": true,
+    "photo": "",
+    "photoAlt": "",
+    "photoWanted": "the cycling area at the Manor"
   },
   {
     "id": "padel",
@@ -57,7 +66,10 @@
     "source": "[[Public link for the padel results: Brett to supply]]",
     "sourceUrl": "",
     "lastChecked": "2026-11-27",
-    "publish": true
+    "publish": true,
+    "photo": "",
+    "photoAlt": "",
+    "photoWanted": "where the padel courts would go"
   },
   {
     "id": "lease",
@@ -72,7 +84,10 @@
     "source": "[[Public minute for the 58-year lease: Brett to supply]]",
     "sourceUrl": "",
     "lastChecked": "2026-11-27",
-    "publish": true
+    "publish": true,
+    "photo": "",
+    "photoAlt": "",
+    "photoWanted": "High Copse from above"
   },
   {
     "id": "nonsport",
@@ -87,7 +102,10 @@
     "source": "[[Public link]]",
     "sourceUrl": "",
     "lastChecked": "2026-12-28",
-    "publish": true
+    "publish": true,
+    "photo": "",
+    "photoAlt": "",
+    "photoWanted": ""
   },
   {
     "id": "borough",
@@ -102,6 +120,9 @@
     "source": "[[Public link]]",
     "sourceUrl": "",
     "lastChecked": "2026-12-28",
-    "publish": true
+    "publish": true,
+    "photo": "",
+    "photoAlt": "",
+    "photoWanted": ""
   }
 ]

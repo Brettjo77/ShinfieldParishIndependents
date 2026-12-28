@@ -55,6 +55,18 @@
     items.forEach(function (el) { seen.observe(el); });
   }
 
+  // Countdown to polling day. Hidden without JavaScript and after the day itself.
+  var count = document.querySelector(".countdown");
+  if (count) {
+    var until = new Date(count.getAttribute("data-until") + "T22:00:00");
+    var days = Math.ceil((until - new Date()) / 86400000);
+    if (days > 0) {
+      count.querySelector(".countdown-n").textContent = days;
+      if (days === 1) count.querySelector(".countdown-label").textContent = "day until you vote";
+      count.hidden = false;
+    }
+  }
+
   var form = document.querySelector("form[data-validate]");
   if (!form) return;
 

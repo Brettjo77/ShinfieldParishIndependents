@@ -7,6 +7,7 @@ cta: vote
 jsonld: true
 ---
 <section class="hero hero-vote">
+<img class="hero-bg" src="/assets/img/places/school-green-centre.jpg" alt="School Green Centre in Shinfield, seen from above, with tables and orange parasols outside." width="960" height="549">
 <div class="wrap hero-grid">
 <div class="hero-text">
 <p class="eyebrow">Parish council election · {{ site.electionDateText }}</p>
@@ -17,7 +18,7 @@ jsonld: true
 <p class="hero-small"><a href="/stand-with-us/">Thinking of standing?</a></p>
 </div>
 <div class="hero-art">
-<img class="hero-photo" src="/assets/img/places/school-green-centre.jpg" alt="School Green Centre in Shinfield, seen from above, with tables and orange parasols outside." width="960" height="549">
+<p class="countdown" data-until="{{ site.electionDate }}" hidden><span class="countdown-n"></span> <span class="countdown-label">days until you vote</span></p>
 <div class="hero-ballot">
 {% include "partials/ballot.njk" %}
 </div>

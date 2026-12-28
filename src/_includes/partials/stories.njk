@@ -5,6 +5,11 @@
 {%- if (not storyLimit or count < storyLimit) and not (build.isProduction and (s.headline | isPh)) %}
 {%- set count = count + 1 %}
 <li class="story story-{{ s.state }} reveal">
+{%- if s.photo %}
+<img class="story-photo" src="{{ s.photo }}" alt="{{ s.photoAlt }}" width="640" height="360" loading="lazy">
+{%- elif s.photoWanted and not build.isProduction %}
+<p class="story-photo photo-slot"><mark class="placeholder">Photo to come: {{ s.photoWanted }}</mark></p>
+{%- endif %}
 <p class="story-tag"><span class="tag tag-{{ s.state }}">{{ s.tag }}</span>{% if s.when %} <span class="story-when">{{ s.when }}</span>{% endif %}</p>
 <h3>{{ s.headline | ph | safe }}</h3>
 <p>{{ s.text | ph | safe }}</p>
