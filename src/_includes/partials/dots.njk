@@ -1,0 +1,4 @@
+{#- dotsNo, dotsParty: one dot per councillor. Shape as well as colour tells them apart. -#}
+<p class="dots{% if dotsBig %} dots-big{% endif %}" role="img" aria-label="{{ dotsNo }} with no party label, {{ dotsParty }} elected for a national party">
+{%- for i in range(0, dotsNo) %}<span class="dot dot-none"></span>{% endfor %}
+{%- for i in range(0, dotsParty) %}<span class="dot dot-party"></span>{% endfor %}</p>
