@@ -1,6 +1,6 @@
 ---
 layout: layouts/base.njk
-title: "What a parish councillor does · Shinfield Parish Independents"
+title: "What a parish councillor can do · Shinfield Parish Independents"
 description: "Plain English guide to Shinfield Parish Council: its budget, what it can and can't do, what the job of a parish councillor involves, and why 2027 matters."
 permalink: /what-a-councillor-does/
 cta: stand
@@ -8,7 +8,7 @@ cta: stand
 <section class="section">
 <div class="wrap prose">
 <p class="eyebrow">A plain English guide</p>
-<h1>What a parish councillor does</h1>
+<h1>What a parish councillor can do</h1>
 
 Shinfield Parish Council is the most local level of government. In {{ site.figures.preceptYear }} it plans to spend about {{ site.figures.plannedSpend }}. Of that, {{ site.figures.precept }} comes from the parish part of council tax. They look after local facilities and speak up for residents to Wokingham Borough Council.
 

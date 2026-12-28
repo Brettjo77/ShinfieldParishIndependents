@@ -71,7 +71,7 @@ jsonld: true
 <div class="panel panel-can"><h3>The parish council looks after</h3><p>Pitches, play areas, halls, open spaces and allotments. It also gives grants to local clubs.</p></div>
 <div class="panel panel-cannot"><h3>What we can't do, and we won't pretend</h3><p>Roads, bins, schools and new housing are decided by Wokingham Borough Council. We tell them what residents think. We won't promise what we can't deliver.</p></div>
 </div>
-<p><a href="/what-a-councillor-does/">See what the parish council can and can't decide</a></p>
+<p><a href="/what-a-councillor-does/">See what a parish councillor can do, and can't</a></p>
 </div>
 </section>
 
