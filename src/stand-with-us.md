@@ -99,7 +99,7 @@ Every candidate standing for Shinfield Parish Independents signs the same short 
 
 1. Use the form below or email us.{% include "partials/contact-by.njk" %}
 2. We have an informal chat about the role, with no commitment on either side.
-3. If you'd like to go ahead, you join as a member. Membership is free. Under our draft rules, you need to be a member for 28 days before you can be selected. So the sooner you join, the better.
+3. If you'd like to go ahead, you join as a member. Membership is free. Under our draft rules, there is no waiting time to stand in May 2027. After that election, you need to have been a member for 28 days before you can be selected.
 4. You have a short, friendly selection chat with at least 3 members of the steering group. We also check that you meet the legal rules for standing.
 5. We help you with your nomination papers, and then we campaign together.
 

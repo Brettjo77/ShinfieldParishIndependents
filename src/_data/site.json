@@ -53,7 +53,7 @@
     "role": "Shinfield parish councillor and chair of the council's Facilities Committee"
   },
   "launchMeeting": {
-    "show": true,
+    "show": false,
     "confirmed": false,
     "date": "Thursday 14 January 2027, 7:30pm to 9pm",
     "isoDate": "2027-01-14",
