@@ -296,17 +296,23 @@ p.photo-slot { display: grid; place-items: center; text-align: center; backgroun
 }
 .photo-credit { font-size: var(--step-small); max-width: none; }
 
-/* One dot per councillor: filled circle = no party label, hollow square = elected for a national party */
-.dots { display: flex; flex-wrap: wrap; gap: 8px; margin: 0.75rem 0 0.4rem; max-width: none; }
+/* One dot per councillor: green circle = no party label, grey square = elected for a national party. Each group is labelled. */
+.dots { display: grid; gap: 12px; margin: 0.85rem 0 0.75rem; }
+.dots .dot-group { display: grid; gap: 5px; margin: 0; max-width: none; }
+.dot-row { display: flex; flex-wrap: wrap; gap: 7px; min-height: 22px; }
 .dot { display: inline-block; width: 22px; height: 22px; box-sizing: border-box; flex: none; }
 .dot-none { border-radius: 50%; background: var(--color-yes); }
-.dot-party { border-radius: 3px; border: 4px solid var(--color-text-muted); background: var(--color-surface); }
-.dots-big { gap: 12px; }
+.dot-party { border-radius: 3px; background: var(--color-text-muted); }
+.dot-cap { font-size: var(--step-small); font-weight: 700; line-height: 1.25; }
+.dot-group-none .dot-cap { color: var(--color-yes); }
+.dot-group-party .dot-cap { color: var(--color-text-muted); }
+.dots-big { gap: 18px; }
+.dots-big .dot-row { gap: 12px; min-height: 30px; }
 .dots-big .dot { width: clamp(30px, 5vw, 46px); height: clamp(30px, 5vw, 46px); }
-.dots-big .dot-party { border-width: 6px; border-radius: 5px; }
+.dots-big .dot-party { border-radius: 6px; }
+.dots-big .dot-cap { font-size: var(--step-1); font-family: var(--font-heading); }
 .dots-key { display: flex; flex-wrap: wrap; gap: 8px 28px; font-weight: 700; max-width: none; }
 .dots-key span { display: inline-flex; align-items: center; gap: 8px; }
-.dots-count { margin: 0; }
 .council-dots { background: var(--color-yes-bg); border-radius: var(--radius); padding: 20px 22px; margin-block: 1rem 1.5rem; }
 .council-dots h3 { margin-top: 0; }
 @keyframes pop { from { opacity: 0; transform: scale(0.2); } 70% { transform: scale(1.15); } to { opacity: 1; transform: none; } }
@@ -317,6 +323,7 @@ p.photo-slot { display: grid; place-items: center; text-align: center; backgroun
   .dot:nth-child(6) { --n: 5; } .dot:nth-child(7) { --n: 6; } .dot:nth-child(8) { --n: 7; } .dot:nth-child(9) { --n: 8; }
   .dot:nth-child(10) { --n: 9; } .dot:nth-child(11) { --n: 10; } .dot:nth-child(12) { --n: 11; } .dot:nth-child(13) { --n: 12; }
   .dot:nth-child(14) { --n: 13; } .dot:nth-child(15) { --n: 14; }
+  .dot-group-party .dot { --n: 12; } .dot-group-party .dot:nth-child(2) { --n: 13; } .dot-group-party .dot:nth-child(3) { --n: 14; } .dot-group-party .dot:nth-child(4) { --n: 15; }
 }
 
 /* First screen: two "no" lines with crosses, one "yes" line with a tick. Round badges, unlike the square ballot box. */

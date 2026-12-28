@@ -64,7 +64,7 @@ But we think it's the wrong way round. The parish council looks after pitches, p
 <h2 id="run-h">How we are run</h2>
 <p>Our draft rules will be agreed at our founding meeting. In short:</p>
 <ul class="cards cards-3 run-cards">
-<li class="card reveal"><h3>Free to join</h3><p>Open to anyone who lives, works or studies in the parish and supports our statement. Members can't belong to another registered party, unless the committee agrees an exception, which we tell voters about.</p></li>
+<li class="card reveal"><h3>Free to join</h3><p>Open to anyone who lives, works or studies in the parish and supports our statement. Members can't belong to another registered party.</p></li>
 <li class="card reveal"><h3>Run by members</h3><p>A committee of 4 to 10 members, with a chair, secretary and treasurer. Members elect them every year.</p></li>
 <li class="card reveal"><h3>No whip</h3><p>Nobody can tell a councillor how to vote. The council's Code of Conduct always comes first.</p></li>
 <li class="card reveal"><h3>Candidates chosen fairly</h3><p>Members apply, a panel of 3, at least 2 of them from the committee, talks with them, and the committee approves candidates by majority.</p></li>

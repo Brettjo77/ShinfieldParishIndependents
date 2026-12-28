@@ -9,7 +9,7 @@ permalink: /stand-with-us/
 <p class="eyebrow">Parish council election, {{ site.electionDateText }}</p>
 <h1>Stand with us</h1>
 
-There are 4 ways to help: join as a supporter, stand for a seat, back us as an advocate, or help run the group. Supporters and advocates don't need to tell us how they vote. Candidates sign a pledge that they are not members of any other registered political party, unless we have agreed an exception and told voters. Parish before party.
+There are 4 ways to help: join as a supporter, stand for a seat, back us as an advocate, or help run the group. Supporters and advocates don't need to tell us how they vote. Candidates sign a pledge that they are not members of any other registered political party. Parish before party.
 
 <nav class="on-page" aria-label="On this page">
 <ul>
@@ -84,7 +84,7 @@ Some people can't stand, for example people who work for the parish council. We'
 Every candidate standing for Shinfield Parish Independents signs the same short pledge. It is a promise about how you work, not how you vote.
 
 <figure class="pull-quote">
-<blockquote><p>I live or work in Shinfield parish. I am not a member of any other registered political party, unless SPI has agreed an exception under clause 4.2 and I have told voters about it. If elected, I will:</p>
+<blockquote><p>I live or work in Shinfield parish. I am not a member of any other registered political party. If elected, I will:</p>
 <ul>
 <li>vote on each decision by conscience and evidence</li>
 <li>give the time the role needs, about 15 to 20 hours a month</li>

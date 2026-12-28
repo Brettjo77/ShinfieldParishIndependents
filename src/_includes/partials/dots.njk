@@ -1,4 +1,5 @@
-{#- dotsNo, dotsParty: one dot per councillor. Shape as well as colour tells them apart. -#}
-<p class="dots{% if dotsBig %} dots-big{% endif %}" role="img" aria-label="{{ dotsNo }} with no party label, {{ dotsParty }} elected for a national party">
-{%- for i in range(0, dotsNo) %}<span class="dot dot-none"></span>{% endfor %}
-{%- for i in range(0, dotsParty) %}<span class="dot dot-party"></span>{% endfor %}</p>
+{#- dotsNo, dotsParty: one dot per councillor. Each group carries its own label, and shape as well as colour tells them apart. -#}
+<div class="dots{% if dotsBig %} dots-big{% endif %}">
+<p class="dot-group dot-group-none"><span class="dot-row" aria-hidden="true">{% for i in range(0, dotsNo) %}<span class="dot dot-none"></span>{% endfor %}</span><span class="dot-cap"><strong>{{ dotsNo }}</strong> no party label</span></p>
+<p class="dot-group dot-group-party"><span class="dot-row" aria-hidden="true">{% for i in range(0, dotsParty) %}<span class="dot dot-party"></span>{% endfor %}</span><span class="dot-cap"><strong>{{ dotsParty if dotsParty else "None" }}</strong> elected for a national party</span></p>
+</div>

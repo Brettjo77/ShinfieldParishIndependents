@@ -45,7 +45,6 @@ cta: vote
 <li class="card reveal"><h3>{{ c.name }}</h3><p>{{ c.does }}</p>
 {%- set dotsNo = c.noLabel %}{% set dotsParty = c.party %}{% set dotsBig = false %}
 {% include "partials/dots.njk" %}
-<p class="dots-count"><strong>{{ c.noLabel }} of {{ c.noLabel + c.party }}</strong> have no party label</p>
 <p class="committee-chair"><strong>Chair:</strong> {{ c.chair | ph | safe }}{% if c.label %} <span class="tag tag-done">{{ c.label }}</span>{% endif %}</p></li>
 {%- endif %}
 {%- endfor %}
