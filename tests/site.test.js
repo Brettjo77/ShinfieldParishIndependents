@@ -66,6 +66,7 @@ test("colour tokens meet contrast: 4.5:1 for text, 3:1 for borders and focus", (
     ["--color-heading", "--color-bg"], ["--color-heading", "--color-surface"],
     ["--color-link", "--color-bg"], ["--color-link", "--color-surface"],
     ["--color-button-text", "--color-button-bg"], ["--color-button-secondary-text", "--color-button-secondary-bg"],
+    ["--color-button-on-dark-text", "--color-button-on-dark-bg"], ["--color-band-text", "--color-cta-bg"],
     ["--color-band-text", "--color-band-bg"], ["--color-heading", "--color-band-text"],
     ["--color-band-muted", "--color-band-bg"], ["--color-band-accent", "--color-band-bg"],
     ["--color-text", "--color-panel"], ["--color-text-muted", "--color-panel"], ["--color-link", "--color-panel"], ["--color-heading", "--color-panel"],
@@ -73,7 +74,7 @@ test("colour tokens meet contrast: 4.5:1 for text, 3:1 for borders and focus", (
     ["--color-placeholder-text", "--color-placeholder-bg"], ["--color-ballot-ink", "--color-ballot-paper"],
   ];
   const ui = [
-    ["--color-focus", "--color-bg"], ["--color-focus", "--color-surface"], ["--color-band-focus", "--color-band-bg"],
+    ["--color-focus", "--color-bg"], ["--color-focus", "--color-surface"], ["--color-band-focus", "--color-band-bg"], ["--color-band-focus", "--color-cta-bg"], ["--color-button-on-dark-bg", "--color-band-bg"], ["--color-button-on-dark-bg", "--color-cta-bg"],
     ["--color-border", "--color-surface"], ["--color-error", "--color-surface"],
   ];
   const fails = [];

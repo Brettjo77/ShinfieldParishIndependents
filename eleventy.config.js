@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { HtmlBasePlugin } from "@11ty/eleventy";
 import { isPlaceholder, record, found } from "./lib/placeholders.js";
-import { readTokens } from "./lib/tokens.js";
+import { readTokens, KIT_FILE } from "./lib/tokens.js";
 
 // Fail closed: anything that is not explicitly development or preview is treated as production.
 const ENV = ["development", "preview"].includes(process.env.ELEVENTY_ENV) ? process.env.ELEVENTY_ENV : "production";
@@ -19,7 +19,7 @@ const longDate = (iso) => {
 
 // The CSS is built from these partials, in this order, into one file.
 const CSS_PARTS = [
-  "src/assets/img/brand/spf-brand-tokens.css",
+  KIT_FILE,
   "src/assets/css/tokens.css",
   "src/assets/css/fonts.css",
   "src/assets/css/base.css",
@@ -36,7 +36,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/assets/fonts": "assets/fonts" });
   eleventyConfig.addPassthroughCopy({ "src/assets/img": "assets/img" });
   eleventyConfig.addPassthroughCopy({ "src/assets/js": "assets/js" });
-  eleventyConfig.addPassthroughCopy({ "src/assets/img/brand/spf-logo-colour.svg": "favicon.svg" });
+  eleventyConfig.addPassthroughCopy({ "src/assets/img/brand/spi-emblem.svg": "favicon.svg" });
   eleventyConfig.ignores.add("src/assets/**");
   eleventyConfig.addWatchTarget("src/assets/");
 
@@ -84,30 +84,12 @@ export default function (eleventyConfig) {
       "@type": "Organization",
       name: site.name,
       url: site.url + "/",
-      logo: site.url + "/assets/img/brand/spf-logo-colour.png",
+      logo: site.url + "/assets/img/brand/spi-emblem.png",
       slogan: site.tagline,
       areaServed: "Shinfield parish, Wokingham, England",
     };
     if (!isPlaceholder(site.facebook)) org.sameAs = [site.facebook];
     return JSON.stringify(org).replace(/</g, "\\u003c");
-  });
-
-  // The colour emblem, inline, decorative (the link around it carries the accessible name).
-  eleventyConfig.addShortcode("emblem", (fileArg, clsArg) => {
-    const file = typeof fileArg === "string" && fileArg ? fileArg : "spf-logo-colour.svg";
-    const cls = typeof clsArg === "string" && clsArg ? clsArg : "emblem";
-    let svg = fs.readFileSync(path.join("src/assets/img/brand", file), "utf8");
-    svg = svg
-      .replace(/<\?xml[^>]*\?>\s*/, "")
-      .replace(/<metadata>[\s\S]*?<\/metadata>/g, "")
-      .replace(/\s+xmlns:c2pa="[^"]*"/, "")
-      .replace(/\s+role="img"/, "")
-      .replace(/\s+aria-label="[^"]*"/, "")
-      .replace(/id="([\w-]+)"/g, 'id="hdr-$1"')
-      .replace(/url\(#([\w-]+)\)/g, "url(#hdr-$1)")
-      .replace("<svg ", `<svg class="${cls}" aria-hidden="true" focusable="false" `)
-      .replace(/\n\s*/g, "");
-    return svg;
   });
 
   eleventyConfig.on("eleventy.after", () => {

@@ -29,22 +29,22 @@ const css = `
 @font-face{font-family:B;src:url(${fontUrl("atkinson-hyperlegible-latin-700-normal.woff2")});font-weight:700}
 html,body{margin:0}
 .card{width:1200px;height:630px;box-sizing:border-box;background:${t["--color-band-bg"]};color:${t["--color-band-text"]};
-  display:grid;grid-template-columns:300px 1fr;grid-template-rows:1fr auto;column-gap:56px;padding:64px 72px 0;font-family:B,sans-serif;
+  display:grid;grid-template-columns:430px 1fr;grid-template-rows:1fr auto;column-gap:56px;padding:64px 72px 0;font-family:B,sans-serif;
   border-bottom:14px solid ${t["--color-green-rule"]}}
-.card img{width:300px;height:300px;align-self:center}
-.name{font-family:H,sans-serif;font-weight:800;font-size:84px;line-height:1;letter-spacing:-1.5px;margin:0}
+.card img{width:374px;align-self:center;background:${t["--color-logo-plate"]};border-radius:14px;padding:28px}
+.name{font-family:H,sans-serif;font-weight:800;font-size:64px;line-height:1;letter-spacing:-1.5px;margin:0}
 .tag{font-family:H,sans-serif;font-weight:700;font-size:44px;color:${t["--color-band-accent"]};margin:18px 0 0}
-.when{font-size:30px;font-weight:700;margin:34px 0 0;padding-top:20px;border-top:4px solid ${t["--color-decoration"]};display:inline-block}
+.when{font-size:27px;font-weight:700;margin:34px 0 0;padding-top:20px;border-top:4px solid ${t["--color-band-accent"]};display:inline-block}
 .text{align-self:center}
 .imprint{grid-column:1 / -1;font-size:19px;padding:18px 0 20px;border-top:1px solid ${t["--color-band-rule"]};margin-top:24px}`;
 
 const card = `<!doctype html><meta charset="utf-8"><style>${css}</style>
-<div class="card"><img src="${svgUrl("spf-logo-colour-on-dark.svg")}" alt="">
+<div class="card"><img src="${svgUrl("spi-logo.svg")}" alt="">
 <div class="text"><p class="name">${esc(site.name)}</p><p class="tag">${esc(site.tagline)}</p>
 <p class="when">Shinfield Parish Council election · ${esc(site.electionDateText.replace(/^\w+day /, ""))}</p></div>
 <p class="imprint">${esc(imprint)}</p></div>`;
 
-const icon = (size) => `<!doctype html><style>html,body{margin:0;background:transparent}img{width:${size}px;height:${size}px;display:block}</style><img src="${svgUrl("spf-logo-colour.svg")}" alt="">`;
+const icon = (size) => `<!doctype html><style>html,body{margin:0;background:transparent}img{width:${size}px;height:${size}px;display:block}</style><img src="${svgUrl("spi-emblem.svg")}" alt="">`;
 
 fs.mkdirSync(out, { recursive: true });
 const browser = await chromium.launch();

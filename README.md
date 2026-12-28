@@ -9,7 +9,7 @@ The original specification is in [`docs/brief/SPF-WEBSITE-SPEC.md`](docs/brief/S
 ## For non-developers
 
 - **Change wording or settings:** see [`docs/EDITING.md`](docs/EDITING.md).
-- **Change the logo or colours after the group decides:** see [`docs/REBRAND.md`](docs/REBRAND.md).
+- **Change the logo or colours:** see [`docs/REBRAND.md`](docs/REBRAND.md).
 - **Put the site on shinfieldparishindependents.co.uk:** see [`docs/GOING-LIVE.md`](docs/GOING-LIVE.md).
 
 ## How it works
@@ -65,7 +65,7 @@ src/_data/people.json       steering group (nobody is shown without "consent": t
 src/*.md                    one file per page
 src/_includes/              page layout and shared pieces (header, footer, imprint, form, ballot)
 src/assets/css/tokens.css   the only place colours and fonts are set
-src/assets/img/brand/       logo kit (replace these files to rebrand)
+src/assets/img/brand/       logo files and colour palettes (see docs/REBRAND.md)
 scripts/                    share card and favicon generation, post-build checks
 tests/                      automated checks
 docs/                       hand-over notes and the original brief

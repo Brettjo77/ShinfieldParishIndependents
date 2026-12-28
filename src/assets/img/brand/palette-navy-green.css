@@ -1,0 +1,17 @@
+:root {
+  /* Shinfield Parish Independents colours: navy and green, taken from the final logo (chosen by Brett, 28 Dec 2026) */
+  --spf-main: #05173A;           /* logo navy: text, headings, hero, footer */
+  --spf-accent: #025144;         /* logo green: buttons, decoration */
+  --spf-accent-text: #025144;    /* logo green for links and small text */
+  --spf-accent-on-dark: #9BD8BF; /* light tint of the logo green, for use on navy */
+  --spf-green: #2F9A78;          /* mid tint of the logo green: the rule under the hero */
+  --spf-tint: #EDF5F1;           /* light tinted panel */
+  --spf-bg: #FFFFFF;
+  --spf-on-accent: #FFFFFF;      /* text on the accent colour */
+  --spf-button-on-dark: #9BD8BF; /* the logo green is too dark to stand out on navy */
+  --spf-cta-band: #025144;       /* call-to-action band */
+  --spf-rule: #D5DFDB;
+  --spf-band-rule: #33456B;
+  --spf-font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --spf-font-body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+}

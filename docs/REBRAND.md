@@ -1,20 +1,23 @@
-# Rebranding after the group decides
+# Logo and colours
 
-The interim brand is Electric Copper with Concept B "Field and path" (Brett, 1 December 2026; it replaced Charcoal and Copper, which felt pastel). The home hero and footer are near-black, buttons are copper with dark text, panels use the light tint, and the green appears only as the thin rule under the hero (and in the logo). Everything visual comes from two places, so a rebrand touches only these:
+The logo is final (Brett, 28 December 2026). The site uses navy and green, taken from the logo (chosen by Brett, 28 December 2026). The earlier copper palette is kept in case it is ever needed.
 
 ## 1. Logo files: `src/assets/img/brand/`
 
-Replace these files with new ones **of the same names**:
+- `spi-logo.svg`: the full logo, used in the header, footer and share card
+- `spi-emblem.svg` and `.png`: the emblem on its own, used for favicons and search engines
+- `spi-emblem-bw.svg` and `.png`: the black and white emblem, used in the ballot illustration on Home
 
-- `spf-logo-colour.svg` (header emblem, favicons)
-- `spf-logo-colour-on-dark.svg` (footer, share card)
-- `spf-emblem-ballot-bw.svg` (ballot illustration on Home)
-- the matching `.png` files and lockups
-- `spf-brand-tokens.css` (the kit's colour and font values: `--spf-main`, `--spf-accent`, `--spf-accent-text`, `--spf-accent-on-dark`, `--spf-green`, `--spf-tint`, `--spf-bg`; older names are kept as aliases)
+The SVGs were traced from the final PNG artwork. If the designer supplies original vector files, replace these with files **of the same names**. The logo is dark, so on dark backgrounds it always sits on a white panel.
 
-## 2. Colour roles: `src/assets/css/tokens.css`
+## 2. Colours
 
-If the new kit uses the same variable names, nothing else changes. If the names differ, update the six `--brand-*` lines at the top so they point at the new values.
+| Palette | File in `src/assets/img/brand/` | Build with |
+|---|---|---|
+| Navy and green, from the logo (default) | `palette-navy-green.css` | nothing extra |
+| Copper | `spf-brand-tokens.css` | `BRAND_PALETTE=copper npm run build:preview` |
+
+To go back to copper, change the default from `"navy-green"` to `"copper"` in `lib/tokens.js`. The colour roles (buttons, bands, rules) are in `src/assets/css/tokens.css`.
 
 ## 3. Check
 
@@ -24,6 +27,6 @@ Open a pull request. The checks will:
 - **fail clearly** if any text or border colour pair falls below WCAG contrast (4.5:1 for text, 3:1 for borders and focus), naming the pair,
 - re-run the accessibility tests on every page.
 
-Rules that still apply: no blue, red, orange or yellow, emerald green, turquoise or teal as main colours (they read as national parties), and no Shinfield Parish Council greens (#2F4235, #BCCE62) as backgrounds, headings or buttons.
+The interim rule was: no blue, red, orange or yellow, emerald green, turquoise or teal as main colours (they read as national parties). The navy and green palette is an exception to that rule, which Brett chose. Still applies: no Shinfield Parish Council greens (#2F4235, #BCCE62) as backgrounds, headings or buttons.
 
 If the tagline changes, edit `tagline` in `src/_data/site.json`. Fonts live in `src/assets/fonts/` with `src/assets/css/fonts.css`.
