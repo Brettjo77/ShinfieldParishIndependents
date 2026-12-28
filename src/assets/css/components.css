@@ -294,3 +294,4 @@ p.photo-slot { display: grid; place-items: center; text-align: center; backgroun
   .js .page-banner img { animation: drift 16s ease-out both; }
   .story:hover .story-photo { transform: scale(1.04); }
 }
+.photo-credit { font-size: var(--step-small); max-width: none; }
