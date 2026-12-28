@@ -5,6 +5,7 @@ description: "Who we are, why we're standing for Shinfield Parish Council in May
 permalink: /about/
 cta: vote
 ---
+<div class="page-banner page-banner-high"><img src="/assets/img/places/shinfield-church.webp" alt="St Mary's Church in Shinfield from above, with its red brick tower and the village behind." width="1100" height="440"></div>
 <section class="section">
 <div class="wrap prose">
 <p class="eyebrow">Who we are</p>

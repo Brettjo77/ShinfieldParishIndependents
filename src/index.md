@@ -7,7 +7,7 @@ cta: vote
 jsonld: true
 ---
 <section class="hero hero-vote">
-<img class="hero-bg" src="/assets/img/places/school-green-centre.jpg" alt="School Green Centre in Shinfield, seen from above, with tables and orange parasols outside." width="960" height="549">
+<img class="hero-bg" src="/assets/img/places/parish-sunset.webp" alt="Shinfield from above at sunset, with homes, fields and roads stretching to the horizon." width="1200" height="545">
 <div class="wrap hero-grid">
 <div class="hero-text">
 <p class="eyebrow">Parish council election · {{ site.electionDateText }}</p>
