@@ -59,26 +59,7 @@ jsonld: true
 </div>
 </section>
 
-<section class="section section-alt" aria-labelledby="money-h">
-<div class="wrap">
-<h2 id="money-h">Your money, and what it can do</h2>
-{%- if not build.isProduction %}
-<p><mark class="placeholder">For Brett to decide: keep this money section, shorten it, or remove it?</mark></p>
-{%- endif %}
-<ul class="facts">
-<li class="reveal"><span class="fact-number">{{ site.figures.bandDRounded }}</span> <span class="fact-label">a year from a Band D home goes to the parish council</span></li>
-<li class="reveal"><span class="fact-number">{{ site.seats }}</span> <span class="fact-label">councillors decide how it is spent. None of them is paid</span></li>
-<li class="reveal"><span class="fact-number">{{ site.wardCount }}</span> <span class="fact-label">wards, and every seat is up for election</span></li>
-</ul>
-<div class="two-col">
-<div class="panel panel-can"><h3>The parish council looks after</h3><p>Pitches, play areas, halls, open spaces and allotments. It also gives grants to local clubs.</p></div>
-<div class="panel panel-cannot"><h3>What we can't do, and we won't pretend</h3><p>Roads, bins, schools and new housing are decided by Wokingham Borough Council. We tell them what residents think. We won't promise what we can't deliver.</p></div>
-</div>
-<p><a href="/what-a-councillor-does/">See what a parish councillor can do, and can't</a></p>
-</div>
-</section>
-
-<section class="section" aria-labelledby="vote-h">
+<section class="section section-alt" aria-labelledby="vote-h">
 <div class="wrap">
 <h2 id="vote-h">How to vote for us</h2>
 {% include "partials/vote-steps.njk" %}
@@ -87,7 +68,7 @@ jsonld: true
 </section>
 {%- if state.showLaunchMeeting %}
 
-<section class="section section-alt">
+<section class="section">
 <div class="wrap prose">
 <h2>Come and meet us</h2>
 <p class="meeting-when"><strong>{{ site.launchMeeting.date }}, {{ site.launchMeeting.venue }}</strong>{% if not site.launchMeeting.confirmed %} (to be confirmed){% endif %}</p>
