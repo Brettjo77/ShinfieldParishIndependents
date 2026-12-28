@@ -49,6 +49,6 @@ cta: vote
 {%- endif %}
 {%- endfor %}
 </ul>
-<p class="small-note">Source: the councillor and committee pages on the <a href="{{ site.links.parishCouncil }}">Shinfield Parish Council</a> website, checked {{ "2026-12-28" | longDate }}. "No party label" means the council's website shows no party for that councillor. It does not mean they are part of Shinfield Parish Independents. Councillors of every label do the work.</p>
+<p class="small-note">Source: the councillor and committee pages on the <a href="{{ site.links.parishCouncil }}">Shinfield Parish Council</a> website, checked {{ "2026-12-28" | longDate }}. The Facilities count comes from the committee's chair, because the website list was out of date. "No party label" means the council's website shows no party for that councillor. It does not mean they are part of Shinfield Parish Independents. Councillors of every label do the work.</p>
 </div>
 </section>
