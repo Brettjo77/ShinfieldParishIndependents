@@ -13,8 +13,8 @@ A production build stops until these have real values. The build log lists anyth
 - [ ] **Sign-up form service:** create the account yourself (the spec suggests Formspree for the form, with a UK GDPR data processing agreement), then set `form.action`, `form.provider` and `form.dataLocation`. In the service, set the redirect after submit to `https://shinfieldparishindependents.co.uk/thank-you/` and the spam/honeypot field to `_gotcha`.
 - [ ] **Privacy notice:** read `/privacy/`, set `privacy.controller` and `privacy.retainUntil`, then delete the `reviewStatus` line at the top of `src/privacy.md`.
 - [ ] **Electoral Commission guidance link** for parish candidates (`links.ecCandidateGuidance`).
-- [ ] **Community pitch goals:** confirm the status wording in `src/_data/achievements.json`.
-- [ ] Re-check every item in `achievements.json` against its source, and the precept and Band D figures (`figures`, with today's date in `lastChecked`).
+- [ ] **Community pitch goals:** confirm the wording in `src/_data/stories.json`.
+- [ ] Re-check every item in `stories.json` and `committees.json` against its source, and the precept and Band D figures (`figures`, with today's date in `lastChecked`).
 - [ ] Optional (hidden until set): `surveyUrl` and `surveyProvider`, `facebook`.
 - [ ] Set up the mailbox contact@shinfieldparishindependents.co.uk (for example with GoDaddy or Microsoft 365 email on the new domain), and check it receives mail. The site already shows this address.
 

@@ -1,0 +1,27 @@
+{#- storyLimit: how many to show (0 = all). Placeholder stories are left off the live site. -#}
+<ol class="stories">
+{%- set count = 0 %}
+{%- for s in stories | published %}
+{%- if (not storyLimit or count < storyLimit) and not (build.isProduction and (s.headline | isPh)) %}
+{%- set count = count + 1 %}
+<li class="story story-{{ s.state }} reveal">
+<p class="story-tag"><span class="tag tag-{{ s.state }}">{{ s.tag }}</span>{% if s.when %} <span class="story-when">{{ s.when }}</span>{% endif %}</p>
+<h3>{{ s.headline | ph | safe }}</h3>
+<p>{{ s.text | ph | safe }}</p>
+<details class="story-more">
+<summary>Who did what, and how to check it<span class="visually-hidden">: {{ s.headline }}</span></summary>
+<dl>
+<dt>Who did what</dt><dd>{{ s.who | ph | safe }}</dd>
+{%- if s.also %}
+<dt>Who else helped</dt><dd>{{ s.also }}</dd>
+{%- endif %}
+{%- if s.next %}
+<dt>Still to decide</dt><dd>{{ s.next | ph | safe }}</dd>
+{%- endif %}
+<dt>Check it yourself</dt><dd>{% if s.sourceUrl %}<a href="{{ s.sourceUrl }}">{{ s.source }}</a>{% else %}{{ s.source | ph | safe }}{% endif %}. Last checked {{ s.lastChecked | longDate }}.</dd>
+</dl>
+</details>
+</li>
+{%- endif %}
+{%- endfor %}
+</ol>

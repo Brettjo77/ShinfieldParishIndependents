@@ -1,0 +1,21 @@
+{%- set shown = people | consented %}
+{%- if shown.length %}
+<ul class="people">
+{%- for person in shown %}
+<li class="person reveal">
+<div class="avatar">{% if person.photo %}<img src="{{ person.photo }}" alt="" width="160" height="160" loading="lazy">{% else %}<span class="avatar-initials" aria-hidden="true">{{ person.initials }}</span>{% endif %}</div>
+<h3>{{ person.name }}</h3>
+<p class="person-ward">{{ person.ward | ph | safe }} · {{ person.role }}</p>
+<p class="person-did">{{ person.did | ph | safe }}</p>
+{%- if peopleFull and person.quote %}
+<p class="person-quote">“{{ person.quote | ph | safe }}”</p>
+{%- endif %}
+{%- if not person.consent %}
+<p class="draft-note"><mark class="placeholder">Draft only. Photo and wording to come. Hidden on the live site until {{ person.name }} agrees.</mark></p>
+{%- endif %}
+</li>
+{%- endfor %}
+</ul>
+{%- else %}
+<p>We'll add the people standing with us here once each person has agreed.</p>
+{%- endif %}

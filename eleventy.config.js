@@ -76,7 +76,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("longDate", longDate);
   eleventyConfig.addFilter("isoBefore", (a, b) => String(a) < String(b));
   eleventyConfig.addFilter("published", (items) => (items || []).filter((i) => i.publish === true));
-  eleventyConfig.addFilter("consented", (people) => (people || []).filter((p) => p.consent === true));
+  // People are only shown on the live site once they have agreed. Preview builds show everyone, marked as a draft.
+  eleventyConfig.addFilter("consented", (people) => (people || []).filter((p) => p.consent === true || ENV !== "production"));
   eleventyConfig.addFilter("json", (v) => JSON.stringify(v));
   eleventyConfig.addFilter("orgJsonLd", (site) => {
     const org = {

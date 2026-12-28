@@ -9,9 +9,9 @@ import { readTokens, contrast } from "../lib/tokens.js";
 
 const pages = htmlFiles();
 const read = (f) => fs.readFileSync(f, "utf8");
-const EXPECTED = ["/", "/about/", "/what-a-councillor-does/", "/stand-with-us/", "/have-your-say/", "/contact/", "/privacy/", "/accessibility/", "/thank-you/", "/404.html"];
+const EXPECTED = ["/", "/about/", "/local-work/", "/how-to-vote/", "/what-a-councillor-does/", "/stand-with-us/", "/have-your-say/", "/contact/", "/privacy/", "/accessibility/", "/thank-you/", "/404.html"];
 
-test("all ten pages are built", () => {
+test("all twelve pages are built", () => {
   const urls = pages.map(urlOf).sort();
   assert.deepEqual(urls, [...EXPECTED].sort());
 });

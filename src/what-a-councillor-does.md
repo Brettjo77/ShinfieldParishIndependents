@@ -10,7 +10,7 @@ cta: stand
 <p class="eyebrow">A plain English guide</p>
 <h1>What a parish councillor does</h1>
 
-Shinfield Parish Council is the most local level of government. Its councillors decide how a budget of about {{ site.figures.precept }} a year ({{ site.figures.preceptYear }}) is spent. They look after local facilities and speak up for residents to Wokingham Borough Council.
+Shinfield Parish Council is the most local level of government. In {{ site.figures.preceptYear }} it plans to spend about {{ site.figures.plannedSpend }}. Of that, {{ site.figures.precept }} comes from the parish part of council tax. They look after local facilities and speak up for residents to Wokingham Borough Council.
 
 The parish part of council tax for a Band D home is {{ site.figures.bandD }} in {{ site.figures.bandDYear }}. Councillors are unpaid volunteers.
 
@@ -30,7 +30,7 @@ The parish part of council tax for a Band D home is {{ site.figures.bandD }} in 
 <li>Look after allotments, benches, bins and noticeboards, and run community events</li>
 <li>Agree leases and licences for land and buildings, like the 58-year High Copse lease with the University of Reading, and let clubs use them</li>
 <li>Make grants to local clubs and groups: about £30,000 a year, up to £5,000 each</li>
-<li>Comment on every planning application in the parish</li>
+<li>Comment on planning applications in the parish</li>
 <li>Shape planning through the Neighbourhood Plan</li>
 <li>Spend its share of the money developers pay towards local infrastructure (the Community Infrastructure Levy) on local projects</li>
 <li>Do almost anything a person can legally do for the good of the parish, if it qualifies for the General Power of Competence (<a href="#gpc">see why this matters in 2027</a>)</li>
@@ -54,7 +54,7 @@ The parish part of council tax for a Band D home is {{ site.figures.bandD }} in 
 
 ## Where the parish has influence, but the borough decides
 
-- **Planning.** The parish council comments on every planning application in the parish, and Wokingham Borough Council decides. A clear parish response, backed by evidence, can carry real weight.
+- **Planning.** The parish council can comment on planning applications in the parish, and Wokingham Borough Council decides. A clear parish response, backed by evidence, can carry real weight.
 - **The Neighbourhood Plan.** Shinfield's plan came into force in 2017. The parish led it, and the borough must take it into account when it decides planning applications. The next council decides whether to review it.
 - **Everything else the borough runs.** Roads, schools, bins, social care and housing belong to the borough. Parish councillors press the borough on residents' behalf, and the parish office raises issues with borough officers directly.
 
@@ -71,11 +71,11 @@ You'll be offered training, and the council's clerk, a qualified professional, a
 
 ## What this looks like in Shinfield
 
-The council has agreed a 58-year lease for the High Copse sports facility with the University of Reading. 307 residents replied to the padel consultation and 94% supported it. And there's a cycling and BMX area at the Manor, on a temporary licence from the University. [See more of the council's recent work](/about/#record).
+The council has agreed a 58-year lease for the High Copse sports facility with the University of Reading. 307 residents replied to the padel consultation and 94% supported it. And young people had a free cycling trial at the Manor in 2026. [See what's been done, and who did what](/local-work/).
 
 ## Why it matters in 2027
 
-The council grows from 15 to {{ site.seats }} seats in May 2027, so {{ site.majority }} councillors make a majority. Whoever holds those seats sets the parish's priorities for 4 years. That includes whether work like the High Copse expansion, the padel plan and the Manor cycling area carries on. We think the council works best when no single party holds the majority.
+The council grows from 15 to {{ site.seats }} seats in May 2027, and every seat is up for election. Whoever is elected sets the parish's priorities for 4 years. That includes whether work like High Copse and the padel plan carries on. In 2023 nobody had to win a vote, because there were no more candidates than seats. In 2027 every seat should be earned.
 
 <h3 id="gpc">Why every seat needs a candidate</h3>
 

@@ -28,7 +28,7 @@ There are 4 ways to help: join as a supporter, stand for a seat, back us as an a
 <div class="wrap prose">
 <h2 id="stand">Could you be a parish councillor?</h2>
 
-Independents on Shinfield Parish Council have helped get real things moving: a 58-year lease for High Copse, a padel plan that 94% of 307 residents backed, and a cycling and BMX area at the Manor. We want that work to carry on, on a council that isn't run by one party. Having some councillors from parties is fine.
+The parish council has been getting things done, and councillors without a party have been at the heart of it. [See what's been done](/local-work/). We want that work to carry on, with councillors who answer to residents. Having some councillors from parties is fine.
 
 Parish councillors decide how the parish precept (the parish's share of council tax) is spent. That covers things like sports pitches, play areas, open spaces, community halls, allotments and grants to local clubs and groups. The council also comments on planning applications, but Wokingham Borough Council makes the planning decisions. [Find out what a parish councillor does](/what-a-councillor-does/).
 

@@ -21,7 +21,8 @@ after(async () => {
 
 for (const width of [360, 1280]) {
   test(`axe finds no WCAG A/AA violations at ${width}px`, async () => {
-    const context = await browser.newContext({ viewport: { width, height: 900 } });
+    // Reduced motion, so colours are checked in their final state and not part-way through a fade-in.
+    const context = await browser.newContext({ viewport: { width, height: 900 }, reducedMotion: "reduce" });
     const page = await context.newPage();
     const failures = [];
     for (const url of pages) {
@@ -63,7 +64,7 @@ test("menu button opens and closes the navigation on a phone, and the nav shows 
   const button = page.locator(".menu-button");
   assert.equal(await button.getAttribute("aria-expanded"), "false");
   assert.equal(await page.locator("#main-nav").isVisible(), false);
-  assert.equal(await page.locator(".header-actions .btn").isVisible(), true, "Get involved shows without opening the menu");
+  assert.equal(await page.locator(".header-actions .btn").isVisible(), true, "How to vote shows without opening the menu");
   await button.click();
   assert.equal(await button.getAttribute("aria-expanded"), "true");
   assert.equal(await page.locator("#main-nav").isVisible(), true);
@@ -74,7 +75,7 @@ test("menu button opens and closes the navigation on a phone, and the nav shows 
   await p2.goto(base + "/about/");
   assert.equal(await p2.locator("#main-nav").isVisible(), true);
   assert.equal(await p2.locator(".menu-button").isVisible(), false);
-  assert.equal(await p2.locator('#main-nav a[aria-current="page"]').textContent(), "About us");
+  assert.equal(await p2.locator('#main-nav a[aria-current="page"]').textContent(), "Who we are");
   await noJs.close();
 });
 

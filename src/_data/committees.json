@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Facilities",
+    "does": "Pitches, play areas, halls and open spaces",
+    "chair": "Cllr Brett Johnson",
+    "label": "No party"
+  },
+  {
+    "name": "Children and Young Adults",
+    "does": "Places and activities for young people",
+    "chair": "[[Chair's name and whether they have a party label: Brett to supply]]",
+    "label": ""
+  },
+  {
+    "name": "Arts, Culture and Events",
+    "does": "Exhibitions, events and the arts",
+    "chair": "[[Chair's name and whether they have a party label: Brett to supply]]",
+    "label": ""
+  },
+  {
+    "name": "Finance and General Purpose",
+    "does": "The budget and how money is spent",
+    "chair": "[[Chair's name and whether they have a party label: Brett to supply]]",
+    "label": ""
+  },
+  {
+    "name": "Planning and Highways",
+    "does": "The parish's comments on planning and roads",
+    "chair": "[[Chair's name and whether they have a party label: Brett to supply]]",
+    "label": ""
+  },
+  {
+    "name": "Staffing",
+    "does": "The council's staff",
+    "chair": "[[Chair's name and whether they have a party label: Brett to supply]]",
+    "label": ""
+  }
+]

@@ -24,6 +24,37 @@
     });
   }
 
+  // Movement: things rise into view as you scroll, and numbers count up. Skipped if you ask for reduced motion.
+  var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var items = document.querySelectorAll(".reveal, .ballot");
+  if (still || !("IntersectionObserver" in window)) {
+    items.forEach(function (el) { el.classList.add("in"); });
+  } else {
+    var countUp = function (el) {
+      var m = /^(\D*)(\d+)$/.exec(el.textContent.trim());
+      if (!m) return;
+      var end = Number(m[2]), start = null;
+      var tick = function (now) {
+        if (start === null) start = now;
+        var p = Math.min((now - start) / 900, 1);
+        el.textContent = m[1] + Math.round(end * (1 - Math.pow(1 - p, 3)));
+        if (p < 1) window.requestAnimationFrame(tick);
+      };
+      window.requestAnimationFrame(tick);
+    };
+    var seen = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e, i) {
+        if (!e.isIntersecting) return;
+        e.target.style.setProperty("--d", (i * 0.09) + "s");
+        e.target.classList.add("in");
+        var n = e.target.querySelector(".fact-number");
+        if (n) countUp(n);
+        seen.unobserve(e.target);
+      });
+    }, { threshold: 0.15 });
+    items.forEach(function (el) { seen.observe(el); });
+  }
+
   var form = document.querySelector("form[data-validate]");
   if (!form) return;
 

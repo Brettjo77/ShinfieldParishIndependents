@@ -41,7 +41,8 @@
   },
   "links": {
     "ecCandidateGuidance": "[[Electoral Commission guidance URL for parish candidates, Brett to confirm]]",
-    "parishCouncil": "https://www.shinfieldparish.gov.uk/"
+    "parishCouncil": "https://www.shinfieldparish.gov.uk/",
+    "wokinghamElections": "https://www.wokingham.gov.uk/council-and-meetings/elections-and-voting/parish-council-elections"
   },
   "analytics": {
     "enabled": false,
@@ -58,17 +59,46 @@
     "isoDate": "2027-01-14",
     "startTime": "19:30",
     "endTime": "21:00",
-    "venue": "Spencers Wood Village Hall, Basingstoke Road, RG7 1AJ"
+    "venue": "Spencers Wood Village Hall, Basingstoke Road, RG7 1AP"
   },
   "figures": {
-    "precept": "£667,000",
-    "preceptYear": "2025-26",
+    "precept": "£724,865",
+    "preceptYear": "2026-27",
+    "plannedSpend": "£1,273,250",
     "bandD": "£90.69",
+    "bandDRounded": "£91",
     "bandDYear": "2026-27",
-    "lastChecked": "2026-11-27"
+    "lastChecked": "2026-12-28"
   },
   "timeCommitment": "15 to 20 hours a month",
   "nominationDeadlineText": "4pm on Thursday 8 April 2027",
   "nominationDeadlineConfirmed": false,
-  "candidateContactByText": "[[date to get in touch by if you want to stand, e.g. Friday 26 February 2027]]"
+  "candidateContactByText": "[[date to get in touch by if you want to stand, e.g. Friday 26 February 2027]]",
+  "wardSeats": [
+    {
+      "ward": "Shinfield Village",
+      "seats": 6
+    },
+    {
+      "ward": "Spencers Wood and Three Mile Cross",
+      "seats": 5
+    },
+    {
+      "ward": "Shinfield North",
+      "seats": 3
+    },
+    {
+      "ward": "Grazeley",
+      "seats": 2
+    },
+    {
+      "ward": "Spencers Wood South",
+      "seats": 2
+    }
+  ],
+  "voting": {
+    "registerBy": "[[deadline to register to vote, from Wokingham's notice of election]]",
+    "postalBy": "[[deadline to apply for a postal vote]]",
+    "confirmed": false
+  }
 }

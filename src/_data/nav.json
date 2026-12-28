@@ -1,15 +1,46 @@
 {
   "main": [
-    { "text": "Home", "url": "/" },
-    { "text": "About us", "url": "/about/" },
-    { "text": "What a parish councillor does", "url": "/what-a-councillor-does/" },
-    { "text": "Stand with us", "url": "/stand-with-us/" },
-    { "text": "Have your say", "url": "/have-your-say/" },
-    { "text": "Contact", "url": "/contact/" }
+    {
+      "text": "Why vote for us",
+      "url": "/"
+    },
+    {
+      "text": "What's been done",
+      "url": "/local-work/"
+    },
+    {
+      "text": "Who we are",
+      "url": "/about/"
+    },
+    {
+      "text": "How to vote",
+      "url": "/how-to-vote/"
+    },
+    {
+      "text": "What the parish council does",
+      "url": "/what-a-councillor-does/"
+    },
+    {
+      "text": "Stand or help",
+      "url": "/stand-with-us/"
+    }
   ],
   "footer": [
-    { "text": "Privacy notice", "url": "/privacy/" },
-    { "text": "Accessibility statement", "url": "/accessibility/" },
-    { "text": "Contact", "url": "/contact/" }
+    {
+      "text": "Have your say",
+      "url": "/have-your-say/"
+    },
+    {
+      "text": "Contact",
+      "url": "/contact/"
+    },
+    {
+      "text": "Privacy notice",
+      "url": "/privacy/"
+    },
+    {
+      "text": "Accessibility statement",
+      "url": "/accessibility/"
+    }
   ]
 }

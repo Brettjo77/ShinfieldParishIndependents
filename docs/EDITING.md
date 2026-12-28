@@ -28,13 +28,7 @@ Every fact that might change is here. Text in `[[double brackets]]` is a placeho
 
 Each page is one file (`index.md` is Home). Plain paragraphs are ordinary text; leave the lines in `<angle brackets>` and `{{ curly braces }}` alone unless you know what they do. The `description:` line at the top is what search engines and link previews show (keep it 120 to 160 characters).
 
-## Council decisions Brett worked on: `src/_data/achievements.json`
-
-One block per item, in the order shown. Write `text` with the council as the subject (these are the council's decisions), and put Brett's recorded part, if any, in `role`. Fields: `title`, `text`, `role`, `status` (`complete`, `in-use`, `agreed`, `agreed-in-principle`, `in-progress`), `statusText`, `source`, `lastChecked`, `publish` (`true` or `false`).
-
-Rules: never upgrade wording ("agreed in principle" stays so until a signed document exists), always describe Brett's recorded role (led, seconded, helped negotiate), and never add anything from internal or negotiation papers.
-
-## Steering group: `src/_data/people.json`
+## People: `src/_data/people.json`
 
 Add one block per person once they have agreed in writing:
 
@@ -44,4 +38,12 @@ Add one block per person once they have agreed in writing:
 ]
 ```
 
-Nobody appears unless `"consent": true` is present.
+Nobody appears on the live site unless `"consent": true` is present. Preview builds show everyone, marked as a draft. Other fields: `initials` (shown in the circle until there is a photo), `role`, `did` (one thing they did, with the meeting date) and `quote`. Photos are shown as circles, so use a square headshot.
+
+## Stories: `src/_data/stories.json`
+
+One block per story on the home page and "What's been done". Fields: `headline`, `tag` (the status in words), `state` (`done`, `doing` or `todo`), `text` (about 30 words, what changed for residents), `who` (only what the public record supports: proposed, seconded, presented), `also`, `next`, `source`, `sourceUrl` and `lastChecked`. A story whose headline is still a `[[placeholder]]` is left off the live site. Never add anything from internal or negotiation papers.
+
+## Committee chairs: `src/_data/committees.json`
+
+A committee is left off the live site until its chair is filled in. Say "No party" only where the council lists no party for that councillor.
