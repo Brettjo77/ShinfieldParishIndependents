@@ -1,8 +1,9 @@
 /*
   Design tokens. The ONLY place colours and fonts are set.
-  Brand values come from the logo kit (src/assets/img/brand/spf-brand-tokens.css: --spf-*).
+  Palettes are in src/assets/img/brand/ (--spf-* variables).
   A rebrand replaces that kit file and, if needed, edits the role mapping below. See docs/REBRAND.md.
-  Fallback values after the commas are the interim Electric Copper pick (Brett, 1 Dec 2026, replacing Charcoal & Copper).
+  Brand values come from the palette chosen in lib/tokens.js (navy and green by default).
+  Fallback values after the commas belong to the Electric Copper palette, which relies on them.
 */
 :root {
   /* Brand */

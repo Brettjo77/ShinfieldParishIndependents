@@ -1,6 +1,6 @@
 # Logo and colours
 
-The logo is final (Brett, 28 December 2026). The colours are still being decided between two palettes, and the site can be built in either.
+The logo is final (Brett, 28 December 2026). The site uses navy and green, taken from the logo (Brett's preference, 28 December 2026). The earlier copper palette is kept as an alternative while the group gives its view.
 
 ## 1. Logo files: `src/assets/img/brand/`
 
@@ -14,10 +14,10 @@ The SVGs were traced from the final PNG artwork. If the designer supplies origin
 
 | Palette | File in `src/assets/img/brand/` | Build with |
 |---|---|---|
-| Copper (current, default) | `spf-brand-tokens.css` | nothing extra |
-| Navy and green, from the logo | `palette-navy-green.css` | `BRAND_PALETTE=navy-green npm run build:preview` |
+| Navy and green, from the logo (default) | `palette-navy-green.css` | nothing extra |
+| Copper | `spf-brand-tokens.css` | `BRAND_PALETTE=copper npm run build:preview` |
 
-To make navy and green the site's colours, change the default from `"copper"` to `"navy-green"` in `lib/tokens.js`. The colour roles (buttons, bands, rules) are in `src/assets/css/tokens.css`.
+To go back to copper, change the default from `"navy-green"` to `"copper"` in `lib/tokens.js`. The colour roles (buttons, bands, rules) are in `src/assets/css/tokens.css`.
 
 ## 3. Check
 
@@ -27,6 +27,6 @@ Open a pull request. The checks will:
 - **fail clearly** if any text or border colour pair falls below WCAG contrast (4.5:1 for text, 3:1 for borders and focus), naming the pair,
 - re-run the accessibility tests on every page.
 
-The interim rule was: no blue, red, orange or yellow, emerald green, turquoise or teal as main colours (they read as national parties). The navy and green palette is an exception to that rule and is Brett's to decide. Still applies: no Shinfield Parish Council greens (#2F4235, #BCCE62) as backgrounds, headings or buttons.
+The interim rule was: no blue, red, orange or yellow, emerald green, turquoise or teal as main colours (they read as national parties). The navy and green palette is an exception to that rule, which Brett chose. Still applies: no Shinfield Parish Council greens (#2F4235, #BCCE62) as backgrounds, headings or buttons.
 
 If the tagline changes, edit `tagline` in `src/_data/site.json`. Fonts live in `src/assets/fonts/` with `src/assets/css/fonts.css`.
