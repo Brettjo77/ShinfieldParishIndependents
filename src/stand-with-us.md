@@ -55,11 +55,12 @@ Some people can't stand, for example people who work for the parish council. We'
 ## The road to 6 May
 
 <ol class="timeline">
-<li><strong>January 2027.</strong> Founding meeting, committee elected, candidates start coming forward</li>
-<li><strong>February.</strong> We talk with possible candidates and agree a short statement of what we stand for. The aim is to confirm all {{ site.seats }} candidates by the end of February, with at least 1 in every ward</li>
-<li><strong>March.</strong> Leaflets, door knocking, meeting residents in every ward</li>
-<li><strong>Early April.</strong> Nomination papers handed in. Deadline: {{ site.nominationDeadlineText }}{% if not site.nominationDeadlineConfirmed %} (to be confirmed by Wokingham Borough Council's elections team){% endif %}</li>
-<li><strong>Thursday 6 May.</strong> Polling day{% if state.afterElection %} (held){% endif %}</li>
+<li class="reveal"><strong>Late January 2027.</strong> Founding meeting. Members elect the committee</li>
+<li class="reveal"><strong>By Friday 12 February.</strong> If you'd like to stand, get in touch by this date</li>
+<li class="reveal"><strong>By Sunday 28 February.</strong> Candidates are chosen. We aim for at least 10 confirmed, and at least 1 in every ward</li>
+<li class="reveal"><strong>March.</strong> We fill in and check your nomination papers together. Leaflets and door knocking begin</li>
+<li class="reveal"><strong>{{ site.nominationDeadlineText }}.</strong> Last moment to hand in nomination papers{% if not site.nominationDeadlineConfirmed %} (to be confirmed by Wokingham Borough Council's official notice){% endif %}. After this, nobody can be added</li>
+<li class="reveal"><strong>Thursday 6 May.</strong> Polling day{% if state.afterElection %} (held){% endif %}</li>
 </ol>
 </div>
 </section>
@@ -97,13 +98,15 @@ Every candidate standing for Shinfield Parish Independents signs the same short 
 <figcaption>Candidate pledge (draft, to be adopted at our founding meeting)</figcaption>
 </figure>
 
-## What happens next
+## From first chat to ballot paper
 
 1. Use the form below or email us.{% include "partials/contact-by.njk" %}
 2. We have an informal chat about the role, with no commitment on either side.
 3. If you'd like to go ahead, you join as a member. Membership is free. Under our draft rules, for May 2027 you only need to have joined by the time the committee approves you. For later elections, you need to have been a member for 28 days.
 4. You have a short, friendly selection chat with a panel of 3 members, at least 2 of them from the committee. We also check that you meet the legal rules for standing. The committee then approves candidates by majority. Anyone turned down gets written reasons and can ask once for another look.
-5. We help you with your nomination papers, and then we campaign together.
+5. In March we fill in your nomination papers with you and check them. One of our officers signs a certificate so that Shinfield Parish Independents appears by your name.
+6. The papers go to Wokingham Borough Council when nominations open. Your name is then on the ballot paper.
+7. We campaign together until polling day on Thursday 6 May.
 
 <p><a class="btn" href="/stand-with-us/?role=candidate#signup">Put yourself forward to stand</a></p>
 
