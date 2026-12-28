@@ -12,6 +12,7 @@ jsonld: true
 <div class="hero-text">
 <p class="eyebrow">Parish council election · {{ site.electionDateText }}</p>
 <h1>Local people looking after your parks, pitches and halls.</h1>
+<p class="hero-tag">{{ site.tagline }}.</p>
 <p class="lead">We live here. We answer to you, not to a national party.</p>
 <p class="hero-look">On 6 May, look for this name: <strong>Shinfield Parish Independents</strong></p>
 <p class="btns"><a class="btn" href="#why">Why vote for us</a> <a class="btn btn-secondary" href="/how-to-vote/">How to vote</a></p>

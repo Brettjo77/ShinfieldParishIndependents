@@ -198,6 +198,7 @@ input[type="text"], input[type="email"], select, textarea { width: 100%; font: i
   .js .hero-text > :nth-child(4) { animation-delay: 0.4s; }
   .js .hero-text > :nth-child(5) { animation-delay: 0.55s; }
   .js .hero-text > :nth-child(6) { animation-delay: 0.65s; }
+  .js .hero-text > :nth-child(7) { animation-delay: 0.75s; }
   .js .hero-ballot { animation: rise 0.8s 0.7s ease both; }
   .js .hero-ballot .ballot-cross path, .js .ballot.in .ballot-cross path { animation: draw 0.45s 1.6s ease-out both; }
   .js .hero-ballot .ballot-cross path + path, .js .ballot.in .ballot-cross path + path { animation-delay: 2s; }
@@ -214,7 +215,7 @@ input[type="text"], input[type="email"], select, textarea { width: 100%; font: i
 
 /* First screen: full-width photo behind, navy fading across it so the words always sit on solid navy */
 .hero-vote { position: relative; overflow: hidden; isolation: isolate; }
-.hero-vote h1 { font-size: clamp(2.3rem, 1.4rem + 4.4vw, 4.6rem); line-height: 1.02; letter-spacing: -0.02em; max-width: 13ch; }
+.hero-vote h1 { font-size: clamp(2.2rem, 1.4rem + 3.4vw, 3.9rem); line-height: 1.04; letter-spacing: -0.02em; max-width: 17ch; }
 .hero-bg { display: block; width: 100%; height: 210px; object-fit: cover; }
 .hero-vote { padding-top: 0; }
 .hero-vote .hero-grid { padding-top: 1.75rem; }
@@ -244,3 +245,7 @@ p.photo-slot { display: grid; place-items: center; text-align: center; backgroun
 .people-compact .avatar { width: 104px; height: 104px; }
 .people-compact .avatar-initials { font-size: var(--step-2); }
 .people-compact h3 { font-size: var(--step-0); }
+
+/* The tagline, made prominent */
+.lockup-tag { font-family: var(--font-heading); font-weight: 800; font-size: var(--step-1); color: var(--color-link); letter-spacing: -0.01em; }
+.hero-tag { font-family: var(--font-heading); font-weight: 800; font-size: var(--step-3); line-height: 1.05; color: var(--color-band-accent); margin: 0.6rem 0 0.4rem; }
