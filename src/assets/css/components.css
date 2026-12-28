@@ -336,3 +336,4 @@ p.photo-slot { display: grid; place-items: center; text-align: center; backgroun
   .hero-nos li:nth-child(1) { --d: 0.9s; } .hero-nos li:nth-child(2) { --d: 1.7s; } .hero-nos li:nth-child(3) { --d: 2.6s; }
 }
 @media (min-width: 48em) { .hero-nos { font-size: calc(var(--step-1) * 1.2); gap: 12px; } }
+.why-name { margin-top: 1.5rem; padding: 14px 18px; border-left: 6px solid var(--color-yes); background: var(--color-yes-bg); border-radius: 0 var(--radius) var(--radius) 0; max-width: 70ch; }

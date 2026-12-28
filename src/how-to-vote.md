@@ -8,7 +8,7 @@ cta: stand
 <section class="section">
 <div class="wrap">
 <p class="eyebrow">Parish council election · {{ site.electionDateText }}</p>
-<h1>How to vote for us</h1>
+<h1>How to vote for an independent</h1>
 <p class="lead">Look for <strong>Shinfield Parish Independents</strong> next to the candidate's name.</p>
 {% include "partials/vote-steps.njk" %}
 </div>
