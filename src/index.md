@@ -13,7 +13,11 @@ jsonld: true
 <p class="eyebrow">Parish council election · {{ site.electionDateText }}</p>
 <h1>Local people looking after your parks, pitches and halls.</h1>
 <p class="hero-tag">{{ site.tagline }}.</p>
-<p class="lead">No party headquarters. No orders from political parties. Just local people deciding what&rsquo;s best for Shinfield.</p>
+<ul class="hero-nos">
+<li class="no"><svg class="mark" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M7 7l10 10"/><path d="M17 7L7 17"/></svg><span>No party headquarters</span></li>
+<li class="no"><svg class="mark" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M7 7l10 10"/><path d="M17 7L7 17"/></svg><span>No orders from political parties</span></li>
+<li class="yes"><svg class="mark" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M6 12.5l4.2 4.2L18 8"/></svg><span>Just local people deciding what&rsquo;s best for Shinfield</span></li>
+</ul>
 <p class="hero-look">On 6 May, look for this name: <strong class="hero-name">Shinfield Parish Independents</strong></p>
 <p class="btns"><a class="btn" href="#why">Why vote for us</a> <a class="btn btn-secondary" href="/how-to-vote/">How to vote</a></p>
 <p class="hero-small"><a href="/stand-with-us/">Thinking of standing?</a></p>
