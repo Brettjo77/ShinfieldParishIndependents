@@ -12,7 +12,7 @@
   --brand-accent-on-dark: var(--spf-accent-on-dark, #E07024); /* copper on the near-black */
   --brand-paper: var(--spf-bg, #FFFFFF);                  /* page background */
   --brand-tint: var(--spf-tint, #FFF3EA);                 /* panels only */
-  --brand-green: var(--spf-green, #9CC23A);               /* ONE thin rule (under the hero) and the logo. Never text or a background */
+  --brand-green: var(--spf-green, #9CC23A);               /* ONE thin rule (under the hero) only. Never text or a background */
 
   /* Roles: components use these, never the brand values directly */
   --color-bg: var(--brand-paper);
@@ -23,20 +23,24 @@
   --color-heading: var(--brand-primary);
   --color-link: var(--brand-accent-strong);
   --color-button-bg: var(--brand-accent);
-  --color-button-text: var(--brand-primary);
+  --color-button-text: var(--spf-on-accent, #16191C);
+  --color-button-on-dark-bg: var(--spf-button-on-dark, #E07024); /* buttons in the hero and call-to-action band */
+  --color-button-on-dark-text: var(--brand-primary);
   --color-button-secondary-bg: var(--brand-primary);
   --color-button-secondary-text: #FFFFFF;
   --color-focus: var(--brand-primary);
   --color-border: #767C82;     /* form field borders: 3:1 on surface */
-  --color-rule: #E2DCD6;       /* thin dividers */
+  --color-rule: var(--spf-rule, #E2DCD6);       /* thin dividers */
   --color-green-rule: var(--brand-green);
   --color-decoration: var(--brand-accent);
-  --color-band-bg: var(--brand-primary);  /* hero, call-to-action bands and footer */
+  --color-band-bg: var(--brand-primary);  /* hero and footer */
+  --color-cta-bg: var(--spf-cta-band, #16191C); /* call-to-action band */
   --color-band-text: #FFFFFF;
   --color-band-muted: #C9CDD1;
   --color-band-accent: var(--brand-accent-on-dark);
   --color-band-focus: var(--brand-accent-on-dark);
-  --color-band-rule: #3A4046;
+  --color-band-rule: var(--spf-band-rule, #3A4046);
+  --color-logo-plate: #FFFFFF;  /* the logo always sits on white */
   --color-error: #A3201B;      /* error text and border; always with words */
   --color-placeholder-bg: #FFF3B0; /* highlights unfilled [[placeholders]] in preview builds */
   --color-placeholder-text: #3D2E00;
