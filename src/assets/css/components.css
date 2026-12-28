@@ -299,17 +299,18 @@ p.photo-slot { display: grid; place-items: center; text-align: center; backgroun
 /* One dot per councillor: green circle = no party label, grey square = elected for a national party. Each group is labelled. */
 .dots { display: grid; gap: 12px; margin: 0.85rem 0 0.75rem; }
 .dots .dot-group { display: grid; gap: 5px; margin: 0; max-width: none; }
-.dot-row { display: flex; flex-wrap: wrap; gap: 7px; min-height: 22px; }
+.dot-row { display: flex; flex-wrap: wrap; gap: 7px; }
+.dot-row:empty { display: none; }
 .dot { display: inline-block; width: 22px; height: 22px; box-sizing: border-box; flex: none; }
 .dot-none { border-radius: 50%; background: var(--color-yes); }
-.dot-party { border-radius: 3px; background: var(--color-text-muted); }
+.dot-party { border-radius: 3px; background: var(--color-surface); border: 3px solid var(--color-text); }
 .dot-cap { font-size: var(--step-small); font-weight: 700; line-height: 1.25; }
 .dot-group-none .dot-cap { color: var(--color-yes); }
-.dot-group-party .dot-cap { color: var(--color-text-muted); }
+.dot-group-party .dot-cap { color: var(--color-text); }
 .dots-big { gap: 18px; }
-.dots-big .dot-row { gap: 12px; min-height: 30px; }
+.dots-big .dot-row { gap: 12px; }
 .dots-big .dot { width: clamp(30px, 5vw, 46px); height: clamp(30px, 5vw, 46px); }
-.dots-big .dot-party { border-radius: 6px; }
+.dots-big .dot-party { border-radius: 6px; border-width: 5px; }
 .dots-big .dot-cap { font-size: var(--step-1); font-family: var(--font-heading); }
 .dots-key { display: flex; flex-wrap: wrap; gap: 8px 28px; font-weight: 700; max-width: none; }
 .dots-key span { display: inline-flex; align-items: center; gap: 8px; }
