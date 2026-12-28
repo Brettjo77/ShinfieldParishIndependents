@@ -15,7 +15,7 @@ cta: vote
 </div>
 <ul class="facts facts-stack">
 <li class="reveal"><span class="fact-number">{{ site.figures.bandDRounded }}</span> <span class="fact-label">a year from a Band D home goes to the parish council ({{ site.figures.bandD }} in {{ site.figures.bandDYear }})</span></li>
-<li class="reveal"><span class="fact-number">{{ site.seats }}</span> <span class="fact-label">councillors from May 2027, in {{ site.wardCount }} wards. None is paid</span></li>
+<li class="reveal"><span class="fact-number">{{ site.seats }}</span> <span class="fact-label">councillors from May 2027, in {{ site.wardCount }} wards. All are volunteers</span></li>
 <li class="reveal"><span class="fact-number">4</span> <span class="fact-label">years in each term, from May 2027 to May 2031</span></li>
 </ul>
 </div>

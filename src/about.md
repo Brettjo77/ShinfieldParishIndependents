@@ -69,7 +69,7 @@ But we think it's the wrong way round. The parish council looks after pitches, p
 <li class="card reveal"><h3>No whip</h3><p>Nobody can tell a councillor how to vote. The council's Code of Conduct always comes first.</p></li>
 <li class="card reveal"><h3>Candidates chosen fairly</h3><p>Members apply, a panel of 3, at least 2 of them from the committee, talks with them, and the committee approves candidates by majority.</p></li>
 <li class="card reveal"><h3>Open money</h3><p>Every payment needs 2 unrelated people to sign it off. We record every donation, follow the law, and take nothing from other political parties.</p></li>
-<li class="card reveal"><h3>Unpaid</h3><p>Nobody is paid. Reasonable expenses are repaid against receipts.</p></li>
+<li class="card reveal"><h3>Voluntary</h3><p>Everyone is a volunteer. Reasonable expenses are repaid against receipts.</p></li>
 </ul>
 </div>
 </section>
