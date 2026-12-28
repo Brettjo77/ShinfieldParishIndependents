@@ -46,35 +46,35 @@ But we think it's the wrong way round. The parish council looks after pitches, p
 </section>
 
 <section class="section" aria-labelledby="statement">
-<div class="wrap prose">
-<h2 id="statement">Our founding statement</h2>
-
-**Local people, local decisions, no party whip.**
-
-Shinfield Parish Council looks after the things residents use every day: sports pitches and pavilions, play areas, open spaces, allotments, community buildings, and the parish's voice on planning. In {{ site.figures.preceptYear }} it raised about {{ site.figures.precept }} through the parish part of council tax, which households in the parish pay.
-
-None of that is left or right. Padel courts, a cycling area for young people or a long lease that secures a sports ground don't belong to any national party. Parish decisions should be made by residents answering to residents, not to a party line set somewhere else. We're not against any party, and councillors from parties are welcome colleagues. We're for Shinfield parish.
-
-We stand for the parish council only. We won't stand for Wokingham Borough Council or Parliament.
-
-We deliberately don't publish a long list of policy positions, because a free vote means each councillor makes up their own mind. Our manifesto will set out a few shared priorities, taken from what residents tell us in our survey.
-
-## How we are run
-
-Our draft rules will be agreed at our founding meeting. In short, they say that:
-
-- **Membership is free** and open to anyone who lives, works or studies in the parish and supports the founding statement. Members can't belong to another registered party.
-- **A committee of 4 to 10 members** runs the group. It includes a chair, secretary and treasurer. Members elect them every year at an annual general meeting, which every member can come to.
-- **No whip.** Nobody in the group, no rule and no meeting can tell a councillor how to vote. Councillors follow the parish council's Code of Conduct, which always comes first.
-- **Candidates are chosen fairly.** Members apply, a panel of at least three committee members talks with them, and the committee approves candidates by majority.
-- **Open money.** Our money is in a bank account in the group's name. Every payment needs 2 people to sign it off, and they can't be related. We'll publish where larger donations come from, and we won't take money from any national party.
-- **Unpaid.** Nobody is paid. Reasonable expenses are repaid against receipts.
-
+<div class="wrap split">
+<p class="statement reveal" id="statement">Local people, local decisions, no party whip.</p>
+<div>
+<h2>What we stand for</h2>
+<p>Shinfield Parish Council looks after the things residents use every day: sports pitches and pavilions, play areas, open spaces, allotments, community buildings, and the parish's voice on planning.</p>
+<p>None of that is left or right. Parish decisions should be made by residents answering to residents, not to a party line set somewhere else. We're not against any party, and councillors from parties are welcome colleagues. We're for Shinfield parish.</p>
+<p>We stand for the parish council only. We won't stand for Wokingham Borough Council or Parliament.</p>
+<p>We don't publish a long list of policies, because each councillor makes up their own mind. Our manifesto will set out a few shared priorities, taken from what residents tell us.</p>
+</div>
 </div>
 </section>
 
-<section class="section section-alt" aria-labelledby="questions">
-<div class="wrap prose">
+<section class="section section-alt" aria-labelledby="run-h">
+<div class="wrap">
+<h2 id="run-h">How we are run</h2>
+<p>Our draft rules will be agreed at our founding meeting. In short:</p>
+<ul class="cards cards-3 run-cards">
+<li class="card reveal"><h3>Free to join</h3><p>Open to anyone who lives, works or studies in the parish and supports our statement. Members can't belong to another registered party.</p></li>
+<li class="card reveal"><h3>Run by members</h3><p>A committee of 4 to 10 members, with a chair, secretary and treasurer. Members elect them every year.</p></li>
+<li class="card reveal"><h3>No whip</h3><p>Nobody can tell a councillor how to vote. The council's Code of Conduct always comes first.</p></li>
+<li class="card reveal"><h3>Candidates chosen fairly</h3><p>Members apply, a panel of at least three talks with them, and the committee approves candidates by majority.</p></li>
+<li class="card reveal"><h3>Open money</h3><p>Every payment needs 2 unrelated people to sign it off. We'll publish where larger donations come from, and take nothing from any national party.</p></li>
+<li class="card reveal"><h3>Unpaid</h3><p>Nobody is paid. Reasonable expenses are repaid against receipts.</p></li>
+</ul>
+</div>
+</section>
+
+<section class="section" aria-labelledby="questions">
+<div class="wrap faq-wide">
 <h2 id="questions">Questions people ask</h2>
 <div class="faq">
 <details>
@@ -109,7 +109,7 @@ Our draft rules will be agreed at our founding meeting. In short, they say that:
 </div>
 </section>
 
-<section class="section">
+<section class="section section-alt">
 <div class="wrap prose">
 <h2>Who started it</h2>
 

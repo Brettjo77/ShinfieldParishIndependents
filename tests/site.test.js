@@ -71,6 +71,7 @@ test("colour tokens meet contrast: 4.5:1 for text, 3:1 for borders and focus", (
     ["--color-band-muted", "--color-band-bg"], ["--color-band-accent", "--color-band-bg"],
     ["--color-text", "--color-panel"], ["--color-text-muted", "--color-panel"], ["--color-link", "--color-panel"], ["--color-heading", "--color-panel"],
     ["--color-error", "--color-surface"], ["--color-error", "--color-bg"],
+    ["--color-text", "--color-yes-bg"], ["--color-text", "--color-no-bg"], ["--color-yes", "--color-yes-bg"], ["--color-no", "--color-no-bg"], ["--color-on-yesno", "--color-yes"], ["--color-on-yesno", "--color-no"],
     ["--color-placeholder-text", "--color-placeholder-bg"], ["--color-ballot-ink", "--color-ballot-paper"],
   ];
   const ui = [

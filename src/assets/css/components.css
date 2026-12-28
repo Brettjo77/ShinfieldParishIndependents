@@ -249,3 +249,37 @@ p.photo-slot { display: grid; place-items: center; text-align: center; backgroun
 /* The tagline, made prominent */
 .lockup-tag { font-family: var(--font-heading); font-weight: 800; font-size: var(--step-1); color: var(--color-link); letter-spacing: -0.01em; }
 .hero-tag { font-family: var(--font-heading); font-weight: 800; font-size: var(--step-3); line-height: 1.05; color: var(--color-band-accent); margin: 0.6rem 0 0.4rem; }
+
+/* Full-width layouts */
+.split { display: grid; gap: 28px; align-items: center; }
+@media (min-width: 56em) { .split { grid-template-columns: 1.2fr 0.8fr; gap: 56px; } }
+.facts-stack { flex-direction: column; margin: 0; gap: 20px; }
+.more-wide { margin-top: 1.5rem; }
+.more-wide p { max-width: 80ch; }
+
+/* Yes it can / no it can't. Colour is backed by words and symbols. */
+.yesno .panel { border-top-width: 8px; padding: 22px 24px; }
+.yesno .panel-can { background: var(--color-yes-bg); border-top-color: var(--color-yes); }
+.yesno .panel-cannot { background: var(--color-no-bg); border-top-color: var(--color-no); }
+.yesno h3 { display: flex; align-items: center; gap: 12px; font-size: var(--step-2); margin-top: 0; }
+.yn { display: inline-grid; place-items: center; width: 1.5em; height: 1.5em; border-radius: 50%; color: var(--color-on-yesno); font-size: 0.85em; flex: none; }
+.yn-yes { background: var(--color-yes); }
+.yn-no { background: var(--color-no); }
+.yesno ul { list-style: none; padding-left: 0; }
+.yesno li { position: relative; padding-left: 2em; max-width: none; }
+.yesno li + li { margin-top: 0.7em; }
+.yesno li::before { position: absolute; left: 0; top: 0; font-weight: 700; width: 1.4em; text-align: center; }
+.yesno .panel-can li::before { content: "✓"; color: var(--color-yes); }
+.yesno .panel-cannot li::before { content: "✕"; color: var(--color-no); }
+.panel-note { margin: 1.1rem 0 0; font-weight: 700; }
+
+.hero-look { max-width: max-content; }
+.hero-name { display: block; font-family: var(--font-heading); font-size: var(--step-2); line-height: 1.15; }
+@media (min-width: 26em) { .hero-name { white-space: nowrap; } }
+
+/* Reading pages: the text column sits in the middle of the page, not bunched to the left */
+.wrap.prose { max-width: 780px; }
+.run-cards .card h3 { margin-top: 0; }
+.statement { font-family: var(--font-heading); font-weight: 800; font-size: var(--step-3); line-height: 1.08; color: var(--color-heading); margin: 0; max-width: 14ch; }
+.faq-wide details { max-width: none; }
+.faq-wide p { max-width: 80ch; }

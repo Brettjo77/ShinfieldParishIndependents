@@ -26,9 +26,9 @@ cta: vote
 <section class="section" aria-labelledby="committees-h">
 <div class="wrap">
 <h2 id="committees-h">Who does the committee work</h2>
-<p>Most of the council's work happens in its committees. This is who chairs each one.</p>
+<p>Most of the council's work happens in its committees. All six are chaired by councillors with no party label. So is the council itself, chaired by Cllr Nigel Boyer.</p>
 {%- if not build.isProduction %}
-<p><mark class="placeholder">Draft: Brett to supply each chair, and how many committee members have no party label. Hidden on the live site until filled in.</mark></p>
+<p><mark class="placeholder">Draft: chairs taken from our review of the council minutes. Brett to confirm they are current.</mark></p>
 {%- endif %}
 <ul class="cards cards-3 committees">
 {%- for c in committees %}

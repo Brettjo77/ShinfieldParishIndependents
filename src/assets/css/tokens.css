@@ -42,6 +42,11 @@
   --color-band-focus: var(--brand-accent-on-dark);
   --color-band-rule: var(--spf-band-rule, #3A4046);
   --color-logo-plate: #FFFFFF;  /* the logo always sits on white */
+  --color-yes: #025144;        /* "yes it can": tick and panel edge, always with words */
+  --color-yes-bg: #E4F3EC;
+  --color-no: #A3201B;         /* "no it can't": cross and panel edge, always with words */
+  --color-no-bg: #FCECEA;
+  --color-on-yesno: #FFFFFF;
   --color-error: #A3201B;      /* error text and border; always with words */
   --color-placeholder-bg: #FFF3B0; /* highlights unfilled [[placeholders]] in preview builds */
   --color-placeholder-text: #3D2E00;
