@@ -51,6 +51,7 @@ jsonld: true
 <div class="wrap">
 <h2 id="who-h">Who we are</h2>
 <p>We are your neighbours. Some of us are already parish councillors, elected or chosen without a party.</p>
+<p>National parties are now standing for parish seats. We think the parish should be run by local people who care about where we live, not by party politics.</p>
 {% include "partials/people.njk" %}
 <p><a href="/about/">More about us, and why we share one name</a></p>
 </div>

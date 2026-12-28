@@ -23,6 +23,19 @@ It doesn't matter how you vote in borough or general elections. Parish work does
 </div>
 </section>
 
+<section class="section" aria-labelledby="whynow-h">
+<div class="wrap prose">
+<h2 id="whynow-h">Why now</h2>
+
+National parties are now standing candidates for parish council seats here. Four seats have gone to a national party since December 2025. That is their right, and we'll work with whoever is elected.
+
+But we think it's the wrong way round. The parish council looks after pitches, play areas and halls. It should be run by local people who care about where we live, not by party politics.
+
+{% if not build.isProduction %}<p><mark class="placeholder">For Brett: you were asked to stand for a national party and said no. If you are happy to say so, a line such as "One of us was asked to stand for a national party. He said no, and started this instead." would go here. Saying the parties "have been told" to recruit needs something we can show, such as a letter or a public statement.</mark></p>{% endif %}
+
+</div>
+</section>
+
 <section class="section section-alt" aria-labelledby="people-h">
 <div class="wrap">
 <h2 id="people-h">The people</h2>
