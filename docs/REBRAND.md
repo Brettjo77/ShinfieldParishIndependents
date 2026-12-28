@@ -1,6 +1,6 @@
 # Logo and colours
 
-The logo is final (Brett, 28 December 2026). The site uses navy and green, taken from the logo (Brett's preference, 28 December 2026). The earlier copper palette is kept as an alternative while the group gives its view.
+The logo is final (Brett, 28 December 2026). The site uses navy and green, taken from the logo (chosen by Brett, 28 December 2026). The earlier copper palette is kept in case it is ever needed.
 
 ## 1. Logo files: `src/assets/img/brand/`
 
