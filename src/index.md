@@ -20,7 +20,7 @@ jsonld: true
 </ul>
 <p class="hero-look">On 6 May, look for this name: <strong class="hero-name">Shinfield Parish Independents</strong></p>
 <p class="btns"><a class="btn" href="#why">Why vote for an independent?</a> <a class="btn btn-secondary" href="/how-to-vote/">How to vote</a></p>
-<p class="hero-small"><a href="/stand-with-us/">Thinking of standing?</a></p>
+<p class="hero-small"><a href="#wanted-h">We&rsquo;re looking for independents to stand. Could it be you?</a></p>
 </div>
 <div class="hero-art">
 <p class="countdown" data-until="{{ site.electionDate }}" hidden><span class="countdown-n"></span> <span class="countdown-label">days until you vote</span></p>
@@ -61,6 +61,26 @@ jsonld: true
 <p>National parties are now standing for parish seats. We think the parish should be run by local people who care about where we live, not by party politics.</p>
 {% include "partials/people.njk" %}
 <p><a href="/about/">More about us, and why we share one name</a></p>
+</div>
+</section>
+
+<section class="wanted" aria-labelledby="wanted-h">
+<div class="wrap split">
+<div>
+<p class="eyebrow">Could it be you?</p>
+<h2 id="wanted-h">We&rsquo;re looking for independents</h2>
+<p class="lead">We want a local independent standing in every ward. You don&rsquo;t need experience. You don&rsquo;t need a party.</p>
+<ul class="hero-nos wanted-list">
+<li class="yes reveal"><svg class="mark" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M6 12.5l4.2 4.2L18 8"/></svg><span>You live or work in Shinfield parish</span></li>
+<li class="yes reveal"><svg class="mark" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M6 12.5l4.2 4.2L18 8"/></svg><span>You belong to no political party</span></li>
+<li class="yes reveal"><svg class="mark" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M6 12.5l4.2 4.2L18 8"/></svg><span>You care about where we live</span></li>
+</ul>
+<p class="btns"><a class="btn btn-on-dark" href="/stand-with-us/?role=candidate#signup">Stand as an independent</a> <a class="btn btn-secondary" href="/stand-with-us/#signup">Suggest someone</a></p>
+</div>
+<ul class="facts facts-stack">
+<li class="reveal"><span class="fact-number">{{ site.seats }}</span> <span class="fact-label">seats to fill on the parish council</span></li>
+<li class="reveal"><span class="fact-number">{{ site.wardCount }}</span> <span class="fact-label">wards, and we want independents in every one</span></li>
+</ul>
 </div>
 </section>
 
