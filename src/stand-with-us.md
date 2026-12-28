@@ -9,7 +9,7 @@ permalink: /stand-with-us/
 <p class="eyebrow">Parish council election, {{ site.electionDateText }}</p>
 <h1>Stand with us</h1>
 
-There are 4 ways to help: join as a supporter, stand for a seat, back us as an advocate, or help run the group. Supporters and advocates don't need to tell us how they vote. Candidates sign a pledge that they are not members of any national party. Parish before party.
+There are 4 ways to help: join as a supporter, stand for a seat, back us as an advocate, or help run the group. Supporters and advocates don't need to tell us how they vote. Candidates sign a pledge that they are not members of any other registered political party, unless we have agreed an exception and told voters. Parish before party.
 
 <nav class="on-page" aria-label="On this page">
 <ul>
@@ -55,7 +55,7 @@ Some people can't stand, for example people who work for the parish council. We'
 ## The road to 6 May
 
 <ol class="timeline">
-<li><strong>January 2027.</strong> Launch meeting, steering group formed, candidates start coming forward</li>
+<li><strong>January 2027.</strong> Founding meeting, committee elected, candidates start coming forward</li>
 <li><strong>February.</strong> We talk with possible candidates and agree a short statement of what we stand for. The aim is to confirm all {{ site.seats }} candidates by the end of February, with at least 1 in every ward</li>
 <li><strong>March.</strong> Leaflets, door knocking, meeting residents in every ward</li>
 <li><strong>Early April.</strong> Nomination papers handed in. Deadline: {{ site.nominationDeadlineText }}{% if not site.nominationDeadlineConfirmed %} (to be confirmed by Wokingham Borough Council's elections team){% endif %}</li>
@@ -84,12 +84,14 @@ Some people can't stand, for example people who work for the parish council. We'
 Every candidate standing for Shinfield Parish Independents signs the same short pledge. It is a promise about how you work, not how you vote.
 
 <figure class="pull-quote">
-<blockquote><p>I live or work in Shinfield parish. I am not a member of any national political party. I will:</p>
+<blockquote><p>I live or work in Shinfield parish. I am not a member of any other registered political party, unless SPI has agreed an exception under clause 4.2 and I have told voters about it. If elected, I will:</p>
 <ul>
-<li>vote on the evidence and my conscience</li>
-<li>go to council meetings</li>
+<li>vote on each decision by conscience and evidence</li>
+<li>give the time the role needs, about 15 to 20 hours a month</li>
+<li>attend council meetings</li>
 <li>declare my interests</li>
-<li>do councillor training</li>
+<li>complete councillor training</li>
+<li>follow the council&rsquo;s Code of Conduct</li>
 <li>explain my decisions to residents in plain English</li>
 </ul></blockquote>
 <figcaption>Candidate pledge (draft, to be adopted at our founding meeting)</figcaption>
@@ -99,8 +101,8 @@ Every candidate standing for Shinfield Parish Independents signs the same short 
 
 1. Use the form below or email us.{% include "partials/contact-by.njk" %}
 2. We have an informal chat about the role, with no commitment on either side.
-3. If you'd like to go ahead, you join as a member. Membership is free. Under our draft rules, there is no waiting time to stand in May 2027. After that election, you need to have been a member for 28 days before you can be selected.
-4. You have a short, friendly selection chat with at least 3 members of the steering group. We also check that you meet the legal rules for standing.
+3. If you'd like to go ahead, you join as a member. Membership is free. Under our draft rules, for May 2027 you only need to have joined by the time the committee approves you. For later elections, you need to have been a member for 28 days.
+4. You have a short, friendly selection chat with a panel of 3 members, at least 2 of them from the committee. We also check that you meet the legal rules for standing. The committee then approves candidates by majority. Anyone turned down gets written reasons and can ask once for another look.
 5. We help you with your nomination papers, and then we campaign together.
 
 <p><a class="btn" href="/stand-with-us/?role=candidate#signup">Put yourself forward to stand</a></p>
@@ -131,7 +133,7 @@ Do as much or as little as you like. We'll never sell your details or pass them 
 <div class="wrap">
 <div class="prose">
 <h2 id="help-run">Help run Shinfield Parish Independents</h2>
-<p>The paperwork is the easy part. The hard part is a credible team and a good candidate in every ward. We need a steering group of 5 to 10 people, and a wider circle who can give a few hours when it counts. You can help without ever standing.</p>
+<p>The paperwork is the easy part. The hard part is a credible team and a good candidate in every ward. We need a committee of 4 to 10 people, elected at our founding meeting, and a wider circle who can give a few hours when it counts. You can help without ever standing.</p>
 </div>
 <ul class="cards cards-4">
 <li class="card"><h3>Leader</h3><p>The public face of the group and its contact with the Electoral Commission. Named on the Commission's public register.</p></li>
