@@ -507,3 +507,4 @@ p.photo-slot { display: grid; place-items: center; text-align: center; backgroun
   .js .mini-figs .fig-you { animation: you 3s ease-in-out infinite; }
   .js .mini-poster .poster-roles { display: grid; justify-items: center; }
 }
+.why h2 { max-width: none; font-size: clamp(1.4rem, 0.6rem + 1.75vw, 1.9rem); letter-spacing: -0.01em; }
