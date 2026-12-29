@@ -51,7 +51,7 @@ jsonld: true
 <p><a href="/what-a-councillor-does/">What a parish councillor can do</a></p>
 </div>
 </div>
-<p class="why-so">We&rsquo;re independents, standing together under one name. There&rsquo;s no national party behind us, no party line and no party pressure. We share a name so you can find us on the ballot paper. The law says a group has to register as a party to do that, so {% if site.ecRegistered %}we have{% else %}we are{% endif %}. That&rsquo;s the only reason.</p>
+<p class="why-so"><span>We&rsquo;re independents, standing together under one name.</span> <span>There&rsquo;s no national party behind us, no party line and no party pressure.</span> <span>We share a name so you can find us on the ballot paper.</span> <span>The law says a group has to register as a party to do that, so {% if site.ecRegistered %}we have{% else %}we are{% endif %}.</span> <span>That&rsquo;s the only reason.</span></p>
 </div>
 </section>
 
