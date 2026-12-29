@@ -431,3 +431,28 @@ p.photo-slot { display: grid; place-items: center; text-align: center; backgroun
 .hero-art .hero-name { white-space: normal; }
 @media (min-width: 56em) { .hero-vote .hero-grid { grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); } .hero-art .hero-look { font-size: var(--step-0, 1rem); } }
 .hero-sub { font-size: var(--step-1); max-width: 30em; margin: 0.6rem 0 0; }
+
+/* "Could it be you?" poster in the looking-for-independents band */
+.poster { background: var(--color-surface); color: var(--color-text); border-radius: 14px; padding: 1.75rem 1.5rem; text-align: center; max-width: 26rem; justify-self: center; box-shadow: 10px 10px 0 var(--color-band-accent); }
+.poster p { margin: 0 auto; max-width: none; }
+.poster-kicker { font-weight: 700; font-size: var(--step-small); text-transform: uppercase; letter-spacing: 0.06em; color: var(--color-link); }
+.poster-figs { display: flex; justify-content: center; align-items: flex-end; gap: 6px; margin-block: 1rem 0.5rem !important; }
+.poster-figs .fig { width: 30px; }
+.poster-figs .fig-you { width: 46px; fill: var(--color-surface); stroke: var(--color-yes); stroke-width: 2; stroke-dasharray: 3 3; }
+.poster-title { font-family: var(--font-heading); font-weight: 800; font-size: clamp(2rem, 1.4rem + 2.4vw, 3rem); line-height: 1.05; color: var(--color-heading); }
+.poster-roles { display: none; }
+.poster-roles-all, .poster-roles { font-family: var(--font-heading); font-weight: 700; font-size: var(--step-1); color: var(--color-link); margin-block: 0.5rem !important; }
+.poster-foot { margin-block: 0.25rem 1rem !important; }
+@keyframes you { 0%, 25% { fill: var(--color-surface); stroke-dasharray: 3 3; } 45%, 85% { fill: var(--color-yes); stroke-dasharray: 0; } 100% { fill: var(--color-surface); stroke-dasharray: 3 3; } }
+@keyframes role { 0% { opacity: 0; transform: translateY(10px); } 3%, 14% { opacity: 1; transform: none; } 17%, 100% { opacity: 0; transform: translateY(-10px); } }
+@media (prefers-reduced-motion: no-preference) {
+  .js .poster { transform: rotate(-1.5deg); }
+  .js .poster-figs .fig { opacity: 1; animation: none; }
+  .js .poster-figs .fig-you { animation: you 3s ease-in-out infinite; }
+  .js .poster-roles-all { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .js .poster-roles { display: grid; }
+  .js .poster-roles span { grid-area: 1 / 1; opacity: 0; animation: role 18s linear infinite; }
+  .js .poster-roles span:nth-child(2) { animation-delay: 3s; } .js .poster-roles span:nth-child(3) { animation-delay: 6s; }
+  .js .poster-roles span:nth-child(4) { animation-delay: 9s; } .js .poster-roles span:nth-child(5) { animation-delay: 12s; }
+  .js .poster-roles span:nth-child(6) { animation-delay: 15s; }
+}

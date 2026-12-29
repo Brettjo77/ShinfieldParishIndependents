@@ -73,7 +73,7 @@ jsonld: true
 <section class="wanted" aria-labelledby="wanted-h">
 <div class="wrap split">
 <div>
-<p class="eyebrow">Could it be you?</p>
+<p class="eyebrow">Stand with us</p>
 <h2 id="wanted-h">We&rsquo;re looking for independents</h2>
 <p class="lead">We want a local independent standing in every ward. You don&rsquo;t need experience. You don&rsquo;t need a party.</p>
 <ul class="hero-nos wanted-list">
@@ -83,10 +83,15 @@ jsonld: true
 </ul>
 <p class="btns"><a class="btn btn-on-dark" href="/stand-with-us/?role=candidate#signup">Stand as an independent</a> <a class="btn btn-secondary" href="/stand-with-us/#signup">Suggest someone</a></p>
 </div>
-<ul class="facts facts-stack">
-<li class="reveal"><span class="fact-number">{{ site.seats }}</span> <span class="fact-label">seats to fill on the parish council</span></li>
-<li class="reveal"><span class="fact-number">{{ site.wardCount }}</span> <span class="fact-label">wards, and we want independents in every one</span></li>
-</ul>
+<div class="poster reveal">
+<p class="poster-kicker">{{ site.seats }} seats. {{ site.wardCount }} wards. One could be yours.</p>
+<p class="poster-figs"><svg class="fig fig-none" viewBox="0 0 24 34" width="24" height="34" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></svg><svg class="fig fig-none" viewBox="0 0 24 34" width="24" height="34" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></svg><svg class="fig fig-none" viewBox="0 0 24 34" width="24" height="34" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></svg><svg class="fig fig-you" viewBox="0 0 24 34" width="24" height="34" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></svg><svg class="fig fig-none" viewBox="0 0 24 34" width="24" height="34" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></svg><svg class="fig fig-none" viewBox="0 0 24 34" width="24" height="34" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></svg><svg class="fig fig-none" viewBox="0 0 24 34" width="24" height="34" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></svg></p>
+<p class="poster-title">Could it be you?</p>
+<p class="poster-roles-all">A parent. A dog walker. A coach. A carer. A shop worker. A retired teacher. A neighbour.</p>
+<p class="poster-roles" aria-hidden="true"><span>A parent.</span><span>A dog walker.</span><span>A coach.</span><span>A carer.</span><span>A shop worker.</span><span>A retired teacher.</span></p>
+<p class="poster-foot">You don&rsquo;t need experience. You need to care about where we live.</p>
+<p><a class="btn" href="/stand-with-us/?role=candidate#signup">Yes, tell me more</a></p>
+</div>
 </div>
 </section>
 
