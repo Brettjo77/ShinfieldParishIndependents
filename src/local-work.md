@@ -5,7 +5,7 @@ description: "What Shinfield Parish Council has been getting done, who did what,
 permalink: /local-work/
 cta: vote
 ---
-<div class="page-banner"><img src="/assets/img/places/school-green-centre.webp" alt="School Green Centre in Shinfield, seen from above, with tables and orange parasols outside." width="960" height="549"></div>
+<div class="page-banner"><img src="/assets/img/places/manor-trails-wide.webp" alt="The Manor Trail Park from above: bike trails winding through rough grass beside a playing field." width="960" height="336"></div>
 <section class="section">
 <div class="wrap">
 <p class="eyebrow">What's been done</p>

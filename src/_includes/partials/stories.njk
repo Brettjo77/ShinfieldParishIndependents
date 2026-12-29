@@ -10,7 +10,7 @@
 {%- elif s.photoWanted and not build.isProduction %}
 <p class="story-photo photo-slot"><mark class="placeholder">Photo to come: {{ s.photoWanted }}</mark></p>
 {%- endif %}
-<p class="story-tag"><span class="tag tag-{{ s.state }}">{{ s.tag }}</span>{% if s.when %} <span class="story-when">{{ s.when }}</span>{% endif %}</p>
+<p class="story-tag">{% if s.when %}<span class="story-when">{{ s.when }}</span> {% endif %}<span class="story-status">{{ s.tag }}</span></p>
 <h3>{{ s.headline | ph | safe }}</h3>
 <p>{{ s.text | ph | safe }}</p>
 <details class="story-more">

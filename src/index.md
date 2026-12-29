@@ -18,10 +18,10 @@ jsonld: true
 <li class="no"><svg class="mark" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M7 7l10 10"/><path d="M17 7L7 17"/></svg><span>No orders from political parties</span></li>
 <li class="yes"><svg class="mark" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M6 12.5l4.2 4.2L18 8"/></svg><span>Just local people deciding what&rsquo;s best for Shinfield</span></li>
 </ul>
-<p class="hero-look">On 6 May, look for this name: <strong class="hero-name">Shinfield Parish Independents</strong></p>
 <p class="btns"><a class="btn" href="/about/#why">Why vote for an independent?</a> <a class="btn btn-secondary" href="/how-to-vote/">How to vote</a></p>
 </div>
 <div class="hero-art">
+<p class="hero-look">On 6 May, look for this name: <strong class="hero-name">Shinfield Parish Independents</strong></p>
 <p class="countdown" data-until="{{ site.electionDate }}" hidden><span class="countdown-n"></span> <span class="countdown-label">days until you vote</span></p>
 </div>
 </div>
@@ -30,41 +30,32 @@ jsonld: true
 <section class="section why" aria-labelledby="why-h">
 <div class="wrap">
 <p class="eyebrow">Why we exist</p>
-<h2 id="why-h">Most of your parish council has no party. We want to keep it that way.</h2>
+<h2 id="why-h">A parish council should be regular local people. We want to keep it that way.</h2>
 <div class="why-grid">
-<div class="why-card reveal">
-<h3><span class="why-num">1</span> Your council today</h3>
-{%- set dotsNo = 11 %}{% set dotsParty = 4 %}{% set dotsBig = false %}
-{% include "partials/dots.njk" %}
-<p>There are 15 parish councillors. One dot is one councillor.</p>
+<div class="why-card why-card-wide reveal">
+<h3>Your parish council today, and from May</h3>
+{%- set figNo = 11 %}{% set figParty = 4 %}{% set figNew = 3 %}
+{% include "partials/figures.njk" %}
+<p>One figure is one seat. Today there are 15 councillors. On {{ site.electionDate | longDate }} the council grows to {{ site.seats }} seats, and you choose who fills every one.</p>
 </div>
 <div class="why-card reveal">
-<h3><span class="why-num">2</span> What that council has done</h3>
-<ul class="why-list">
-<li>Deardon Orchard rejuvenated</li>
-<li>Community goals on a free pitch</li>
-<li>Somewhere for kids to ride their bikes</li>
-<li>A long lease that keeps High Copse for sport</li>
-</ul>
-<p>The whole council agreed these. Councillors with no party label proposed or chaired much of the work. <a href="/local-work/">See who did what</a></p>
-</div>
-<div class="why-card reveal">
-<h3><span class="why-num">3</span> What is changing</h3>
+<h3>What is changing</h3>
 <p>National parties are now standing for parish seats. Four seats have gone to a national party since December 2025.</p>
-<p>On {{ site.electionDate | longDate }}, all {{ site.seats }} seats are up for election.</p>
+<p>We are not against that. We want a balance, so no one party runs the parish.</p>
+<p>This is a parish council. It decides parish things, like pitches, play areas and halls. <a href="/what-a-councillor-does/">What a parish councillor can do</a></p>
 </div>
 </div>
-<p class="why-so">Party councillors are welcome, and we work with them. But we don&rsquo;t think any one party should run the parish. So local independents are standing together, under one name you can find on the ballot paper.</p>
+<p class="why-so">So local independents are standing together, under one name you can find on the ballot paper. No party pressure. Just people who live here.</p>
 </div>
 </section>
 
 <section class="section section-alt" aria-labelledby="done-h">
 <div class="wrap">
 <h2 id="done-h">What independent councillors have helped do</h2>
-<p>These were decisions of the whole parish council. Tap any story to see who did what, and how to check it.</p>
-{% set storyLimit = 4 %}
+<p>Two examples. These were decisions of the whole parish council.</p>
+{% set storyLimit = 2 %}
 {% include "partials/stories.njk" %}
-<p><a class="btn btn-secondary" href="/local-work/">See everything that's been done</a></p>
+<p><a class="btn btn-secondary" href="/local-work/">See everything that&rsquo;s been done</a></p>
 </div>
 </section>
 

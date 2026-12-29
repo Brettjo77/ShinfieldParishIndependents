@@ -1,0 +1,9 @@
+{#- One figure per seat. figNo: no party label, figParty: elected for a national party, figNew: new seats nobody holds yet. Words carry the meaning; the figures are decoration. -#}
+{%- macro fig(kind) -%}<svg class="fig fig-{{ kind }}" viewBox="0 0 24 34" width="24" height="34" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></svg>{%- endmacro -%}
+<div class="figs">
+<p class="fig-group fig-group-none"><span class="fig-row">{% for i in range(0, figNo) %}{{ fig("none") }}{% endfor %}</span><span class="fig-cap"><strong>{{ figNo }}</strong> with no party label</span></p>
+<p class="fig-group fig-group-party"><span class="fig-row">{% for i in range(0, figParty) %}{{ fig("party") }}{% endfor %}</span><span class="fig-cap"><strong>{{ figParty }}</strong> elected for a national party</span></p>
+{%- if figNew %}
+<p class="fig-group fig-group-new"><span class="fig-row">{% for i in range(0, figNew) %}{{ fig("new") }}{% endfor %}</span><span class="fig-cap"><strong>{{ figNew }}</strong> new seats from May 2027</span></p>
+{%- endif %}
+</div>

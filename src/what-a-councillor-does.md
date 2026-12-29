@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
 title: "What a parish councillor can do · Shinfield Parish Independents"
-description: "Plain English guide to Shinfield Parish Council: its budget, what it can and can't do, what the job of a parish councillor involves, and why 2027 matters."
+description: "Plain English guide to Shinfield Parish Council: its budget, what it can and can't do, what being a parish councillor involves, and why 2027 matters."
 permalink: /what-a-councillor-does/
 cta: vote
 ---
@@ -66,7 +66,8 @@ cta: vote
 
 <section class="section section-alt" aria-labelledby="job-h">
 <div class="wrap">
-<h2 id="job-h">What the job involves</h2>
+<h2 id="job-h">What being a councillor involves</h2>
+<p>It is not a job. Councillors are volunteers and are not paid.</p>
 <p>Expect around {{ site.timeCommitment }}, mostly on weekday evenings. Many councillors also work full time.</p>
 <ul class="cards cards-4">
 <li class="card reveal"><h3>Full council</h3><p>Once a month, 2 to 3 hours. Open to the public.</p></li>
