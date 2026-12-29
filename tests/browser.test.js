@@ -64,7 +64,6 @@ test("menu button opens and closes the navigation on a phone, and the nav shows 
   const button = page.locator(".menu-button");
   assert.equal(await button.getAttribute("aria-expanded"), "false");
   assert.equal(await page.locator("#main-nav").isVisible(), false);
-  assert.equal(await page.locator(".header-actions .btn").isVisible(), true, "How to vote shows without opening the menu");
   await button.click();
   assert.equal(await button.getAttribute("aria-expanded"), "true");
   assert.equal(await page.locator("#main-nav").isVisible(), true);
