@@ -41,7 +41,7 @@ jsonld: true
 <ul class="swing-key">
 <li><span class="key key-none"></span> Today: 11 councillors with no party label</li>
 <li><span class="key key-party"></span> Today: 4 elected for a national party</li>
-<li><span class="key key-open"></span> {{ site.electionDate | longDate }}: {{ site.seats }} seats, all open. {{ site.majority or 10 }} make a majority.</li>
+<li><span class="key key-open"></span> {{ site.electionDate | longDate }}: {{ site.seats }} seats, all open.</li>
 </ul>
 </div>
 <div class="why-card reveal">
@@ -92,7 +92,7 @@ jsonld: true
 <p class="poster-figs"><svg class="fig fig-none" viewBox="0 0 24 34" width="24" height="34" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></svg><svg class="fig fig-none" viewBox="0 0 24 34" width="24" height="34" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></svg><svg class="fig fig-none" viewBox="0 0 24 34" width="24" height="34" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></svg><svg class="fig fig-you" viewBox="0 0 24 34" width="24" height="34" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></svg><svg class="fig fig-none" viewBox="0 0 24 34" width="24" height="34" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></svg><svg class="fig fig-none" viewBox="0 0 24 34" width="24" height="34" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></svg><svg class="fig fig-none" viewBox="0 0 24 34" width="24" height="34" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></svg></p>
 <p class="poster-title">Could it be you?</p>
 <p class="poster-roles-all">A parent. A nurse. A renter. A farmer. Someone new to the village. Someone who has lived here all their life.</p>
-<p class="poster-roles" aria-hidden="true"><span style="--i:0">A parent.</span><span style="--i:1">A nurse.</span><span style="--i:2">Someone new to the village.</span><span style="--i:3">A grandparent.</span><span style="--i:4">A builder.</span><span style="--i:5">A student.</span><span style="--i:6">Made Shinfield your home.</span><span style="--i:7">A carer.</span><span style="--i:8">A small business owner.</span><span style="--i:9">A renter.</span><span style="--i:10">A dog walker.</span><span style="--i:11">A teacher.</span><span style="--i:12">Someone who works from home.</span><span style="--i:13">A farmer.</span><span style="--i:14">A first-time buyer.</span><span style="--i:15">A coach.</span><span style="--i:16">A shop worker.</span><span style="--i:17">A volunteer.</span><span style="--i:18">A gardener.</span><span style="--i:19">Retired.</span><span style="--i:20">Lived here all your life.</span></p>
+{% include "partials/roles.njk" %}
 <p class="poster-foot">You don&rsquo;t need experience. You need to care about where we live.</p>
 <p><a class="btn" href="/stand-with-us/?role=candidate#signup">Yes, tell me more</a></p>
 </div>

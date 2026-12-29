@@ -1,38 +1,39 @@
-{#- Seat meter: 18 seats on an arc. Still picture = every seat open. With motion, it starts on today's 15 and a needle sweeps them open. Not a forecast: the needle ends straight up. -#}
-<svg class="swing" viewBox="0 0 360 200" role="img" aria-labelledby="swing-t">
+{#- Seat meter: 18 seats on an arc, one figure each. Still picture = every seat open (dashed). With motion it holds on today's council (11 green, 4 dark), then a needle sweeps the seats open. Not a forecast: the needle ends straight up. -#}
+<svg class="swing" viewBox="0 0 360 204" role="img" aria-labelledby="swing-t">
 <title id="swing-t">Today the parish council has 15 councillors: 11 with no party label and 4 elected for a national party. On polling day all 18 seats are up for election.</title>
-<circle class="seat seat-open" style="--i:0" cx="30.6" cy="162.9" r="10.5"/>
-<circle class="seat seat-today seat-none" style="--i:0" cx="30.6" cy="162.9" r="10.5"/>
-<circle class="seat seat-open" style="--i:1" cx="35.1" cy="137.2" r="10.5"/>
-<circle class="seat seat-today seat-none" style="--i:1" cx="35.1" cy="137.2" r="10.5"/>
-<circle class="seat seat-open" style="--i:2" cx="44.1" cy="112.6" r="10.5"/>
-<circle class="seat seat-today seat-none" style="--i:2" cx="44.1" cy="112.6" r="10.5"/>
-<circle class="seat seat-open" style="--i:3" cx="57.1" cy="90.0" r="10.5"/>
-<circle class="seat seat-today seat-none" style="--i:3" cx="57.1" cy="90.0" r="10.5"/>
-<circle class="seat seat-open" style="--i:4" cx="73.9" cy="69.9" r="10.5"/>
-<circle class="seat seat-today seat-none" style="--i:4" cx="73.9" cy="69.9" r="10.5"/>
-<circle class="seat seat-open" style="--i:5" cx="94.0" cy="53.1" r="10.5"/>
-<circle class="seat seat-today seat-none" style="--i:5" cx="94.0" cy="53.1" r="10.5"/>
-<circle class="seat seat-open" style="--i:6" cx="116.6" cy="40.1" r="10.5"/>
-<circle class="seat seat-today seat-none" style="--i:6" cx="116.6" cy="40.1" r="10.5"/>
-<circle class="seat seat-open" style="--i:7" cx="141.2" cy="31.1" r="10.5"/>
-<circle class="seat seat-today seat-none" style="--i:7" cx="141.2" cy="31.1" r="10.5"/>
-<circle class="seat seat-open" style="--i:8" cx="166.9" cy="26.6" r="10.5"/>
-<circle class="seat seat-today seat-none" style="--i:8" cx="166.9" cy="26.6" r="10.5"/>
-<circle class="seat seat-open" style="--i:9" cx="193.1" cy="26.6" r="10.5"/>
-<circle class="seat seat-today seat-none" style="--i:9" cx="193.1" cy="26.6" r="10.5"/>
-<circle class="seat seat-open" style="--i:10" cx="218.8" cy="31.1" r="10.5"/>
-<circle class="seat seat-today seat-none" style="--i:10" cx="218.8" cy="31.1" r="10.5"/>
-<circle class="seat seat-open" style="--i:11" cx="243.4" cy="40.1" r="10.5"/>
-<circle class="seat seat-today seat-party" style="--i:11" cx="243.4" cy="40.1" r="10.5"/>
-<circle class="seat seat-open" style="--i:12" cx="266.0" cy="53.1" r="10.5"/>
-<circle class="seat seat-today seat-party" style="--i:12" cx="266.0" cy="53.1" r="10.5"/>
-<circle class="seat seat-open" style="--i:13" cx="286.1" cy="69.9" r="10.5"/>
-<circle class="seat seat-today seat-party" style="--i:13" cx="286.1" cy="69.9" r="10.5"/>
-<circle class="seat seat-open" style="--i:14" cx="302.9" cy="90.0" r="10.5"/>
-<circle class="seat seat-today seat-party" style="--i:14" cx="302.9" cy="90.0" r="10.5"/>
-<circle class="seat seat-open seat-new" style="--i:15" cx="315.9" cy="112.6" r="10.5"/>
-<circle class="seat seat-open seat-new" style="--i:16" cx="324.9" cy="137.2" r="10.5"/>
-<circle class="seat seat-open seat-new" style="--i:17" cx="329.4" cy="162.9" r="10.5"/>
-<g class="needle"><path d="M175 176 L180 58 L185 176 Z"/></g><circle class="needle-hub" cx="180" cy="176" r="11"/>
+<g class="seat seat-open" style="--i:0" transform="translate(19.0 153.2) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-today seat-none" style="--i:0" transform="translate(19.0 153.2) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-open" style="--i:1" transform="translate(23.6 127.1) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-today seat-none" style="--i:1" transform="translate(23.6 127.1) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-open" style="--i:2" transform="translate(32.6 102.2) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-today seat-none" style="--i:2" transform="translate(32.6 102.2) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-open" style="--i:3" transform="translate(45.9 79.2) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-today seat-none" style="--i:3" transform="translate(45.9 79.2) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-open" style="--i:4" transform="translate(62.9 58.9) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-today seat-none" style="--i:4" transform="translate(62.9 58.9) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-open" style="--i:5" transform="translate(83.2 41.9) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-today seat-none" style="--i:5" transform="translate(83.2 41.9) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-open" style="--i:6" transform="translate(106.2 28.6) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-today seat-none" style="--i:6" transform="translate(106.2 28.6) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-open" style="--i:7" transform="translate(131.1 19.6) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-today seat-none" style="--i:7" transform="translate(131.1 19.6) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-open" style="--i:8" transform="translate(157.2 15.0) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-today seat-none" style="--i:8" transform="translate(157.2 15.0) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-open" style="--i:9" transform="translate(183.6 15.0) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-today seat-none" style="--i:9" transform="translate(183.6 15.0) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-open" style="--i:10" transform="translate(209.7 19.6) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-today seat-none" style="--i:10" transform="translate(209.7 19.6) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-open" style="--i:11" transform="translate(234.6 28.6) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-today seat-party" style="--i:11" transform="translate(234.6 28.6) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-open" style="--i:12" transform="translate(257.6 41.9) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-today seat-party" style="--i:12" transform="translate(257.6 41.9) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-open" style="--i:13" transform="translate(277.9 58.9) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-today seat-party" style="--i:13" transform="translate(277.9 58.9) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-open" style="--i:14" transform="translate(294.9 79.2) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-today seat-party" style="--i:14" transform="translate(294.9 79.2) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-open seat-new" style="--i:15" transform="translate(308.2 102.2) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-open seat-new" style="--i:16" transform="translate(317.2 127.1) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="seat seat-open seat-new" style="--i:17" transform="translate(321.8 153.2) scale(0.8)"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></g>
+<g class="swing-labels" aria-hidden="true"><text class="swing-n swing-n-none" x="96" y="128" text-anchor="middle">11</text><text class="swing-l swing-n-none" x="96" y="144" text-anchor="middle">No party label</text><text class="swing-n" x="268" y="128" text-anchor="middle">4</text><text class="swing-l" x="268" y="144" text-anchor="middle">National party</text></g>
+<g class="needle"><path d="M175 180 L180 68 L185 180 Z"/></g><circle class="needle-hub" cx="180" cy="180" r="11"/>
 </svg>

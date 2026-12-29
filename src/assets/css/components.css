@@ -440,7 +440,7 @@ p.photo-slot { display: grid; place-items: center; text-align: center; backgroun
 .poster-figs .fig { width: 30px; }
 .poster-figs .fig-you { width: 46px; fill: var(--color-surface); stroke: var(--color-yes); stroke-width: 2; stroke-dasharray: 3 3; }
 .poster-title { font-family: var(--font-heading); font-weight: 800; font-size: clamp(2rem, 1.4rem + 2.4vw, 3rem); line-height: 1.05; color: var(--color-heading); }
-.poster-roles { display: none; }
+.poster-roles { display: none; white-space: nowrap; }
 .poster-roles-all, .poster-roles { font-family: var(--font-heading); font-weight: 700; font-size: var(--step-1); color: var(--color-link); margin-block: 0.5rem !important; }
 .poster-foot { margin-block: 0.25rem 1rem !important; }
 @keyframes you { 0%, 25% { fill: var(--color-surface); stroke-dasharray: 3 3; } 45%, 85% { fill: var(--color-yes); stroke-dasharray: 0; } 100% { fill: var(--color-surface); stroke-dasharray: 3 3; } }
@@ -455,12 +455,15 @@ p.photo-slot { display: grid; place-items: center; text-align: center; backgroun
 }
 
 /* Seat meter in "Why we exist" */
-.swing { display: block; width: 100%; max-width: 30rem; height: auto; margin: 0.5rem auto 0; overflow: visible; }
-.seat-open { fill: var(--color-band-accent); stroke: var(--color-heading); stroke-width: 2; }
-.seat-today { opacity: 0; }
+.swing { display: block; width: 100%; max-width: 32rem; height: auto; margin: 0.5rem auto 0; overflow: visible; }
+.seat-open { fill: var(--color-surface); stroke: var(--color-heading); stroke-width: 2; stroke-dasharray: 3 3; }
+.seat-today, .swing-labels { opacity: 0; }
 .seat-none { fill: var(--color-yes); stroke: var(--color-yes); stroke-width: 2; }
-.seat-party { fill: var(--color-surface); stroke: var(--color-text); stroke-width: 3.5; }
-.needle { transform-origin: 180px 176px; fill: var(--color-heading); }
+.seat-party { fill: var(--color-heading); stroke: var(--color-heading); stroke-width: 2; }
+.swing-n { font-family: var(--font-heading); font-weight: 800; font-size: 40px; fill: var(--color-heading); }
+.swing-l { font-weight: 700; font-size: 12px; fill: var(--color-heading); }
+.swing-n-none { fill: var(--color-yes); }
+.needle { transform-origin: 180px 180px; fill: var(--color-heading); }
 .needle-hub { fill: var(--color-heading); }
 .swing-line { display: grid; justify-items: center; text-align: center; margin: 0.25rem auto 1rem; max-width: none; font-family: var(--font-heading); font-weight: 800; font-size: var(--step-2); line-height: 1.1; color: var(--color-heading); }
 .swing-line span { grid-area: 1 / 1; }
@@ -469,18 +472,37 @@ p.photo-slot { display: grid; place-items: center; text-align: center; backgroun
 .swing-key li { display: flex; align-items: center; gap: 10px; }
 .key { flex: none; width: 16px; height: 16px; border-radius: 50%; box-sizing: border-box; }
 .key-none { background: var(--color-yes); }
-.key-party { background: var(--color-surface); border: 3px solid var(--color-text); }
-.key-open { background: var(--color-band-accent); border: 2px solid var(--color-heading); }
+.key-party { background: var(--color-heading); }
+.key-open { background: var(--color-surface); border: 2px dashed var(--color-heading); }
 @keyframes sweep { 0% { transform: rotate(-90deg); } 60% { transform: rotate(90deg); } 100% { transform: rotate(0deg); } }
 @keyframes fade-out { to { opacity: 0; } }
 @keyframes fade-in { to { opacity: 1; } }
 @media (prefers-reduced-motion: no-preference) {
-  .js .reveal .seat-today, .js .reveal .swing-now { opacity: 1; }
+  .js .reveal .seat-today, .js .reveal .swing-now, .js .reveal .swing-labels { opacity: 1; }
   .js .reveal .seat-new, .js .reveal .swing-next { opacity: 0; }
   .js .reveal .needle { transform: rotate(-90deg); }
-  .js .reveal.in .needle { animation: sweep 4.5s 0.8s cubic-bezier(0.45, 0, 0.55, 1) both; }
-  .js .reveal.in .seat-today { animation: fade-out 0.35s both; animation-delay: calc(1s + var(--i) * 0.14s); }
-  .js .reveal.in .seat-new { animation: fade-in 0.35s both; animation-delay: calc(1s + var(--i) * 0.14s); }
-  .js .reveal.in .swing-now { animation: fade-out 0.4s 3.4s both; }
-  .js .reveal.in .swing-next { animation: fade-in 0.5s 3.8s both; }
+  .js .reveal.in .needle { animation: sweep 4.5s 3.3s cubic-bezier(0.45, 0, 0.55, 1) both; }
+  .js .reveal.in .seat-today { animation: fade-out 0.35s both; animation-delay: calc(3.5s + var(--i) * 0.14s); }
+  .js .reveal.in .seat-new { animation: fade-in 0.35s both; animation-delay: calc(3.5s + var(--i) * 0.14s); }
+  .js .reveal.in .swing-labels { animation: fade-out 0.5s 5.6s both; }
+  .js .reveal.in .swing-now { animation: fade-out 0.4s 5.9s both; }
+  .js .reveal.in .swing-next { animation: fade-in 0.5s 6.3s both; }
+}
+
+/* Poster tidy-up and the small poster in the header of inner pages */
+.poster-roles-all, .poster-roles { margin-block: 0.35rem 0.25rem !important; font-size: clamp(1.05rem, 0.9rem + 0.8vw, 1.35rem); }
+.poster-foot { margin-block: 0 1rem !important; }
+.mini-poster { display: none; }
+@media (min-width: 56em) {
+  .mini-poster { display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px 6px 10px; margin-right: 14px; background: var(--color-surface); color: var(--color-heading); border: 2px solid var(--color-heading); border-radius: 10px; box-shadow: 5px 5px 0 var(--color-band-accent); text-decoration: none; min-width: 15.5rem; }
+  .mini-poster:hover { box-shadow: 5px 5px 0 var(--color-yes); }
+  .mini-poster .fig-you { width: 22px; flex: none; fill: var(--color-surface); stroke: var(--color-yes); stroke-width: 2.5; stroke-dasharray: 3 3; }
+  .mini-text { display: grid; line-height: 1.2; }
+  .mini-text strong { font-family: var(--font-heading); font-weight: 800; font-size: var(--step-0, 1rem); }
+  .mini-poster .poster-roles { display: none; margin: 0 !important; font-size: var(--step-small); font-weight: 700; color: var(--color-link); font-family: inherit; }
+}
+@media (min-width: 56em) and (prefers-reduced-motion: no-preference) {
+  .js .mini-poster { transform: rotate(-1.5deg); }
+  .js .mini-poster .fig-you { animation: you 3s ease-in-out infinite; }
+  .js .mini-poster .poster-roles { display: grid; }
 }
