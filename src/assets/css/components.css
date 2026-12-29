@@ -361,3 +361,4 @@ p.photo-slot { display: grid; place-items: center; text-align: center; backgroun
   .js .wanted-list li.in .mark { animation: stamp 0.4s ease-out both; }
   .js .wanted-list li.in .mark path { animation: draw 0.3s 0.3s ease-out both; }
 }
+@media (min-width: 56em) { .hero-vote .hero-art { align-self: end; justify-items: end; } }

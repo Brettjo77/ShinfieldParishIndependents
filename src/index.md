@@ -20,13 +20,9 @@ jsonld: true
 </ul>
 <p class="hero-look">On 6 May, look for this name: <strong class="hero-name">Shinfield Parish Independents</strong></p>
 <p class="btns"><a class="btn" href="/about/#why">Why vote for an independent?</a> <a class="btn btn-secondary" href="/how-to-vote/">How to vote</a></p>
-<p class="hero-small"><a href="#wanted-h">We&rsquo;re looking for independents to stand. Could it be you?</a></p>
 </div>
 <div class="hero-art">
 <p class="countdown" data-until="{{ site.electionDate }}" hidden><span class="countdown-n"></span> <span class="countdown-label">days until you vote</span></p>
-<div class="hero-ballot">
-{% include "partials/ballot.njk" %}
-</div>
 </div>
 </div>
 </section>
