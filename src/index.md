@@ -12,7 +12,7 @@ jsonld: true
 <div class="hero-text">
 <p class="eyebrow">Parish council election · {{ site.electionDateText }}</p>
 <h1>Let&rsquo;s finish what we started.</h1>
-<p class="hero-sub">Local people on your parish council have been making our villages better places to live. Vote to keep that going.</p>
+<p class="hero-sub">From green spaces and sport to young people, community groups and the arts, local people on your parish council have been getting things done. Vote to keep that going.</p>
 <p class="hero-tag">{{ site.tagline }}.</p>
 <ul class="hero-nos">
 <li class="no"><svg class="mark" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M7 7l10 10"/><path d="M17 7L7 17"/></svg><span>No party headquarters</span></li>
