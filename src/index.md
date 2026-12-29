@@ -35,16 +35,20 @@ jsonld: true
 <p class="lead">Our candidates have no national party behind them and nobody telling them how to vote. They answer to you.</p>
 <div class="why-grid">
 <div class="why-card why-card-wide reveal">
-<h3>Your parish council today, and from May</h3>
-{%- set figNo = 11 %}{% set figParty = 4 %}{% set figNew = 3 %}
-{% include "partials/figures.njk" %}
-<p>One figure is one seat. Today there are 15 councillors. On {{ site.electionDate | longDate }} the council grows to {{ site.seats }} seats, and you choose who fills every one.</p>
+<h3>Every seat is up for election</h3>
+{% include "partials/swing.njk" %}
+<p class="swing-line"><span class="swing-now" aria-hidden="true">15 seats today</span><span class="swing-next">All {{ site.seats }} seats. You decide.</span></p>
+<ul class="swing-key">
+<li><span class="key key-none"></span> Today: 11 councillors with no party label</li>
+<li><span class="key key-party"></span> Today: 4 elected for a national party</li>
+<li><span class="key key-open"></span> {{ site.electionDate | longDate }}: {{ site.seats }} seats, all open. {{ site.majority or 10 }} make a majority.</li>
+</ul>
 </div>
 <div class="why-card reveal">
 <h3>What is changing</h3>
-<p>National parties are now standing for parish seats. Four seats have gone to a national party since December 2025.</p>
+<p>National parties are now standing for parish seats. Four seats have gone to one since December 2025.</p>
 <p>We are not against that. They are local people too, and some do good work. We want a balance, so no one party runs the parish.</p>
-<p>This is a parish council. It decides on parks, halls and paths. It doesn&rsquo;t need national politics. <a href="/what-a-councillor-does/">What a parish councillor can do</a></p>
+<p><a href="/what-a-councillor-does/">What a parish councillor can do</a></p>
 </div>
 </div>
 <p class="why-so">We&rsquo;re independents, standing together under one name. There&rsquo;s no national party behind us, no party line and no party pressure. We share a name so you can find us on the ballot paper. The law says a group has to register as a party to do that, so {% if site.ecRegistered %}we have{% else %}we are{% endif %}. That&rsquo;s the only reason.</p>
@@ -87,8 +91,8 @@ jsonld: true
 <p class="poster-kicker">{{ site.seats }} seats. {{ site.wardCount }} wards. One could be yours.</p>
 <p class="poster-figs"><svg class="fig fig-none" viewBox="0 0 24 34" width="24" height="34" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></svg><svg class="fig fig-none" viewBox="0 0 24 34" width="24" height="34" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></svg><svg class="fig fig-none" viewBox="0 0 24 34" width="24" height="34" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></svg><svg class="fig fig-you" viewBox="0 0 24 34" width="24" height="34" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></svg><svg class="fig fig-none" viewBox="0 0 24 34" width="24" height="34" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></svg><svg class="fig fig-none" viewBox="0 0 24 34" width="24" height="34" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></svg><svg class="fig fig-none" viewBox="0 0 24 34" width="24" height="34" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="5.5"/><path d="M3 32v-9a9 9 0 0 1 18 0v9z"/></svg></p>
 <p class="poster-title">Could it be you?</p>
-<p class="poster-roles-all">A parent. A dog walker. A coach. A carer. A shop worker. A retired teacher. A neighbour.</p>
-<p class="poster-roles" aria-hidden="true"><span>A parent.</span><span>A dog walker.</span><span>A coach.</span><span>A carer.</span><span>A shop worker.</span><span>A retired teacher.</span></p>
+<p class="poster-roles-all">A parent. A nurse. A renter. A farmer. Someone new to the village. Someone who has lived here all their life.</p>
+<p class="poster-roles" aria-hidden="true"><span style="--i:0">A parent.</span><span style="--i:1">A nurse.</span><span style="--i:2">Someone new to the village.</span><span style="--i:3">A grandparent.</span><span style="--i:4">A builder.</span><span style="--i:5">A student.</span><span style="--i:6">A carer.</span><span style="--i:7">A small business owner.</span><span style="--i:8">A renter.</span><span style="--i:9">A dog walker.</span><span style="--i:10">A teacher.</span><span style="--i:11">Someone who works from home.</span><span style="--i:12">A farmer.</span><span style="--i:13">A first-time buyer.</span><span style="--i:14">A coach.</span><span style="--i:15">A wheelchair user.</span><span style="--i:16">A shop worker.</span><span style="--i:17">A volunteer.</span><span style="--i:18">A gardener.</span><span style="--i:19">Retired.</span><span style="--i:20">Lived here all your life.</span></p>
 <p class="poster-foot">You don&rsquo;t need experience. You need to care about where we live.</p>
 <p><a class="btn" href="/stand-with-us/?role=candidate#signup">Yes, tell me more</a></p>
 </div>

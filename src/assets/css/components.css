@@ -444,15 +444,43 @@ p.photo-slot { display: grid; place-items: center; text-align: center; backgroun
 .poster-roles-all, .poster-roles { font-family: var(--font-heading); font-weight: 700; font-size: var(--step-1); color: var(--color-link); margin-block: 0.5rem !important; }
 .poster-foot { margin-block: 0.25rem 1rem !important; }
 @keyframes you { 0%, 25% { fill: var(--color-surface); stroke-dasharray: 3 3; } 45%, 85% { fill: var(--color-yes); stroke-dasharray: 0; } 100% { fill: var(--color-surface); stroke-dasharray: 3 3; } }
-@keyframes role { 0% { opacity: 0; transform: translateY(10px); } 3%, 14% { opacity: 1; transform: none; } 17%, 100% { opacity: 0; transform: translateY(-10px); } }
+@keyframes role { 0% { opacity: 0; transform: translateY(8px); } 0.7%, 4% { opacity: 1; transform: none; } 4.7%, 100% { opacity: 0; transform: translateY(-8px); } }
 @media (prefers-reduced-motion: no-preference) {
   .js .poster { transform: rotate(-1.5deg); }
   .js .poster-figs .fig { opacity: 1; animation: none; }
   .js .poster-figs .fig-you { animation: you 3s ease-in-out infinite; }
   .js .poster-roles-all { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .js .poster-roles { display: grid; }
-  .js .poster-roles span { grid-area: 1 / 1; opacity: 0; animation: role 18s linear infinite; }
-  .js .poster-roles span:nth-child(2) { animation-delay: 3s; } .js .poster-roles span:nth-child(3) { animation-delay: 6s; }
-  .js .poster-roles span:nth-child(4) { animation-delay: 9s; } .js .poster-roles span:nth-child(5) { animation-delay: 12s; }
-  .js .poster-roles span:nth-child(6) { animation-delay: 15s; }
+  .js .poster-roles span { grid-area: 1 / 1; opacity: 0; animation: role 31.5s linear infinite; animation-delay: calc(var(--i) * 1.5s); }
+}
+
+/* Seat meter in "Why we exist" */
+.swing { display: block; width: 100%; max-width: 30rem; height: auto; margin: 0.5rem auto 0; overflow: visible; }
+.seat-open { fill: var(--color-band-accent); stroke: var(--color-heading); stroke-width: 2; }
+.seat-today { opacity: 0; }
+.seat-none { fill: var(--color-yes); stroke: var(--color-yes); stroke-width: 2; }
+.seat-party { fill: var(--color-surface); stroke: var(--color-text); stroke-width: 3.5; }
+.needle { transform-origin: 180px 176px; fill: var(--color-heading); }
+.needle-hub { fill: var(--color-heading); }
+.swing-line { display: grid; justify-items: center; text-align: center; margin: 0.25rem auto 1rem; max-width: none; font-family: var(--font-heading); font-weight: 800; font-size: var(--step-2); line-height: 1.1; color: var(--color-heading); }
+.swing-line span { grid-area: 1 / 1; }
+.swing-now { opacity: 0; }
+.swing-key { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; font-size: var(--step-small); }
+.swing-key li { display: flex; align-items: center; gap: 10px; }
+.key { flex: none; width: 16px; height: 16px; border-radius: 50%; box-sizing: border-box; }
+.key-none { background: var(--color-yes); }
+.key-party { background: var(--color-surface); border: 3px solid var(--color-text); }
+.key-open { background: var(--color-band-accent); border: 2px solid var(--color-heading); }
+@keyframes sweep { 0% { transform: rotate(-90deg); } 60% { transform: rotate(90deg); } 100% { transform: rotate(0deg); } }
+@keyframes fade-out { to { opacity: 0; } }
+@keyframes fade-in { to { opacity: 1; } }
+@media (prefers-reduced-motion: no-preference) {
+  .js .reveal .seat-today, .js .reveal .swing-now { opacity: 1; }
+  .js .reveal .seat-new, .js .reveal .swing-next { opacity: 0; }
+  .js .reveal .needle { transform: rotate(-90deg); }
+  .js .reveal.in .needle { animation: sweep 4.5s 0.8s cubic-bezier(0.45, 0, 0.55, 1) both; }
+  .js .reveal.in .seat-today { animation: fade-out 0.35s both; animation-delay: calc(1s + var(--i) * 0.14s); }
+  .js .reveal.in .seat-new { animation: fade-in 0.35s both; animation-delay: calc(1s + var(--i) * 0.14s); }
+  .js .reveal.in .swing-now { animation: fade-out 0.4s 3.4s both; }
+  .js .reveal.in .swing-next { animation: fade-in 0.5s 3.8s both; }
 }
