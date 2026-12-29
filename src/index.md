@@ -53,7 +53,7 @@ jsonld: true
 
 <section class="section section-alt" aria-labelledby="done-h">
 <div class="wrap">
-<h2 id="done-h">What independent councillors have helped do</h2>
+<h2 id="done-h">What independent councillors have helped drive</h2>
 <p>Two examples. These were decisions of the whole parish council.</p>
 {% set storyLimit = 2 %}
 {% include "partials/stories.njk" %}
