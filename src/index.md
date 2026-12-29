@@ -31,7 +31,8 @@ jsonld: true
 <section class="section why" aria-labelledby="why-h">
 <div class="wrap">
 <p class="eyebrow">Why we exist</p>
-<h2 id="why-h">A parish council should be regular local people. We want to keep it that way.</h2>
+<h2 id="why-h">Everyone standing is local. The difference is who they answer to.</h2>
+<p class="lead">Our candidates have no national party behind them and nobody telling them how to vote. They answer to you.</p>
 <div class="why-grid">
 <div class="why-card why-card-wide reveal">
 <h3>Your parish council today, and from May</h3>
@@ -42,11 +43,11 @@ jsonld: true
 <div class="why-card reveal">
 <h3>What is changing</h3>
 <p>National parties are now standing for parish seats. Four seats have gone to a national party since December 2025.</p>
-<p>We are not against that. We want a balance, so no one party runs the parish.</p>
-<p>This is a parish council. It decides parish things, like pitches, play areas and halls. <a href="/what-a-councillor-does/">What a parish councillor can do</a></p>
+<p>We are not against that. They are local people too, and some do good work. We want a balance, so no one party runs the parish.</p>
+<p>This is a parish council. It decides on parks, halls and paths. It doesn&rsquo;t need national politics. <a href="/what-a-councillor-does/">What a parish councillor can do</a></p>
 </div>
 </div>
-<p class="why-so">So local independents are standing together, under one name you can find on the ballot paper. No party pressure. Just people who live here.</p>
+<p class="why-so">So local independents are standing together, under one name you can find on the ballot paper. Our rules say nobody can tell an independent councillor how to vote.</p>
 </div>
 </section>
 
