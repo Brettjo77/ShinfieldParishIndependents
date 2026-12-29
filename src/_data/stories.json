@@ -18,6 +18,24 @@
     "photoWanted": ""
   },
   {
+    "id": "barnabas",
+    "headline": "A community hub at St Barnabas",
+    "tag": "Agreed",
+    "state": "done",
+    "when": "2025",
+    "text": "St Barnabas Church is building a hub for the community. Councillors visited twice, then the council agreed £25,000 towards it.",
+    "who": "The full council agreed the grant on 17 December 2025, after the Finance Committee recommended it.",
+    "also": "",
+    "next": "",
+    "source": "Full council, 17 December 2025, item 25/131.2",
+    "sourceUrl": "https://shinfieldparish.gov.uk/meetings/full-council-13/",
+    "lastChecked": "2026-12-29",
+    "publish": true,
+    "photo": "",
+    "photoAlt": "",
+    "photoWanted": ""
+  },
+  {
     "id": "goals",
     "headline": "Community goals",
     "tag": "Open now",
@@ -69,24 +87,6 @@
     "publish": true,
     "photo": "/assets/img/places/manor-trail-park.webp",
     "photoAlt": "The Manor Trail Park from above: winding bike trails and jumps on rough ground next to the football pitches.",
-    "photoWanted": ""
-  },
-  {
-    "id": "barnabas",
-    "headline": "A community hub at St Barnabas",
-    "tag": "Agreed",
-    "state": "done",
-    "when": "2025",
-    "text": "St Barnabas Church is building a hub for the community. Councillors visited twice, then the council agreed £25,000 towards it.",
-    "who": "The full council agreed the grant on 17 December 2025, after the Finance Committee recommended it.",
-    "also": "",
-    "next": "",
-    "source": "Full council, 17 December 2025, item 25/131.2",
-    "sourceUrl": "https://shinfieldparish.gov.uk/meetings/full-council-13/",
-    "lastChecked": "2026-12-29",
-    "publish": true,
-    "photo": "",
-    "photoAlt": "",
     "photoWanted": ""
   },
   {

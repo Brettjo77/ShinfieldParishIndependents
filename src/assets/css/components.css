@@ -511,3 +511,11 @@ p.photo-slot { display: grid; place-items: center; text-align: center; backgroun
 .story-tick { width: 1.1em; height: 1.1em; vertical-align: -0.2em; margin-right: 0.3em; fill: none; stroke: var(--color-yes); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
 .why-so span { display: block; }
 .why-so span + span { margin-top: 0.35em; }
+/* What we'd like to see through */
+.next-grid { list-style: none; padding: 0; margin-block: 1.5rem 0; display: grid; gap: 1.25rem; }
+@media (min-width: 40em) { .next-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 64em) { .next-grid { grid-template-columns: repeat(4, 1fr); } }
+.next-card { background: var(--color-surface); border: 2px solid var(--color-rule); border-top: 6px solid var(--color-yes); border-radius: 10px; padding: 1.25rem; }
+.next-card h3 { margin-top: 0; }
+.next-card-you { background: var(--color-band-bg); border-color: var(--color-band-bg); border-top-color: var(--color-band-accent); color: var(--color-band-text); }
+.next-card-you h3 { color: var(--color-band-text); }

@@ -36,6 +36,7 @@ jsonld: true
 <div class="why-grid">
 <div class="why-card why-card-wide reveal">
 <h3>Every seat is up for election</h3>
+<p>The parish council has 15 seats today. Three more are being added in May, after a review by Wokingham Borough Council. So on {{ site.electionDate | longDate }} you choose all {{ site.seats }}.</p>
 {% include "partials/swing.njk" %}
 <p class="swing-line"><span class="swing-now" aria-hidden="true">15 seats today</span><span class="swing-next">All {{ site.seats }} seats. You decide.</span></p>
 <ul class="swing-key">
@@ -58,10 +59,24 @@ jsonld: true
 <section class="section section-alt" aria-labelledby="done-h">
 <div class="wrap">
 <h2 id="done-h">What independent councillors have helped drive</h2>
-<p>Two examples. These were decisions of the whole parish council.</p>
-{% set storyLimit = 2 %}
+<p>Three examples. These were decisions of the whole parish council.</p>
+{% set storyLimit = 3 %}
 {% include "partials/stories.njk" %}
 <p><a class="btn btn-secondary" href="/local-work/">See everything that&rsquo;s been done</a></p>
+</div>
+</section>
+
+<section class="section" aria-labelledby="next-h">
+<div class="wrap">
+<p class="eyebrow">Still to finish</p>
+<h2 id="next-h">What we&rsquo;d like to see through</h2>
+<p>None of these is promised. Each still needs an agreement, money or planning permission. Our candidates want to keep them moving.</p>
+<ul class="next-grid">
+<li class="next-card reveal"><h3>A 3G pitch at High Copse</h3><p>The council is talking to the University of Reading about more land. A pitch would then need outside funding and planning permission.</p></li>
+<li class="next-card reveal"><h3>Padel courts</h3><p>Residents were asked and most said yes. The next step is a planning application. There is no permission yet.</p></li>
+<li class="next-card reveal"><h3>Keeping the Manor Trail Park</h3><p>The bike trial ended in November 2026. The University has agreed in principle to extend it. It is not signed yet.</p></li>
+<li class="next-card next-card-you reveal"><h3>Your idea</h3><p>It doesn&rsquo;t have to be sport. Tell us what your part of the parish needs.</p><p><a class="btn" href="/have-your-say/">Suggest an idea</a></p></li>
+</ul>
 </div>
 </section>
 
