@@ -97,8 +97,8 @@
     }
   ],
   "voting": {
-    "registerBy": "[[deadline to register to vote, from Wokingham's notice of election]]",
-    "postalBy": "[[deadline to apply for a postal vote]]",
+    "registerBy": "midnight on Monday 19 April 2027",
+    "postalBy": "5pm on Tuesday 20 April 2027",
     "confirmed": false
   }
 }

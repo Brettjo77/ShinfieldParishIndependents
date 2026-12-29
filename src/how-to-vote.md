@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
 title: "How to vote · Shinfield Parish Independents"
-description: "How to vote for Shinfield Parish Independents on Thursday 6 May 2027: what to look for on the ballot paper, how many votes you have and what to bring."
+description: "How to vote for an independent on Thursday 6 May 2027: the name to look for on the ballot paper, how to vote by post, and what to bring."
 permalink: /how-to-vote/
 cta: stand
 ---
@@ -21,7 +21,23 @@ cta: stand
 </div>
 </section>
 
-<section class="section" aria-labelledby="many-h">
+<section class="section" aria-labelledby="post-h">
+<div class="wrap">
+<h2 id="post-h">Vote by post, from home</h2>
+<p class="lead">Busy on 6 May, away, or find it hard to get out? You can vote by post. Anyone can ask for a postal vote. You don&rsquo;t need a reason.</p>
+<ol class="cards cards-4 post-steps">
+<li class="card reveal"><h3>1. Apply</h3><p>Apply by <strong>{{ site.voting.postalBy }}</strong>. It takes about five minutes. <a href="https://www.gov.uk/apply-postal-vote">Apply for a postal vote on GOV.UK</a></p></li>
+<li class="card reveal"><h3>2. Wait for your pack</h3><p>Wokingham Borough Council posts the packs. We expect them from mid-April 2027.</p></li>
+<li class="card reveal"><h3>3. Vote</h3><p>Look for <strong>Shinfield Parish Independents</strong>. Put a cross by each person you choose. Follow the steps in the pack.</p></li>
+<li class="card reveal"><h3>4. Send it back early</h3><p>Post it in good time. It must arrive by 10pm on {{ site.electionDateText }}.</p></li>
+</ol>
+<p><strong>Had a postal vote before?</strong> Postal votes now run out after about three years, so check yours is still in place. If you are not sure, apply again or ask Wokingham Borough Council.</p>
+<p class="small-note">Left it late? You can hand your pack in at your polling station on polling day, or at the council offices. You will be asked to fill in a short form.</p>
+{% if not build.isProduction %}<p><mark class="placeholder">To confirm with Wokingham: the date packs go out in 2027. In 2026 they went out three weeks before polling day.</mark></p>{% endif %}
+</div>
+</section>
+
+<section class="section section-alt" aria-labelledby="many-h">
 <div class="wrap">
 <h2 id="many-h">You can vote for more than one person</h2>
 <p>You have one vote for each seat in your ward. You can use them all. The ballot paper tells you how many.</p>
@@ -34,13 +50,13 @@ cta: stand
 </div>
 </section>
 
-<section class="section section-alt" aria-labelledby="bring-h">
+<section class="section" aria-labelledby="bring-h">
 <div class="wrap prose">
 <h2 id="bring-h">What you need</h2>
 
 - **Photo ID.** Bring photo ID, such as a passport or driving licence. If you don't have any, you can apply for a free voter ID document.
 - **To be registered.** Register to vote by {{ site.voting.registerBy | ph | safe }}.
-- **A postal vote, if you want one.** Apply by {{ site.voting.postalBy | ph | safe }}.
+- **A postal vote, if you want one.** Apply by {{ site.voting.postalBy | ph | safe }}. [How to vote by post](#post-h)
 
 Wokingham Borough Council runs the election. [See its parish election page]({{ site.links.wokinghamElections }}) for the official dates and your polling station.
 
