@@ -27,6 +27,37 @@ jsonld: true
 </div>
 </section>
 
+<section class="section why" aria-labelledby="why-h">
+<div class="wrap">
+<p class="eyebrow">Why we exist</p>
+<h2 id="why-h">Most of your parish council has no party. We want to keep it that way.</h2>
+<div class="why-grid">
+<div class="why-card reveal">
+<h3><span class="why-num">1</span> Your council today</h3>
+{%- set dotsNo = 11 %}{% set dotsParty = 4 %}{% set dotsBig = false %}
+{% include "partials/dots.njk" %}
+<p>There are 15 parish councillors. One dot is one councillor.</p>
+</div>
+<div class="why-card reveal">
+<h3><span class="why-num">2</span> What that council has done</h3>
+<ul class="why-list">
+<li>A new orchard where there was a mess</li>
+<li>A free pitch where anyone can play</li>
+<li>A place to ride bikes at The Manor</li>
+<li>A long lease that keeps High Copse for sport</li>
+</ul>
+<p>The whole council agreed these. Councillors with no party label proposed or chaired much of the work. <a href="/local-work/">See who did what</a></p>
+</div>
+<div class="why-card reveal">
+<h3><span class="why-num">3</span> What is changing</h3>
+<p>National parties are now standing for parish seats. Four seats have gone to a national party since December 2025.</p>
+<p>On {{ site.electionDate | longDate }}, all {{ site.seats }} seats are up for election.</p>
+</div>
+</div>
+<p class="why-so">Party councillors are welcome, and we work with them. But we don&rsquo;t think any one party should run the parish. So local independents are standing together, under one name you can find on the ballot paper.</p>
+</div>
+</section>
+
 <section class="section section-alt" aria-labelledby="done-h">
 <div class="wrap">
 <h2 id="done-h">What independent councillors have helped do</h2>
@@ -41,7 +72,6 @@ jsonld: true
 <div class="wrap">
 <h2 id="who-h">Who we are</h2>
 <p>We are your neighbours. Some of us are already parish councillors, elected or chosen without a party.</p>
-<p>National parties are now standing for parish seats. We think the parish should be run by local people who care about where we live, not by party politics.</p>
 {% include "partials/people.njk" %}
 <p><a href="/about/">More about us, and why we share one name</a></p>
 </div>
