@@ -41,9 +41,9 @@ jsonld: true
 <div class="why-card reveal">
 <h3><span class="why-num">2</span> What that council has done</h3>
 <ul class="why-list">
-<li>A new orchard where there was a mess</li>
-<li>A free pitch where anyone can play</li>
-<li>A place to ride bikes at The Manor</li>
+<li>Deardon Orchard rejuvenated</li>
+<li>Community goals on a free pitch</li>
+<li>Somewhere for kids to ride their bikes</li>
 <li>A long lease that keeps High Copse for sport</li>
 </ul>
 <p>The whole council agreed these. Councillors with no party label proposed or chaired much of the work. <a href="/local-work/">See who did what</a></p>

@@ -1,7 +1,7 @@
 [
   {
     "id": "orchard",
-    "headline": "From a mess to an orchard",
+    "headline": "Deardon Orchard rejuvenated, with a plan in place",
     "tag": "Done",
     "state": "done",
     "when": "2026",
@@ -19,7 +19,7 @@
   },
   {
     "id": "goals",
-    "headline": "A place to kick a ball",
+    "headline": "Community goals",
     "tag": "Open now",
     "state": "done",
     "when": "2026",
@@ -55,7 +55,7 @@
   },
   {
     "id": "bikes",
-    "headline": "Somewhere to ride a bike",
+    "headline": "Somewhere for kids to ride their bikes",
     "tag": "Trial finished",
     "state": "doing",
     "when": "2026",
