@@ -29,7 +29,7 @@ Shinfield Parish Independents is open to anyone who lives, works or studies in t
 <li class="card reveal"><h3>It's your money</h3><p>A Band D home pays about {{ site.figures.bandDRounded }} a year to the parish council. It should be spent here, by people who live here.</p></li>
 <li class="card reveal"><h3>This vote is separate</h3><p>Vote how you like for the borough or for Parliament. The parish paper is only about local things.</p></li>
 </ul>
-<p class="why-name reveal"><strong>Why the shared name?</strong> Every one of our candidates is an independent. We share one name so you can find us on the ballot paper. To share a name, a group has to register with the Electoral Commission, so {% if site.ecRegistered %}we have{% else %}we are doing that{% endif %}. Nobody tells our councillors how to vote.</p>
+<p class="why-name reveal"><strong>Why the shared name?</strong> Every one of our candidates is an independent. There&rsquo;s no national party behind us, no party line and no party pressure. We share a name so you can find us on the ballot paper. The law says a group has to register as a party to do that, so {% if site.ecRegistered %}we have{% else %}we are{% endif %}. That&rsquo;s the only reason.</p>
 </div>
 </section>
 

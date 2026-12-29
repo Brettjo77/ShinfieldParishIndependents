@@ -47,7 +47,7 @@ jsonld: true
 <p>This is a parish council. It decides on parks, halls and paths. It doesn&rsquo;t need national politics. <a href="/what-a-councillor-does/">What a parish councillor can do</a></p>
 </div>
 </div>
-<p class="why-so">So local independents are standing together, under one name you can find on the ballot paper. Our rules say nobody can tell an independent councillor how to vote.</p>
+<p class="why-so">We&rsquo;re independents, standing together under one name. There&rsquo;s no national party behind us, no party line and no party pressure. We share a name so you can find us on the ballot paper. The law says a group has to register as a party to do that, so {% if site.ecRegistered %}we have{% else %}we are{% endif %}. That&rsquo;s the only reason.</p>
 </div>
 </section>
 
