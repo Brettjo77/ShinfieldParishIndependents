@@ -506,3 +506,6 @@ p.photo-slot { display: grid; place-items: center; text-align: center; backgroun
   .js .mini-poster .fig-you { animation: you 3s ease-in-out infinite; }
   .js .mini-poster .poster-roles { display: grid; }
 }
+.story-status { display: inline-flex; align-items: center; gap: 6px; }
+.story-tick circle { fill: var(--color-yes); }
+.story-tick path { fill: none; stroke: var(--color-on-yesno); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
