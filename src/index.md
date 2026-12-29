@@ -19,7 +19,7 @@ jsonld: true
 <li class="yes"><svg class="mark" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M6 12.5l4.2 4.2L18 8"/></svg><span>Just local people deciding what&rsquo;s best for Shinfield</span></li>
 </ul>
 <p class="hero-look">On 6 May, look for this name: <strong class="hero-name">Shinfield Parish Independents</strong></p>
-<p class="btns"><a class="btn" href="#why">Why vote for an independent?</a> <a class="btn btn-secondary" href="/how-to-vote/">How to vote</a></p>
+<p class="btns"><a class="btn" href="/about/#why">Why vote for an independent?</a> <a class="btn btn-secondary" href="/how-to-vote/">How to vote</a></p>
 <p class="hero-small"><a href="#wanted-h">We&rsquo;re looking for independents to stand. Could it be you?</a></p>
 </div>
 <div class="hero-art">
@@ -28,19 +28,6 @@ jsonld: true
 {% include "partials/ballot.njk" %}
 </div>
 </div>
-</div>
-</section>
-
-<section class="section" id="why" aria-labelledby="why-h">
-<div class="wrap">
-<h2 id="why-h">Four reasons to vote for an independent</h2>
-<ul class="cards cards-4 reasons">
-<li class="card reveal"><h3>Things you can see and use</h3><p>A pitch to play on. A place to ride a bike. A hall to meet in. Judge us on what gets done.</p></li>
-<li class="card reveal"><h3>We answer to you</h3><p>Nobody tells us how to vote. No party line. No head office. Each of us decides what is right for the parish.</p></li>
-<li class="card reveal"><h3>It's your money</h3><p>A Band D home pays about {{ site.figures.bandDRounded }} a year to the parish council. It should be spent here, by people who live here.</p></li>
-<li class="card reveal"><h3>This vote is separate</h3><p>Vote how you like for the borough or for Parliament. The parish paper is only about local things.</p></li>
-</ul>
-<p class="why-name reveal"><strong>Why the shared name?</strong> Every one of our candidates is an independent. We share one name so you can find us on the ballot paper. To share a name, a group has to register with the Electoral Commission, so {% if site.ecRegistered %}we have{% else %}we are doing that{% endif %}. Nobody tells our councillors how to vote.</p>
 </div>
 </section>
 
