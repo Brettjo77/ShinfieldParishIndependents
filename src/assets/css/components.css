@@ -494,19 +494,16 @@ p.photo-slot { display: grid; place-items: center; text-align: center; backgroun
 .poster-foot { margin-block: 0 1rem !important; }
 .mini-poster { display: none; }
 @media (min-width: 56em) {
-  .mini-poster { display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px 6px 10px; margin-right: 14px; background: var(--color-surface); color: var(--color-heading); border: 2px solid var(--color-heading); border-radius: 10px; box-shadow: 5px 5px 0 var(--color-band-accent); text-decoration: none; min-width: 15.5rem; }
+  .mini-poster { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 2px; width: 12rem; box-sizing: border-box; overflow: hidden; padding: 8px 8px 7px; margin-right: 6px; background: var(--color-surface); color: var(--color-heading); border: 2px solid var(--color-heading); border-radius: 10px; box-shadow: 5px 5px 0 var(--color-band-accent); text-decoration: none; text-align: center; line-height: 1.15; }
   .mini-poster:hover { box-shadow: 5px 5px 0 var(--color-yes); }
-  .mini-poster .fig-you { width: 22px; flex: none; fill: var(--color-surface); stroke: var(--color-yes); stroke-width: 2.5; stroke-dasharray: 3 3; }
-  .mini-text { display: grid; line-height: 1.2; }
-  .mini-text strong { font-family: var(--font-heading); font-weight: 800; font-size: var(--step-0, 1rem); }
+  .mini-figs { display: flex; align-items: flex-end; justify-content: center; gap: 3px; }
+  .mini-figs .fig { width: 13px; height: auto; opacity: 1; animation: none; }
+  .mini-figs .fig-you { width: 20px; fill: var(--color-surface); stroke: var(--color-yes); stroke-width: 2.5; stroke-dasharray: 3 3; }
+  .mini-poster strong { font-family: var(--font-heading); font-weight: 800; font-size: 1.05rem; }
   .mini-poster .poster-roles { display: none; margin: 0 !important; font-size: var(--step-small); font-weight: 700; color: var(--color-link); font-family: inherit; }
 }
 @media (min-width: 56em) and (prefers-reduced-motion: no-preference) {
   .js .mini-poster { transform: rotate(-1.5deg); }
-  .js .mini-poster .fig-you { animation: you 3s ease-in-out infinite; }
-  .js .mini-poster .poster-roles { display: grid; }
+  .js .mini-figs .fig-you { animation: you 3s ease-in-out infinite; }
+  .js .mini-poster .poster-roles { display: grid; justify-items: center; }
 }
-.story-status { display: inline-flex; align-items: center; gap: 6px; }
-.story-tick circle { fill: var(--color-yes); }
-.story-tick path { fill: none; stroke: var(--color-on-yesno); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
-@media (min-width: 56em) { .mini-poster { margin-right: 6px; } }
