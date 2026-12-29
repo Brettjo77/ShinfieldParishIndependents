@@ -55,6 +55,7 @@ cta: stand
 <h2 id="bring-h">What you need</h2>
 
 - **Photo ID.** Bring photo ID, such as a passport or driving licence. If you don't have any, you can apply for a free voter ID document.
+- **You don't need to be British.** Irish and Commonwealth citizens who live here can vote in this election, if they have permission to be in the UK or don't need it. That includes citizens of India, Pakistan, Nigeria and more than 50 other countries. Many EU citizens can vote too. [Check and register on GOV.UK](https://www.gov.uk/register-to-vote)
 - **To be registered.** Register to vote by {{ site.voting.registerBy | ph | safe }}.
 - **A postal vote, if you want one.** Apply by {{ site.voting.postalBy | ph | safe }}. [How to vote by post](#post-h)
 

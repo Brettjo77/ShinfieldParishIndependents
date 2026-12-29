@@ -41,7 +41,7 @@ From May 2027 the council has {{ site.seats }} seats in 5 wards: Shinfield Villa
 To stand, you must:
 
 - be 18 or over on the day you are nominated
-- be a British, Irish or qualifying Commonwealth citizen, or an EU citizen who is allowed to stand
+- be a British or Irish citizen, a Commonwealth citizen who has indefinite leave to remain or does not need leave to be in the UK, or an EU citizen who is allowed to stand. The Commonwealth includes India, Pakistan, Nigeria and more than 50 other countries
 
 You must also meet at least 1 of these:
 
