@@ -65,7 +65,7 @@ Wokingham Borough Council runs the election. [See its parish election page]({{ s
 
 ## Why our name is on the paper
 
-Candidates can only share a name and emblem on the ballot paper if their group registers with the Electoral Commission. {% if site.ecRegistered %}We have registered{% else %}We are registering{% endif %}, for Shinfield Parish Council elections only. We have no national party, no head office, and nobody tells us how to vote.
+Registering with the Electoral Commission protects our name and lets our candidates share one emblem on the ballot paper. {% if site.ecRegistered %}We have registered{% else %}We are registering{% endif %} as a "minor party", which can only stand in parish council elections. We have no national party, no head office, and nobody tells us how to vote.
 
 </div>
 </section>

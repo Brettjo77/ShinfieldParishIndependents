@@ -29,7 +29,7 @@ Shinfield Parish Independents is open to anyone who lives, works or studies in t
 <li class="card reveal"><h3>It's your money</h3><p>A Band D home pays about {{ site.figures.bandDRounded }} a year to the parish council. It should be spent here, by people who live here.</p></li>
 <li class="card reveal"><h3>This vote is separate</h3><p>Vote how you like for the borough or for Parliament. The parish paper is only about local things.</p></li>
 </ul>
-<p class="why-name reveal"><strong>Why the shared name?</strong> Every one of our candidates is an independent. There&rsquo;s no national party behind us, no party line and no party pressure. We share a name so you can find us on the ballot paper. The law says a group has to register as a party to do that, so {% if site.ecRegistered %}we have{% else %}we are{% endif %}. That&rsquo;s the only reason.</p>
+<p class="why-name reveal"><strong>Why the shared name?</strong> Every one of our candidates is an independent. There&rsquo;s no national party behind us, no party line and no party pressure. We share a name so you can find us on the ballot paper. Registering with the Electoral Commission protects that name and lets us share one emblem, so {% if site.ecRegistered %}we have registered{% else %}we are registering{% endif %}.</p>
 </div>
 </section>
 
@@ -98,8 +98,11 @@ Party candidates are local people too, and some do good work. The difference is 
 <h2 id="questions">Questions people ask</h2>
 <div class="faq">
 <details>
-<summary>Aren't you just another party?</summary>
-<p>On paper, yes. Candidates can only share a name and emblem on the ballot paper if their group registers with the Electoral Commission as a party. So {% if site.ecRegistered %}we have registered{% else %}we are registering{% endif %}, for Shinfield Parish Council elections only. What we don't have is a national party, a head office or a party line. Nobody tells our councillors how to vote.</p>
+<summary id="party-q">Aren't you just another party?</summary>
+<p>On paper, yes. We know it's ironic: we're registering a party so that we can stand without one.</p>
+<p>Anyone can stand for the parish council with no party and write a short description by their name. What registering adds is protection. Nobody else can use our name, and our candidates can share one emblem on the ballot paper, so you can find us in every ward.</p>
+<p>{% if site.ecRegistered %}We're registered{% else %}We're registering{% endif %} with the Electoral Commission as a "minor party". A minor party can only stand in parish council elections. It can't stand for the borough council or for Parliament.</p>
+<p>What we don't have is a national party, a head office or a party line. Nobody tells our councillors how to vote.</p>
 </details>
 <details>
 <summary>Will someone tell your councillors how to vote?</summary>

@@ -18,7 +18,7 @@
 <dl>
 <dt>Who did what</dt><dd>{{ s.who | ph | safe }}</dd>
 {%- if s.also %}
-<dt>Who else helped</dt><dd>{{ s.also }}</dd>
+<dt>Who else helped</dt><dd>{{ s.also | ph | safe }}</dd>
 {%- endif %}
 {%- if s.next %}
 <dt>Still to decide</dt><dd>{{ s.next | ph | safe }}</dd>

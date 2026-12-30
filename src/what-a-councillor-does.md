@@ -44,7 +44,8 @@ cta: vote
 <ul>
 <li>Decide planning applications. Wokingham Borough Council does, including Loddon Garden Village</li>
 <li>Fix roads, potholes or traffic. That's the borough</li>
-<li>Run schools, bin collections or social care</li>
+<li>Run state schools, household bin collections or adult social care. Other public bodies do</li>
+<li>Control all the money developers pay when homes are built. It spends the share it is given (from a charge called CIL). It does not decide how the rest (called Section 106 money) is spent</li>
 <li>Set the borough's share of council tax. It only sets the parish part</li>
 </ul>
 <p class="panel-note">Anyone who promises these in a parish election is promising something a parish councillor can't deliver.</p>

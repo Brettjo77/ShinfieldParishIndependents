@@ -52,7 +52,14 @@ jsonld: true
 <p><a href="/what-a-councillor-does/">What a parish councillor can do</a></p>
 </div>
 </div>
-<p class="why-so"><span>We&rsquo;re independents, standing together under one name.</span> <span>There&rsquo;s no national party behind us, no party line and no party pressure.</span> <span>We share a name so you can find us on the ballot paper.</span> <span>The law says a group has to register as a party to do that, so {% if site.ecRegistered %}we have{% else %}we are{% endif %}.</span> <span>That&rsquo;s the only reason.</span></p>
+<div class="why-party reveal">
+<h3>Wait, isn&rsquo;t this a political party?</h3>
+<p class="why-party-yes">On paper, yes. We know, it&rsquo;s ironic.</p>
+<p>Registering protects our shared name and lets our candidates use one emblem on the ballot paper, so you can spot us.</p>
+<p>{% if site.ecRegistered %}We&rsquo;re registered{% else %}We&rsquo;re registering{% endif %} as a &ldquo;minor party&rdquo;. That kind can only stand in parish council elections. Not the borough. Not Parliament.</p>
+<p class="why-party-no">No national party. No party line. Each of us makes up our own mind.</p>
+<p><a href="/about/#party-q">The longer answer</a></p>
+</div>
 </div>
 </section>
 

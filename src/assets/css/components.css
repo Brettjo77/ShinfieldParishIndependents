@@ -372,7 +372,6 @@ p.photo-slot { display: grid; place-items: center; text-align: center; backgroun
 .why-num { display: inline-grid; place-items: center; flex: none; width: 2rem; height: 2rem; border-radius: 50%; background: var(--color-yes); color: var(--color-on-yesno); font-size: 1rem; }
 .why-list { padding-left: 1.1rem; margin-block: 0 0.75rem; }
 .why-list li { margin-bottom: 0.3rem; font-weight: 700; }
-.why-so { font-family: var(--font-heading); font-size: var(--step-1); max-width: 44em; border-left: 6px solid var(--color-yes); padding-left: 1rem; }
 
 /* Walk-through, 29 Dec: name block sits on the photo; figures for seats; plain status words; a real timeline */
 @media (min-width: 56em) {
@@ -509,8 +508,6 @@ p.photo-slot { display: grid; place-items: center; text-align: center; backgroun
 }
 .why h2 { max-width: none; font-size: clamp(1.4rem, 0.6rem + 1.75vw, 1.9rem); letter-spacing: -0.01em; }
 .story-tick { width: 1.1em; height: 1.1em; vertical-align: -0.2em; margin-right: 0.3em; fill: none; stroke: var(--color-yes); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
-.why-so span { display: block; }
-.why-so span + span { margin-top: 0.35em; }
 /* What we'd like to see through */
 .next-grid { list-style: none; padding: 0; margin-block: 1.5rem 0; display: grid; gap: 1.25rem; }
 @media (min-width: 40em) { .next-grid { grid-template-columns: repeat(2, 1fr); } }
@@ -519,3 +516,8 @@ p.photo-slot { display: grid; place-items: center; text-align: center; backgroun
 .next-card h3 { margin-top: 0; }
 .next-card-you { background: var(--color-band-bg); border-color: var(--color-band-bg); border-top-color: var(--color-band-accent); color: var(--color-band-text); }
 .next-card-you h3 { color: var(--color-band-text); }
+/* "Isn't this a political party?" */
+.why-party { background: var(--color-surface); border: 2px solid var(--color-rule); border-left: 6px solid var(--color-yes); border-radius: 10px; padding: 1.25rem 1.5rem; max-width: 46em; }
+.why-party h3 { margin-top: 0; }
+.why-party-yes, .why-party-no { font-family: var(--font-heading); font-size: var(--step-1); color: var(--color-heading); }
+.why-party p:last-child { margin-bottom: 0; }
