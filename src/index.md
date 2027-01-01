@@ -79,8 +79,8 @@ jsonld: true
 <h2 id="next-h">What we&rsquo;d like to see through</h2>
 <p>None of these is promised. Each still needs an agreement, money or planning permission. Our candidates want to keep them moving.</p>
 <ul class="next-grid">
+<li class="next-card next-card-lead reveal"><img src="/assets/img/places/padel-impression.webp" alt="An artist's impression of three blue padel courts with a small seating area, beside the High Copse pavilion." width="640" height="360" loading="lazy"><div><h3>Padel courts at High Copse</h3><p>More than 300 residents answered, and more than 9 in 10 said yes. The plan is three outdoor courts beside the pavilion. The University of Reading has agreed in principle.</p><p>The next step is a planning application. There is no permission yet.</p><p class="small-note">The picture shows how the courts could look. It is not a final design.</p></div></li>
 <li class="next-card reveal"><h3>A 3G pitch at High Copse</h3><p>The council is talking to the University of Reading about more land. A pitch would then need outside funding and planning permission.</p></li>
-<li class="next-card reveal"><h3>Padel courts</h3><p>Residents were asked and most said yes. The next step is a planning application. There is no permission yet.</p></li>
 <li class="next-card reveal"><h3>Keeping the Manor Trail Park</h3><p>The bike trial ended in November 2026. The University has agreed in principle to extend it. It is not signed yet.</p></li>
 <li class="next-card next-card-you reveal"><h3>Your idea</h3><p>It doesn&rsquo;t have to be sport. Tell us what your part of the parish needs.</p><p><a class="btn" href="/have-your-say/">Suggest an idea</a></p></li>
 </ul>

@@ -54,6 +54,24 @@
     "photoWanted": ""
   },
   {
+    "id": "padel",
+    "headline": "Padel courts at High Copse",
+    "tag": "Planning application next",
+    "state": "doing",
+    "when": "2026",
+    "text": "Should the parish have padel courts? More than 300 people answered, and more than 9 in 10 said yes. The plan is three outdoor courts beside the High Copse pavilion. A noise check came back positive. The University of Reading, which owns the land, has agreed in principle.",
+    "who": "[[Who led the consultation, and the meeting that reported it]]",
+    "also": "Residents who replied, the University of Reading and council staff. The picture is an impression of how the courts could look, not a final design.",
+    "next": "A planning application to Wokingham Borough Council. There is no planning permission yet, so nothing is certain.",
+    "source": "[[Public link for the padel results: Brett to supply]]",
+    "sourceUrl": "",
+    "lastChecked": "2027-01-01",
+    "publish": true,
+    "photo": "/assets/img/places/padel-impression.webp",
+    "photoAlt": "An artist's impression of three blue padel courts with a small seating area, beside the High Copse pavilion. It is not a final design.",
+    "photoWanted": ""
+  },
+  {
     "id": "pitch",
     "headline": "Looking after the pitch at High Copse",
     "tag": "Fence up, water coming",
@@ -160,24 +178,6 @@
     "photo": "",
     "photoAlt": "",
     "photoWanted": "the cricket square at High Copse"
-  },
-  {
-    "id": "padel",
-    "headline": "We asked before we planned",
-    "tag": "Not decided yet",
-    "state": "doing",
-    "when": "2026",
-    "text": "Should the parish have padel courts? 307 people answered. 94 in every 100 said yes. The plan is for three outdoor courts. The next step is a planning application.",
-    "who": "[[Who led the consultation, and the meeting that reported it]]",
-    "also": "Residents who replied, the University of Reading and council staff.",
-    "next": "A planning application. This is not planning permission.",
-    "source": "[[Public link for the padel results: Brett to supply]]",
-    "sourceUrl": "",
-    "lastChecked": "2026-11-27",
-    "publish": true,
-    "photo": "",
-    "photoAlt": "",
-    "photoWanted": "where the padel courts would go"
   },
   {
     "id": "lease",
