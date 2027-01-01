@@ -1,0 +1,26 @@
+/* How to vote page */
+.vote-ways { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-block: 1.25rem 2rem; }
+.vote-dates { list-style: none; padding: 0; margin: 1.25rem 0; display: grid; gap: 1rem; }
+.vote-date { display: grid; grid-template-columns: 4.75rem minmax(0, 1fr); gap: 1rem; align-items: start; align-content: start; background: var(--color-surface); border: 2px solid var(--color-rule); border-radius: 10px; padding: 1rem; max-width: none; }
+.vote-date h3 { margin: 0; }
+.vote-date p { margin: 0.3em 0 0; }
+.vote-when { margin: 0; display: grid; justify-items: center; background: var(--color-band-bg); color: var(--color-band-text); border-radius: 8px; padding: 0.5rem 0.25rem 0.6rem; line-height: 1; }
+.vote-day { font-family: var(--font-heading); font-weight: 800; font-size: var(--step-3); }
+.vote-day-word { font-size: var(--step-1); padding-block: 0.35em; }
+.vote-month { font-size: var(--step-small); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin-top: 0.3em; }
+.vote-date-post { border-color: var(--color-yes); }
+.vote-date-post .vote-when, .vote-date-poll .vote-when { background: var(--color-yes); color: var(--color-on-yesno); }
+.vote-date-poll { border-color: var(--color-heading); }
+@media (min-width: 64em) {
+  .vote-dates { grid-template-columns: repeat(5, minmax(0, 1fr)); position: relative; padding-top: 1.5rem; }
+  .vote-dates::before { content: ""; position: absolute; left: 2%; right: 2%; top: 0.5rem; height: 4px; border-radius: 2px; background: var(--color-yes); }
+  .vote-date { grid-template-columns: minmax(0, 1fr); position: relative; }
+  .vote-date::before { content: ""; position: absolute; top: calc(-1.5rem - 2px + 0.5rem - 6px); left: 1.25rem; width: 16px; height: 16px; border-radius: 50%; background: var(--color-yes); }
+  .vote-when { justify-self: start; min-width: 4.75rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .js .vote-date.reveal { transition-delay: calc(var(--d, 0) * 1ms); }
+  .js .vote-date:nth-child(2) { --d: 90; } .js .vote-date:nth-child(3) { --d: 180; } .js .vote-date:nth-child(4) { --d: 270; } .js .vote-date:nth-child(5) { --d: 360; }
+  .js .vote-dates::before { transform-origin: left; animation: vote-line 1.4s ease-out both; }
+  @keyframes vote-line { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+}

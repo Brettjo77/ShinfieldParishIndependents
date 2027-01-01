@@ -527,3 +527,25 @@ p.photo-slot { display: grid; place-items: center; text-align: center; backgroun
 @media (min-width: 56em) { .next-card-lead { grid-template-columns: 1.1fr 1fr; align-items: center; } }
 @media (min-width: 64em) { .next-grid { grid-template-columns: repeat(3, 1fr); } }
 .next-card-lead { max-width: none; }
+/* Voice-note pass, 1 Jan: less reading on the first screens */
+.hero-areas { list-style: none; padding: 0; margin: 0.9rem 0 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1.4rem; max-width: 34em; }
+.hero-areas li { display: flex; align-items: center; gap: 0.45rem; font-weight: 700; margin: 0; }
+.hero-areas svg { fill: none; stroke: var(--color-band-accent); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.hero-sub-ask { font-family: var(--font-heading); font-weight: 700; margin-top: 0.9rem; }
+.eyebrow-big { font-size: var(--step-1); letter-spacing: 0.06em; }
+.why-balance { font-family: var(--font-heading); font-size: var(--step-1); color: var(--color-heading); border-left: 6px solid var(--color-yes); padding-left: 0.8rem; }
+.why-cando { margin-top: 1.25rem; padding-top: 1rem; border-top: 2px solid var(--color-rule); }
+.why-cando h4 { margin: 0 0 0.5rem; font-size: var(--step-0, 1rem); }
+.why-cando ul { list-style: none; padding: 0; margin: 0 0 0.75rem; }
+.why-cando li { display: flex; gap: 0.5rem; align-items: flex-start; margin: 0.3rem 0; }
+.why-cando .mark { flex: none; fill: none; stroke-width: 3.2; stroke-linecap: round; margin-top: 0.2em; }
+.why-cando .yes .mark { stroke: var(--color-yes); }
+.why-cando .no .mark { stroke: var(--color-no, var(--color-heading)); }
+.why-party-points { list-style: none; padding: 0; margin: 0.75rem 0; display: grid; gap: 0.75rem; }
+@media (min-width: 48em) { .why-party-points { grid-template-columns: 1fr 1fr; gap: 1.5rem; } .why-party { max-width: none; } }
+.why-party-points strong { display: block; color: var(--color-heading); }
+@media (prefers-reduced-motion: no-preference) {
+  .js .hero-areas li { opacity: 0; animation: area-in 0.5s ease forwards; animation-delay: calc(0.4s + var(--i, 0) * 0.12s); }
+  .js .hero-areas li:nth-child(2) { --i: 1; } .js .hero-areas li:nth-child(3) { --i: 2; } .js .hero-areas li:nth-child(4) { --i: 3; } .js .hero-areas li:nth-child(5) { --i: 4; }
+  @keyframes area-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+}

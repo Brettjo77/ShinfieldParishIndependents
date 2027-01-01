@@ -12,7 +12,9 @@ jsonld: true
 <div class="hero-text">
 <p class="eyebrow">Parish council election · {{ site.electionDateText }}</p>
 <h1>Let&rsquo;s finish what we started.</h1>
-<p class="hero-sub">From green spaces and sport to young people, community groups and the arts, local people on your parish council have been getting things done. Vote to keep that going.</p>
+<p class="hero-sub">Local people on your parish council have been getting things done.</p>
+<ul class="hero-areas"><li><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M12 21v-7"/><path d="M12 14c-4 0-6-2.5-6-6 0-2.5 2.5-5 6-5s6 2.500 6 5c0 3.500-2 6-6 6z"/></svg><span>Green spaces</span></li><li><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3.500 9.500c5 1 12 1 17 0"/><path d="M12 3c-3 5-3 13 0 18"/></svg><span>Sport</span></li><li><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="3.500"/><path d="M5 21c0-4 3-7 7-7s7 3 7 7"/></svg><span>Young people</span></li><li><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.500"/><path d="M2.500 20c0-3.500 2.500-6 5.500-6s5.500 2.500 5.500 6"/><path d="M15 14.500c3 0 5.500 2 5.500 5.500"/></svg><span>Community groups</span></li><li><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 100 18c1.500 0 2-1 2-2s-.5-2 1-2h2a4 4 0 004-4c0-5-4-10-9-10z"/><circle cx="8" cy="10" r="1"/><circle cx="12" cy="7.500" r="1"/><circle cx="16" cy="10" r="1"/></svg><span>The arts</span></li></ul>
+<p class="hero-sub hero-sub-ask">Vote to keep that going.</p>
 <p class="hero-tag">{{ site.tagline }}.</p>
 <ul class="hero-nos">
 <li class="no"><svg class="mark" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M7 7l10 10"/><path d="M17 7L7 17"/></svg><span>No party headquarters</span></li>
@@ -30,9 +32,9 @@ jsonld: true
 
 <section class="section why" aria-labelledby="why-h">
 <div class="wrap">
-<p class="eyebrow">Why we exist</p>
+<p class="eyebrow eyebrow-big">Why we exist</p>
 <h2 id="why-h">Everyone standing is local. The difference is who they answer to.</h2>
-<p class="lead">Our candidates have no national party behind them and nobody telling them how to vote. They answer to you.</p>
+<p class="lead">Shinfield Parish Independents candidates have no national party behind them, and nobody telling them how to vote. They answer to you.</p>
 <div class="why-grid">
 <div class="why-card why-card-wide reveal">
 <h3>Every seat is up for election</h3>
@@ -47,37 +49,38 @@ jsonld: true
 </div>
 <div class="why-card reveal">
 <h3>What is changing</h3>
-<p>National parties are now standing for parish seats. Four seats have gone to one since December 2025.</p>
-<p>We are not against that. They are local people too, and some do good work. We want a balance, so no one party runs the parish.</p>
-<p><a href="/what-a-councillor-does/">What a parish councillor can do</a></p>
+<p>National political parties are now standing for parish council seats. Four seats on Shinfield Parish Council have gone to the Conservatives since December 2025.</p>
+<p>We are not against that. They are local people too, and some do good work.</p>
+<p class="why-balance">We want a balance, so no one party runs the parish.</p>
+<div class="why-cando">
+<h4>Know what a parish councillor can do</h4>
+<ul>
+<li class="yes"><svg class="mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M6 12.500l4.200 4.200L18 8"/></svg><span>Parks, pitches, play areas and halls</span></li>
+<li class="yes"><svg class="mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M6 12.500l4.200 4.200L18 8"/></svg><span>The parish part of your council tax</span></li>
+<li class="no"><svg class="mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M7 7l10 10"/><path d="M17 7L7 17"/></svg><span>Not planning decisions, roads or bins</span></li>
+</ul>
+<p><a href="/what-a-councillor-does/">See the full list</a></p>
+</div>
 </div>
 </div>
 <div class="why-party reveal">
 <h3>Wait, isn&rsquo;t this a political party?</h3>
-<p class="why-party-yes">On paper, yes. We know, it&rsquo;s ironic.</p>
-<p>Registering protects our shared name and lets our candidates use one emblem on the ballot paper, so you can spot us.</p>
-<p>{% if site.ecRegistered %}We&rsquo;re registered{% else %}We&rsquo;re registering{% endif %} as a &ldquo;minor party&rdquo;. That kind can only stand in parish council elections. Not the borough. Not Parliament.</p>
+<p class="why-party-yes">On paper, yes. A minor one. We know, it&rsquo;s ironic.</p>
+<ul class="why-party-points">
+<li><strong>Why register?</strong> So the ballot paper shows clearly who is standing as an independent, and not for a national party. One protected name. One emblem.</li>
+<li><strong>What is a &ldquo;minor party&rdquo;?</strong> The smallest kind. It can only stand in parish council elections. Not the borough. Not Parliament.</li>
+</ul>
 <p class="why-party-no">No national party. No party line. Each of us makes up our own mind.</p>
 <p><a href="/about/#party-q">The longer answer</a></p>
 </div>
 </div>
 </section>
 
-<section class="section section-alt" aria-labelledby="done-h">
-<div class="wrap">
-<h2 id="done-h">What independent councillors have helped drive</h2>
-<p>Three examples. These were decisions of the whole parish council.</p>
-{% set storyLimit = 3 %}
-{% include "partials/stories.njk" %}
-<p><a class="btn btn-secondary" href="/local-work/">See everything that&rsquo;s been done</a></p>
-</div>
-</section>
-
-<section class="section" aria-labelledby="next-h">
+<section class="section section-alt" aria-labelledby="next-h">
 <div class="wrap">
 <p class="eyebrow">Still to finish</p>
 <h2 id="next-h">What we&rsquo;d like to see through</h2>
-<p>None of these is promised. Each still needs an agreement, money or planning permission. Our candidates want to keep them moving.</p>
+<p>Shinfield Parish Independents candidates want to see these through. None is promised. Each still needs an agreement, money or planning permission.</p>
 <ul class="next-grid">
 <li class="next-card next-card-lead reveal"><img src="/assets/img/places/padel-impression.webp" alt="An artist's impression of three blue padel courts with a small seating area, beside the High Copse pavilion." width="640" height="360" loading="lazy"><div><h3>Padel courts at High Copse</h3><p>More than 300 residents answered, and more than 9 in 10 said yes. The plan is three outdoor courts beside the pavilion. The University of Reading has agreed in principle.</p><p>The next step is a planning application. There is no permission yet.</p><p class="small-note">The picture shows how the courts could look. It is not a final design.</p></div></li>
 <li class="next-card reveal"><h3>A 3G pitch at High Copse</h3><p>The council is talking to the University of Reading about more land. A pitch would then need outside funding and planning permission.</p></li>
@@ -87,12 +90,22 @@ jsonld: true
 </div>
 </section>
 
+<section class="section" aria-labelledby="done-h">
+<div class="wrap">
+<h2 id="done-h">What independent councillors have helped drive</h2>
+<p>Three examples. These were decisions of the whole parish council.</p>
+{% set storyLimit = 3 %}
+{% include "partials/stories.njk" %}
+<p><a class="btn btn-secondary" href="/local-work/">See everything that&rsquo;s been done</a></p>
+</div>
+</section>
+
 <section class="section" aria-labelledby="who-h">
 <div class="wrap">
 <h2 id="who-h">Who we are</h2>
 <p>We are your neighbours. Some of us are already parish councillors, elected or chosen without a party.</p>
 {% include "partials/people.njk" %}
-<p><a href="/about/">More about us, and why we share one name</a></p>
+<p><a href="/about/">More about us</a> · <a href="/about/#committees-h">Who does the committee work</a></p>
 </div>
 </section>
 

@@ -25,6 +25,8 @@ const CSS_PARTS = [
   "src/assets/css/base.css",
   "src/assets/css/layout.css",
   "src/assets/css/components.css",
+  "src/assets/css/page-vote.css",
+  "src/assets/css/page-about.css",
   "src/assets/css/print.css",
 ];
 
