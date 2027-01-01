@@ -10,8 +10,15 @@ A production build stops until these have real values. The build log lists anyth
 
 - [ ] **Imprint:** promoter name and address (`imprint` in `src/_data/site.json`). Check the wording against the Electoral Commission's current digital imprint guidance. Use a correspondence address rather than a home address if you can.
 - [ ] **Correspondence address** (`postalAddress`).
-- [ ] **Sign-up form service:** create the account yourself (the spec suggests Formspree for the form, with a UK GDPR data processing agreement), then set `form.action`, `form.provider` and `form.dataLocation`. In the service, set the redirect after submit to `https://shinfieldparishindependents.co.uk/thank-you/` and the spam/honeypot field to `_gotcha`.
+- [ ] **Sign-up form service (Forminit):** do this once the contact@ mailbox receives mail.
+  1. Create a free account at forminit.com with the contact@ address, and turn on two-step sign-in if it is offered.
+  2. Ask Forminit for a signed data processing agreement (free on every plan) and keep the copy.
+  3. Create one form that does not need an API key. In its settings: send notifications to contact@; set the redirect to the custom URL `https://shinfieldparishindependents.co.uk/thank-you/`; allow only `shinfieldparishindependents.co.uk` (and `www.`) as domains; keep the honeypot name `_gotcha`. Leave the AI, Slack and other add-ons off, as they pass details to more companies.
+  4. Put the form's address in `form.action`.
+  5. On the live site, send a made-up entry. Check that the thank-you page appears, that every answer shows in Forminit and in the email, then delete it. If nothing arrives, look in the Spam folder: entries from a domain that isn't on the list go there while the sender still sees success.
+  6. The free plan never deletes entries by itself. Put the `privacy.retainUntil` date in the calendar, and delete entries from Forminit and the matching emails by then.
 - [ ] **Privacy notice:** read `/privacy/`, set `privacy.controller` and `privacy.retainUntil`, then delete the `reviewStatus` line at the top of `src/privacy.md`.
+- [ ] **Data protection fee:** before collecting any details, answer the Information Commissioner's [short self-assessment](https://ico.org.uk/fee-self-assessment) for whoever is the data controller, and pay the fee if it says so.
 - [ ] **Electoral Commission guidance link** for parish candidates (`links.ecCandidateGuidance`).
 - [ ] **Community pitch goals:** confirm the wording in `src/_data/stories.json`.
 - [ ] Re-check every item in `stories.json` and `committees.json` against its source, and the precept and Band D figures (`figures`, with today's date in `lastChecked`).

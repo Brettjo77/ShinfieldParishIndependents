@@ -120,6 +120,39 @@ test("submitting an empty form shows a focused error summary linked to each fiel
   await context.close();
 });
 
+test("a completed form sends every answer, with and without JavaScript", async () => {
+  for (const javaScriptEnabled of [true, false]) {
+    const context = await browser.newContext({ javaScriptEnabled });
+    const page = await context.newPage();
+    await page.goto(base + "/stand-with-us/");
+    await page.fill("#name", "Test O\u2019Brien");
+    await page.fill("#email", "test@example.com");
+    await page.check("#ward");
+    await page.check("#help-candidate");
+    await page.check("#help-leaflets");
+    await page.fill("#message", "Made-up entry");
+    await page.check("#consent");
+    const [request] = await Promise.all([
+      page.waitForRequest((r) => r.method() === "POST"),
+      page.click(".signup-form button[type=submit]"),
+    ]);
+    const body = (await request.postDataBuffer()).toString("utf8");
+    const sent = [...body.matchAll(/name="([^"]+)"\r\n\r\n([\s\S]*?)\r\n--/g)].map((m) => [m[1], m[2]]);
+    assert.deepEqual(sent, [
+      ["fi-text-consent-wording", "I agree to Shinfield Parish Independents keeping my details and contacting me about the campaign"],
+      ["fi-text-name", "Test O\u2019Brien"],
+      ["fi-sender-email", "test@example.com"],
+      ["fi-radio-ward", "Shinfield Village"],
+      ["fi-checkbox-help[]", "Find out about standing as a candidate"],
+      ["fi-checkbox-help[]", "Deliver leaflets on my street"],
+      ["fi-text-message", "Made-up entry"],
+      ["fi-checkbox-consent", "yes"],
+      ["_gotcha", ""],
+    ]);
+    await context.close();
+  }
+});
+
 test("focus is visible on links and buttons", async () => {
   const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
   await page.goto(base + "/");
