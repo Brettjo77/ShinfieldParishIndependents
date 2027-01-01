@@ -57,7 +57,7 @@ jsonld: true
 <ul>
 <li class="yes"><svg class="mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M6 12.500l4.200 4.200L18 8"/></svg><span>Parks, pitches, play areas and halls</span></li>
 <li class="yes"><svg class="mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M6 12.500l4.200 4.200L18 8"/></svg><span>The parish part of your council tax</span></li>
-<li class="no"><svg class="mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M7 7l10 10"/><path d="M17 7L7 17"/></svg><span>Not planning decisions, roads or bins</span></li>
+<li class="no"><svg class="mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M7 7l10 10"/><path d="M17 7L7 17"/></svg><span>Not planning decisions or roads</span></li>
 </ul>
 <p><a href="/what-a-councillor-does/">See the full list</a></p>
 </div>
