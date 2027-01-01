@@ -82,12 +82,12 @@
   var emailOk = function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); };
 
   var checks = [
-    { id: "name", field: "field-name", target: "name", test: function () { return form.name.value.trim() !== ""; }, msg: "Enter your full name" },
+    { id: "name", field: "field-name", target: "name", test: function () { return document.getElementById("name").value.trim() !== ""; }, msg: "Enter your full name" },
     // Email has two messages: one when it is empty, one when it is in the wrong format.
-    { id: "email", field: "field-email", target: "email", test: function () { return form.email.value.trim() !== ""; }, msg: "Enter your email address",
-      test2: function () { return emailOk(form.email.value.trim()); }, msg2: "Enter an email address in the correct format, like name@example.com" },
-    { id: "help", field: "field-help", target: "help-candidate", test: function () { return form.querySelectorAll('input[name="help"]:checked').length > 0; }, msg: "Select at least one way you'd like to help" },
-    { id: "consent", field: "field-consent", target: "consent", test: function () { return form.consent.checked; }, msg: "Select the box to agree to us keeping your details" }
+    { id: "email", field: "field-email", target: "email", test: function () { return document.getElementById("email").value.trim() !== ""; }, msg: "Enter your email address",
+      test2: function () { return emailOk(document.getElementById("email").value.trim()); }, msg2: "Enter an email address in the correct format, like name@example.com" },
+    { id: "help", field: "field-help", target: "help-candidate", test: function () { return form.querySelectorAll('#help input:checked').length > 0; }, msg: "Select at least one way you'd like to help" },
+    { id: "consent", field: "field-consent", target: "consent", test: function () { return document.getElementById("consent").checked; }, msg: "Select the box to agree to us keeping your details" }
   ];
 
   var describe = function (el, errorId, on) {

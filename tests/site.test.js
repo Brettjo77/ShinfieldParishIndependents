@@ -126,20 +126,23 @@ test("sign-up form: consent unticked and required, required fields labelled, pri
   assert.match(form, /<input[^>]*id="email"[^>]*type="email"[^>]*autocomplete="email"[^>]*required/);
   assert.match(form, /<fieldset[\s\S]*<legend>/);
   assert.match(form, /href="\/(?:[^"]*\/)?privacy\/"/);
-  assert.match(form, /name="form_name" value="signup"/);
-  assert.match(form, /name="consent_text" value="I agree to Shinfield Parish Independents keeping my details/);
+  assert.match(form, /name="fi-text-consent-wording" value="I agree to Shinfield Parish Independents keeping my details/);
   // The recorded consent wording must be exactly the label people see, and the label must not contain a link.
-  const recorded = form.match(/name="consent_text" value="([^"]+)"/)[1];
+  const recorded = form.match(/name="fi-text-consent-wording" value="([^"]+)"/)[1];
   const label = form.match(/<label for="consent">([\s\S]*?)<\/label>/)[1];
   assert.equal(label, recorded);
   assert.ok(!/<a\b/.test(label), "no link inside the consent label");
   assert.match(form, /<fieldset[^>]*>\s*<legend>Which ward do you live in\? \(optional\)<\/legend>/);
-  assert.match(form, /<input type="radio"[^>]*name="ward"/);
+  assert.match(form, /<input type="radio"[^>]*name="fi-radio-ward"/);
   assert.match(form, /<button class="btn" type="submit">Send my details<\/button>/);
   assert.match(form, /class="hp" aria-hidden="true"[\s\S]*tabindex="-1"/);
   assert.match(form, /maxlength="500"/);
+  // Forminit silently drops any field whose name doesn't follow its pattern, so a renamed field would lose answers.
+  assert.match(form, /enctype="multipart\/form-data"/);
+  const names = new Set([...form.matchAll(/\sname="([^"]+)"/g)].map((m) => m[1]));
+  assert.deepEqual([...names].sort(), ["_gotcha", "fi-checkbox-consent", "fi-checkbox-help[]", "fi-radio-ward", "fi-sender-email", "fi-text-consent-wording", "fi-text-message", "fi-text-name"]);
   assert.ok(!/type="tel"|name="phone"|name="address"|date of birth/i.test(form), "no extra personal fields");
-  const boxes = [...form.matchAll(/name="help" value="([^"]+)"/g)].map((m) => m[1]);
+  const boxes = [...form.matchAll(/name="fi-checkbox-help\[\]" value="([^"]+)"/g)].map((m) => m[1]);
   assert.equal(boxes.length, 8);
   assert.ok(boxes.includes("Be an advocate and spread the word"));
 });

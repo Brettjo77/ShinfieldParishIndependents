@@ -30,6 +30,8 @@ Through the sign-up form, we collect:
 - anything else you choose to tell us
 - a record that you agreed, and the exact wording you agreed to
 
+Our form service also records when you sent the form, your IP address, your approximate location, the type of device and browser you used, and the page you sent it from. We don't use these to contact or profile you.
+
 If you go on to stand, we'll give you a separate note about the extra details we need for your nomination.
 
 Through the survey: your answers, and your contact details only if you choose to give them.

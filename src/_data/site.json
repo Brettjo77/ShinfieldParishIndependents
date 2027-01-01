@@ -29,11 +29,10 @@
   "surveyUrl": "[[survey link]]",
   "surveyProvider": "[[survey service name]]",
   "form": {
-    "provider": "[[form service]]",
-    "action": "[[form endpoint URL]]",
+    "provider": "Forminit",
+    "action": "[[form address from Forminit, like https://forminit.com/f/abc123]]",
     "honeypotName": "_gotcha",
-    "redirectField": "_next",
-    "dataLocation": "[[where the form service stores data, and the transfer safeguard if outside the UK]]"
+    "dataLocation": "in Ireland. UK law accepts that EU countries protect personal data to a similar standard"
   },
   "privacy": {
     "controller": "[[data controller: Shinfield Parish Independents, or the named officer until SPI is constituted]]",

@@ -13,7 +13,7 @@ Every fact that might change is here. Text in `[[double brackets]]` is a placeho
 | `postalAddress` | Correspondence address shown on Contact and Privacy. |
 | `facebook` | Facebook page address. Hidden until set. |
 | `surveyUrl`, `surveyProvider` | Survey link and the service's name (for example Tally). The button shows "The survey opens soon" until set. |
-| `form.action`, `form.provider`, `form.dataLocation` | The sign-up form service's endpoint, name and where it stores data. |
+| `form.action`, `form.provider`, `form.dataLocation` | The sign-up form service's address, name and where it stores data. The form is built for Forminit: changing to another service also means changing the field names in `signup-form.njk`. |
 | `privacy.controller`, `privacy.retainUntil` | Who the data controller is, and the deletion date. |
 | `links.ecCandidateGuidance` | The Electoral Commission's guidance page for parish candidates. |
 | `candidateContactByText` | The date would-be candidates should get in touch by. Hidden on the live site until set. |
