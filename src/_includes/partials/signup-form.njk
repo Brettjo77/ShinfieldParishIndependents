@@ -1,37 +1,36 @@
 {#- consentText is both the visible label of the consent box and the wording recorded with each sign-up. Change it here only, so the two always match. -#}
 {%- set consentText = "I agree to Shinfield Parish Independents keeping my details and contacting me about the campaign" -%}
+{#- Field names starting "fi-" are what the form service (Forminit) needs. It silently drops any field named another way, so keep them when editing labels. The name goes in a plain text field because the service's own name field rejects curly apostrophes, as in O’Brien. After sending, the service redirects to /thank-you/ (set in its dashboard). -#}
 {%- set connected = not (site.form.action | isPh) -%}
 {%- set recorded = site.form.action | phAttr -%}
 {%- if not connected and not build.isProduction %}
 <p class="form-not-connected">This form is not connected yet. It will send to {{ site.form.action | ph | safe }} at {{ site.form.provider | ph | safe }}.</p>
 {%- endif %}
-<form class="signup-form" id="signup-form" method="POST" action="{% if connected %}{{ site.form.action }}{% else %}#signup{% endif %}" novalidate data-validate>
+<form class="signup-form" id="signup-form" method="POST" action="{% if connected %}{{ site.form.action }}{% else %}#signup{% endif %}" enctype="multipart/form-data" novalidate data-validate>
 <div class="error-summary" id="error-summary" tabindex="-1" hidden>
 <h3 id="error-summary-title">There is a problem</h3>
 <ul></ul>
 </div>
-<input type="hidden" name="form_name" value="signup">
-<input type="hidden" name="consent_text" value="{{ consentText }}">
-<input type="hidden" name="{{ site.form.redirectField }}" value="{{ site.url }}/thank-you/">
+<input type="hidden" name="fi-text-consent-wording" value="{{ consentText }}">
 <div class="field" id="field-name">
 <label for="name">Full name</label>
 <p class="field-error" id="name-error" hidden></p>
-<input id="name" name="name" type="text" autocomplete="name" required>
+<input id="name" name="fi-text-name" type="text" autocomplete="name" required>
 </div>
 <div class="field" id="field-email">
 <label for="email">Email address</label>
 <p class="field-error" id="email-error" hidden></p>
-<input id="email" name="email" type="email" autocomplete="email" spellcheck="false" required>
+<input id="email" name="fi-sender-email" type="email" autocomplete="email" spellcheck="false" required>
 </div>
 <div class="field" id="field-ward">
 <fieldset class="checks" id="ward-group" aria-describedby="ward-hint">
 <legend>Which ward do you live in? (optional)</legend>
 <p class="field-hint" id="ward-hint">This helps us put you in touch with people near you.{% if not site.wardsConfirmed %} Ward names for 2027 are still to be confirmed.{% endif %}</p>
 {%- for ward in site.wards %}
-<div class="check"><input type="radio" id="{% if loop.first %}ward{% else %}ward-{{ loop.index }}{% endif %}" name="ward" value="{{ ward }}"><label for="{% if loop.first %}ward{% else %}ward-{{ loop.index }}{% endif %}">{{ ward }}</label></div>
+<div class="check"><input type="radio" id="{% if loop.first %}ward{% else %}ward-{{ loop.index }}{% endif %}" name="fi-radio-ward" value="{{ ward }}"><label for="{% if loop.first %}ward{% else %}ward-{{ loop.index }}{% endif %}">{{ ward }}</label></div>
 {%- endfor %}
-<div class="check"><input type="radio" id="ward-not-sure" name="ward" value="Not sure"><label for="ward-not-sure">I'm not sure</label></div>
-<div class="check"><input type="radio" id="ward-outside" name="ward" value="Outside the parish"><label for="ward-outside">I live outside the parish</label></div>
+<div class="check"><input type="radio" id="ward-not-sure" name="fi-radio-ward" value="Not sure"><label for="ward-not-sure">I'm not sure</label></div>
+<div class="check"><input type="radio" id="ward-outside" name="fi-radio-ward" value="Outside the parish"><label for="ward-outside">I live outside the parish</label></div>
 </fieldset>
 </div>
 <div class="field" id="field-help">
@@ -39,25 +38,25 @@
 <legend>How would you like to help?</legend>
 <p class="field-hint" id="help-hint">Select all that apply.</p>
 <p class="field-error" id="help-error" hidden></p>
-<div class="check"><input type="checkbox" id="help-candidate" name="help" value="Find out about standing as a candidate" data-role="candidate"><label for="help-candidate">Find out about standing as a candidate</label></div>
-<div class="check"><input type="checkbox" id="help-join" name="help" value="Join as a supporter and hear about meetings" data-role="join"><label for="help-join">Join as a supporter and hear about meetings</label></div>
-<div class="check"><input type="checkbox" id="help-advocate" name="help" value="Be an advocate and spread the word" data-role="advocate"><label for="help-advocate">Be an advocate and spread the word</label></div>
-<div class="check"><input type="checkbox" id="help-candidate-area" name="help" value="Help a candidate in my area"><label for="help-candidate-area">Help a candidate in my area</label></div>
-<div class="check"><input type="checkbox" id="help-leaflets" name="help" value="Deliver leaflets on my street"><label for="help-leaflets">Deliver leaflets on my street</label></div>
-<div class="check"><input type="checkbox" id="help-poster" name="help" value="Display a window poster at election time"><label for="help-poster">Display a window poster at election time</label></div>
-<div class="check"><input type="checkbox" id="help-steering" name="help" value="Join the steering group" data-role="steering"><label for="help-steering">Join the steering group</label></div>
-<div class="check"><input type="checkbox" id="help-suggest" name="help" value="Suggest someone who would make a good councillor"><label for="help-suggest">Suggest someone who would make a good councillor</label></div>
+<div class="check"><input type="checkbox" id="help-candidate" name="fi-checkbox-help[]" value="Find out about standing as a candidate" data-role="candidate"><label for="help-candidate">Find out about standing as a candidate</label></div>
+<div class="check"><input type="checkbox" id="help-join" name="fi-checkbox-help[]" value="Join as a supporter and hear about meetings" data-role="join"><label for="help-join">Join as a supporter and hear about meetings</label></div>
+<div class="check"><input type="checkbox" id="help-advocate" name="fi-checkbox-help[]" value="Be an advocate and spread the word" data-role="advocate"><label for="help-advocate">Be an advocate and spread the word</label></div>
+<div class="check"><input type="checkbox" id="help-candidate-area" name="fi-checkbox-help[]" value="Help a candidate in my area"><label for="help-candidate-area">Help a candidate in my area</label></div>
+<div class="check"><input type="checkbox" id="help-leaflets" name="fi-checkbox-help[]" value="Deliver leaflets on my street"><label for="help-leaflets">Deliver leaflets on my street</label></div>
+<div class="check"><input type="checkbox" id="help-poster" name="fi-checkbox-help[]" value="Display a window poster at election time"><label for="help-poster">Display a window poster at election time</label></div>
+<div class="check"><input type="checkbox" id="help-steering" name="fi-checkbox-help[]" value="Join the committee" data-role="steering"><label for="help-steering">Join the committee</label></div>
+<div class="check"><input type="checkbox" id="help-suggest" name="fi-checkbox-help[]" value="Suggest someone who would make a good councillor"><label for="help-suggest">Suggest someone who would make a good councillor</label></div>
 </fieldset>
 </div>
 <div class="field" id="field-message">
 <label for="message">Anything else you'd like to tell us? (optional)</label>
 <p class="field-hint" id="message-hint">For example, skills you could bring, or someone you think would make a good councillor. You can enter up to 500 characters.</p>
-<textarea id="message" name="message" rows="5" maxlength="500" aria-describedby="message-hint"></textarea>
+<textarea id="message" name="fi-text-message" rows="5" maxlength="500" aria-describedby="message-hint"></textarea>
 </div>
 <div class="field" id="field-consent">
 <p class="field-hint" id="consent-hint">We'll only use your details to contact you about the Shinfield Parish Independents campaign. Signing up shows you support a political group, so we need your clear agreement. You can ask us to delete your details at any time. <a href="/privacy/">Read our privacy notice</a>.</p>
 <p class="field-error" id="consent-error" hidden></p>
-<div class="check check-consent"><input type="checkbox" id="consent" name="consent" value="yes" required aria-describedby="consent-hint"><label for="consent">{{ consentText }}</label></div>
+<div class="check check-consent"><input type="checkbox" id="consent" name="fi-checkbox-consent" value="yes" required aria-describedby="consent-hint"><label for="consent">{{ consentText }}</label></div>
 </div>
 <div class="hp" aria-hidden="true">
 <label for="hp-field">Leave this empty</label>

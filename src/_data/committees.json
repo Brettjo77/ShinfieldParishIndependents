@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Facilities",
+    "does": "Pitches, play areas, halls and open spaces",
+    "chair": "Cllr Brett Johnson",
+    "label": "No party",
+    "noLabel": 8,
+    "party": 1
+  },
+  {
+    "name": "Children and Young Adults",
+    "does": "Places and activities for young people",
+    "chair": "Cllr Ian Montgomery",
+    "label": "No party",
+    "noLabel": 3,
+    "party": 2
+  },
+  {
+    "name": "Arts, Culture and Events",
+    "does": "Exhibitions, events and the arts",
+    "chair": "Cllr Zoran Matic",
+    "label": "No party",
+    "noLabel": 6,
+    "party": 1
+  },
+  {
+    "name": "Finance and General Purpose",
+    "does": "The budget and how money is spent",
+    "chair": "Cllr Laurence James",
+    "label": "No party",
+    "noLabel": 6,
+    "party": 1
+  },
+  {
+    "name": "Planning and Highways",
+    "does": "The parish's comments on planning and roads",
+    "chair": "Cllr Dawn Peer",
+    "label": "No party",
+    "noLabel": 6,
+    "party": 1
+  },
+  {
+    "name": "Staffing",
+    "does": "The council's staff",
+    "chair": "Cllr Laurence James",
+    "label": "No party",
+    "noLabel": 4,
+    "party": 1
+  }
+]

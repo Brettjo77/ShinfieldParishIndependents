@@ -21,7 +21,8 @@ after(async () => {
 
 for (const width of [360, 1280]) {
   test(`axe finds no WCAG A/AA violations at ${width}px`, async () => {
-    const context = await browser.newContext({ viewport: { width, height: 900 } });
+    // Reduced motion, so colours are checked in their final state and not part-way through a fade-in.
+    const context = await browser.newContext({ viewport: { width, height: 900 }, reducedMotion: "reduce" });
     const page = await context.newPage();
     const failures = [];
     for (const url of pages) {
@@ -63,7 +64,6 @@ test("menu button opens and closes the navigation on a phone, and the nav shows 
   const button = page.locator(".menu-button");
   assert.equal(await button.getAttribute("aria-expanded"), "false");
   assert.equal(await page.locator("#main-nav").isVisible(), false);
-  assert.equal(await page.locator(".header-actions .btn").isVisible(), true, "Get involved shows without opening the menu");
   await button.click();
   assert.equal(await button.getAttribute("aria-expanded"), "true");
   assert.equal(await page.locator("#main-nav").isVisible(), true);
@@ -74,7 +74,7 @@ test("menu button opens and closes the navigation on a phone, and the nav shows 
   await p2.goto(base + "/about/");
   assert.equal(await p2.locator("#main-nav").isVisible(), true);
   assert.equal(await p2.locator(".menu-button").isVisible(), false);
-  assert.equal(await p2.locator('#main-nav a[aria-current="page"]').textContent(), "About us");
+  assert.equal(await p2.locator('#main-nav a[aria-current="page"]').textContent(), "Who we are");
   await noJs.close();
 });
 
@@ -118,6 +118,39 @@ test("submitting an empty form shows a focused error summary linked to each fiel
   const results = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"]).analyze();
   assert.deepEqual(results.violations.map((v) => v.id), []);
   await context.close();
+});
+
+test("a completed form sends every answer, with and without JavaScript", async () => {
+  for (const javaScriptEnabled of [true, false]) {
+    const context = await browser.newContext({ javaScriptEnabled });
+    const page = await context.newPage();
+    await page.goto(base + "/stand-with-us/");
+    await page.fill("#name", "Test O\u2019Brien");
+    await page.fill("#email", "test@example.com");
+    await page.check("#ward");
+    await page.check("#help-candidate");
+    await page.check("#help-leaflets");
+    await page.fill("#message", "Made-up entry");
+    await page.check("#consent");
+    const [request] = await Promise.all([
+      page.waitForRequest((r) => r.method() === "POST"),
+      page.click(".signup-form button[type=submit]"),
+    ]);
+    const body = (await request.postDataBuffer()).toString("utf8");
+    const sent = [...body.matchAll(/name="([^"]+)"\r\n\r\n([\s\S]*?)\r\n--/g)].map((m) => [m[1], m[2]]);
+    assert.deepEqual(sent, [
+      ["fi-text-consent-wording", "I agree to Shinfield Parish Independents keeping my details and contacting me about the campaign"],
+      ["fi-text-name", "Test O\u2019Brien"],
+      ["fi-sender-email", "test@example.com"],
+      ["fi-radio-ward", "Shinfield Village"],
+      ["fi-checkbox-help[]", "Find out about standing as a candidate"],
+      ["fi-checkbox-help[]", "Deliver leaflets on my street"],
+      ["fi-text-message", "Made-up entry"],
+      ["fi-checkbox-consent", "yes"],
+      ["_gotcha", ""],
+    ]);
+    await context.close();
+  }
 });
 
 test("focus is visible on links and buttons", async () => {

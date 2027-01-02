@@ -29,11 +29,10 @@
   "surveyUrl": "[[survey link]]",
   "surveyProvider": "[[survey service name]]",
   "form": {
-    "provider": "[[form service]]",
-    "action": "[[form endpoint URL]]",
+    "provider": "Forminit",
+    "action": "[[form address from Forminit, like https://forminit.com/f/abc123]]",
     "honeypotName": "_gotcha",
-    "redirectField": "_next",
-    "dataLocation": "[[where the form service stores data, and the transfer safeguard if outside the UK]]"
+    "dataLocation": "in Ireland. UK law accepts that EU countries protect personal data to a similar standard"
   },
   "privacy": {
     "controller": "[[data controller: Shinfield Parish Independents, or the named officer until SPI is constituted]]",
@@ -41,7 +40,8 @@
   },
   "links": {
     "ecCandidateGuidance": "[[Electoral Commission guidance URL for parish candidates, Brett to confirm]]",
-    "parishCouncil": "https://www.shinfieldparish.gov.uk/"
+    "parishCouncil": "https://www.shinfieldparish.gov.uk/",
+    "wokinghamElections": "https://www.wokingham.gov.uk/council-and-meetings/elections-and-voting/parish-council-elections"
   },
   "analytics": {
     "enabled": false,
@@ -52,23 +52,52 @@
     "role": "Shinfield parish councillor and chair of the council's Facilities Committee"
   },
   "launchMeeting": {
-    "show": true,
+    "show": false,
     "confirmed": false,
     "date": "Thursday 14 January 2027, 7:30pm to 9pm",
     "isoDate": "2027-01-14",
     "startTime": "19:30",
     "endTime": "21:00",
-    "venue": "Spencers Wood Village Hall, Basingstoke Road, RG7 1AJ"
+    "venue": "Spencers Wood Village Hall, Basingstoke Road, RG7 1AP"
   },
   "figures": {
-    "precept": "£667,000",
-    "preceptYear": "2025-26",
+    "precept": "£724,865",
+    "preceptYear": "2026-27",
+    "plannedSpend": "£1,273,250",
     "bandD": "£90.69",
+    "bandDRounded": "£91",
     "bandDYear": "2026-27",
-    "lastChecked": "2026-11-27"
+    "lastChecked": "2026-12-28"
   },
   "timeCommitment": "15 to 20 hours a month",
   "nominationDeadlineText": "4pm on Thursday 8 April 2027",
   "nominationDeadlineConfirmed": false,
-  "candidateContactByText": "[[date to get in touch by if you want to stand, e.g. Friday 26 February 2027]]"
+  "candidateContactByText": "[[date to get in touch by if you want to stand, e.g. Friday 26 February 2027]]",
+  "wardSeats": [
+    {
+      "ward": "Shinfield Village",
+      "seats": 6
+    },
+    {
+      "ward": "Spencers Wood and Three Mile Cross",
+      "seats": 5
+    },
+    {
+      "ward": "Shinfield North",
+      "seats": 3
+    },
+    {
+      "ward": "Grazeley",
+      "seats": 2
+    },
+    {
+      "ward": "Spencers Wood South",
+      "seats": 2
+    }
+  ],
+  "voting": {
+    "registerBy": "midnight on Monday 19 April 2027",
+    "postalBy": "5pm on Tuesday 20 April 2027",
+    "confirmed": false
+  }
 }

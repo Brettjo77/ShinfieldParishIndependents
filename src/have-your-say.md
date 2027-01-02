@@ -28,6 +28,13 @@ The parish council looks after things like parks, sports pitches, play areas and
 <p><a class="btn" href="{{ site.surveyUrl }}">Take the survey<span class="btn-note"> (opens on {{ site.surveyProvider | ph | safe }}'s website)</span></a></p>
 {% endif %}
 
+## Got an idea now?
+
+You don't have to wait for the survey. Email your idea to {% if site.email | isPh %}{{ site.email | ph | safe }}{% else %}<a href="mailto:{{ site.email }}?subject=An%20idea%20for%20the%20parish">{{ site.email }}</a>{% endif %}. It can be about anything the parish council looks after.
+{% if not build.isProduction %}
+<p><mark class="placeholder">Draft note: this mailbox is not set up yet. Do not go live until it is.</mark></p>
+{% endif %}
+
 We'll publish a summary of the results on this website. We never sell or share your details.
 
 </div>

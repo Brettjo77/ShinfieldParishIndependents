@@ -1,0 +1,32 @@
+{#- storyLimit: how many to show (0 = all). Placeholder stories are left off the live site. -#}
+<ol class="stories">
+{%- set count = 0 %}
+{%- for s in stories | published %}
+{%- if (not storyLimit or count < storyLimit) and not (build.isProduction and (s.headline | isPh)) %}
+{%- set count = count + 1 %}
+<li class="story story-{{ s.state }} reveal">
+{%- if s.photo %}
+<img class="story-photo" src="{{ s.photo }}" alt="{{ s.photoAlt }}" width="640" height="360" loading="lazy">
+{%- elif s.photoWanted and not build.isProduction %}
+<p class="story-photo photo-slot"><mark class="placeholder">Photo to come: {{ s.photoWanted }}</mark></p>
+{%- endif %}
+<p class="story-tag">{% if s.when %}<span class="story-when">{{ s.when }}</span> {% endif %}<span class="story-status">{% if s.state == "done" %}<svg class="story-tick" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M6.5 12.5l3.8 3.8L17.5 8.5"/></svg>{% endif %}{{ s.tag }}</span></p>
+<h3>{{ s.headline | ph | safe }}</h3>
+<p>{{ s.text | ph | safe }}</p>
+<details class="story-more">
+<summary>Who did what, and how to check it<span class="visually-hidden">: {{ s.headline }}</span></summary>
+<dl>
+<dt>Who did what</dt><dd>{{ s.who | ph | safe }}</dd>
+{%- if s.also %}
+<dt>Who else helped</dt><dd>{{ s.also | ph | safe }}</dd>
+{%- endif %}
+{%- if s.next %}
+<dt>Still to decide</dt><dd>{{ s.next | ph | safe }}</dd>
+{%- endif %}
+<dt>Check it yourself</dt><dd>{% if s.sourceUrl %}<a href="{{ s.sourceUrl }}">{{ s.source }}</a>{% else %}{{ s.source | ph | safe }}{% endif %}. Last checked {{ s.lastChecked | longDate }}.</dd>
+</dl>
+</details>
+</li>
+{%- endif %}
+{%- endfor %}
+</ol>

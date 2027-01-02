@@ -7,6 +7,10 @@
 <li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.text }}</a></li>
 {%- endfor %}
 </ul>
+<p class="photo-credit">Photographs &copy; Brett Johnson. They are not Shinfield Parish Council photographs.</p>
+{#- The imprint is a legal must before going live. Until the promoter is filled in, the draft hides it; a production build still fails without it. -#}
+{% if not state.imprintReady and not build.isProduction %}<div hidden>{% endif %}
 <p class="imprint">{% include "partials/imprint.njk" %}</p>
+{% if not state.imprintReady and not build.isProduction %}</div>{% endif %}
 </div>
 </footer>

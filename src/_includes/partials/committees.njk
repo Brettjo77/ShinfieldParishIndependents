@@ -1,0 +1,26 @@
+{#- Who does the committee work: one dot per parish councillor. Moved from What's been done to Who we are. -#}
+<p class="dots-key"><span><span class="dot dot-none"></span> No party label</span> <span><span class="dot dot-party"></span> Elected for a national party</span></p>
+<div class="council-dots reveal">
+<h3>The whole parish council</h3>
+{%- set dotsNo = 11 %}{% set dotsParty = 4 %}{% set dotsBig = true %}
+{% include "partials/dots.njk" %}
+<p><strong>11 of 15</strong> parish councillors have no political party label.</p>
+</div>
+<p>Most of the work happens in six committees. Every one is chaired by a parish councillor with no party label.</p>
+{%- if not build.isProduction %}
+<p><mark class="placeholder">Draft: members counted from each committee's page on the council website, and chairs from our review of the minutes. Brett to confirm they are current.</mark></p>
+{%- endif %}
+<ul class="cards cards-3 committees">
+{%- for c in committees %}
+{%- if not (build.isProduction and (c.chair | isPh)) %}
+<li class="card reveal"><h3>{{ c.name }}</h3><p>{{ c.does }}</p>
+{%- set dotsNo = c.noLabel %}{% set dotsParty = c.party %}{% set dotsBig = false %}
+{% include "partials/dots.njk" %}
+<p class="committee-chair"><strong>Chair:</strong> {{ c.chair | ph | safe }}</p></li>
+{%- endif %}
+{%- endfor %}
+</ul>
+<details class="small-print">
+<summary>Where these numbers come from</summary>
+<p class="small-note">The councillor and committee pages on the <a href="{{ site.links.parishCouncil }}">Shinfield Parish Council</a> website, checked {{ "2026-12-28" | longDate }}. The Facilities count comes from the committee's chair, because the website list was out of date. "No party label" means the council's website shows no party for that councillor. It does not mean they are part of Shinfield Parish Independents. Parish councillors of every label do the work.</p>
+</details>

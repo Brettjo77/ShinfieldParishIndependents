@@ -1,0 +1,30 @@
+{%- set shown = people | consented %}
+{%- if shown.length %}
+<ul class="people{% if peopleFull %} people-full{% else %} people-compact{% endif %}">
+{%- for person in shown %}
+<li class="person reveal">
+<div class="avatar">{% if person.photo %}<img src="{{ person.photo }}" alt="" width="160" height="160" loading="lazy">{% else %}<span class="avatar-initials" aria-hidden="true">{{ person.initials }}</span>{% endif %}</div>
+<div class="person-body">
+<h3>{{ person.name }}</h3>
+<p class="person-ward">{{ person.ward | ph | safe }} · {{ person.role }}</p>
+{%- if peopleFull %}
+{%- if person.since %}<p class="person-since">{{ person.since }}</p>{% endif %}
+{%- if person.quote %}
+<p class="person-quote">“{{ person.quote | ph | safe }}”</p>
+{%- endif %}
+<dl class="person-facts">
+{%- if person.why and not (build.isProduction and (person.why | isPh)) %}<div><dt>Why I&rsquo;m standing</dt><dd>{{ person.why | ph | safe }}</dd></div>{% endif %}
+<div><dt>What I&rsquo;ve helped get done</dt><dd>{{ person.did | ph | safe }}{% if person.done %}<ul>{% for x in person.done %}<li>{{ x }}</li>{% endfor %}</ul>{% endif %}</dd></div>
+{%- if person.next and not (build.isProduction and (person.next | isPh)) %}<div><dt>What I want to do next</dt><dd>{{ person.next | ph | safe }}</dd></div>{% endif %}
+</dl>
+{%- endif %}
+{%- if not person.consent %}
+<p class="draft-note"><mark class="placeholder">Draft. Hidden on the live site until {{ person.name }} agrees.</mark></p>
+{%- endif %}
+</div>
+</li>
+{%- endfor %}
+</ul>
+{%- else %}
+<p>We&rsquo;ll add the people standing with us here once each person has agreed.</p>
+{%- endif %}

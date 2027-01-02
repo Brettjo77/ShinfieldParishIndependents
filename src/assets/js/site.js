@@ -24,6 +24,49 @@
     });
   }
 
+  // Movement: things rise into view as you scroll, and numbers count up. Skipped if you ask for reduced motion.
+  var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var items = document.querySelectorAll(".reveal, .ballot");
+  if (still || !("IntersectionObserver" in window)) {
+    items.forEach(function (el) { el.classList.add("in"); });
+  } else {
+    var countUp = function (el) {
+      var m = /^(\D*)(\d+)$/.exec(el.textContent.trim());
+      if (!m) return;
+      var end = Number(m[2]), start = null;
+      var tick = function (now) {
+        if (start === null) start = now;
+        var p = Math.min((now - start) / 900, 1);
+        el.textContent = m[1] + Math.round(end * (1 - Math.pow(1 - p, 3)));
+        if (p < 1) window.requestAnimationFrame(tick);
+      };
+      window.requestAnimationFrame(tick);
+    };
+    var seen = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e, i) {
+        if (!e.isIntersecting) return;
+        e.target.style.setProperty("--d", (i * 0.09) + "s");
+        e.target.classList.add("in");
+        var n = e.target.querySelector(".fact-number");
+        if (n) countUp(n);
+        seen.unobserve(e.target);
+      });
+    }, { threshold: 0.15 });
+    items.forEach(function (el) { seen.observe(el); });
+  }
+
+  // Countdown to polling day. Hidden without JavaScript and after the day itself.
+  var count = document.querySelector(".countdown");
+  if (count) {
+    var until = new Date(count.getAttribute("data-until") + "T22:00:00");
+    var days = Math.ceil((until - new Date()) / 86400000);
+    if (days > 0) {
+      count.querySelector(".countdown-n").textContent = days;
+      if (days === 1) count.querySelector(".countdown-label").textContent = "day until you vote";
+      count.hidden = false;
+    }
+  }
+
   var form = document.querySelector("form[data-validate]");
   if (!form) return;
 
@@ -39,12 +82,12 @@
   var emailOk = function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); };
 
   var checks = [
-    { id: "name", field: "field-name", target: "name", test: function () { return form.name.value.trim() !== ""; }, msg: "Enter your full name" },
+    { id: "name", field: "field-name", target: "name", test: function () { return document.getElementById("name").value.trim() !== ""; }, msg: "Enter your full name" },
     // Email has two messages: one when it is empty, one when it is in the wrong format.
-    { id: "email", field: "field-email", target: "email", test: function () { return form.email.value.trim() !== ""; }, msg: "Enter your email address",
-      test2: function () { return emailOk(form.email.value.trim()); }, msg2: "Enter an email address in the correct format, like name@example.com" },
-    { id: "help", field: "field-help", target: "help-candidate", test: function () { return form.querySelectorAll('input[name="help"]:checked').length > 0; }, msg: "Select at least one way you'd like to help" },
-    { id: "consent", field: "field-consent", target: "consent", test: function () { return form.consent.checked; }, msg: "Select the box to agree to us keeping your details" }
+    { id: "email", field: "field-email", target: "email", test: function () { return document.getElementById("email").value.trim() !== ""; }, msg: "Enter your email address",
+      test2: function () { return emailOk(document.getElementById("email").value.trim()); }, msg2: "Enter an email address in the correct format, like name@example.com" },
+    { id: "help", field: "field-help", target: "help-candidate", test: function () { return form.querySelectorAll('#help input:checked').length > 0; }, msg: "Select at least one way you'd like to help" },
+    { id: "consent", field: "field-consent", target: "consent", test: function () { return document.getElementById("consent").checked; }, msg: "Select the box to agree to us keeping your details" }
   ];
 
   var describe = function (el, errorId, on) {

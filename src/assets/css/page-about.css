@@ -1,0 +1,50 @@
+/* Who we are and What's been done pages */
+.ab-icon { width: 2.75rem; height: 2.75rem; flex: none; fill: none; stroke: var(--color-yes); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.ab-icon .ab-strike { stroke: var(--color-heading); stroke-width: 3.5; }
+.ab-points { list-style: none; padding: 0; margin: 1.75rem 0 0; display: grid; gap: 1rem; }
+.ab-points li { display: flex; align-items: center; gap: 1rem; background: var(--color-surface); border: 2px solid var(--color-rule); border-left: 6px solid var(--color-yes); border-radius: 10px; padding: 1rem 1.25rem; max-width: none; }
+.ab-points p { margin: 0; font-family: var(--font-heading); font-size: var(--step-1); line-height: 1.25; color: var(--color-heading); }
+@media (min-width: 56em) { .ab-points { grid-template-columns: repeat(3, 1fr); } }
+.ab-reasons .card { border: 2px solid var(--color-rule); border-top: 6px solid var(--color-yes); border-radius: 10px; padding: 1.25rem; }
+.ab-reasons .card h3 { margin-top: 0.75rem; }
+.ab-reasons .card p { font-size: var(--step-1); line-height: 1.35; }
+.ab-fair { max-width: 70ch; margin-top: 1.25rem; }
+.ab-things { list-style: none; padding: 0; margin: 1.5rem 0 0.75rem; display: grid; gap: 0.75rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ab-things li { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0.5rem; background: var(--color-yes-bg); border-radius: 10px; padding: 1rem 0.75rem; font-weight: 700; color: var(--color-heading); line-height: 1.25; max-width: none; }
+@media (min-width: 40em) { .ab-things { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 64em) { .ab-things { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.ab-promises { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; gap: 0.75rem 2rem; }
+.ab-promises li { border-left: 6px solid var(--color-yes); padding-left: 1rem; max-width: none; }
+.ab-promises strong { font-family: var(--font-heading); font-size: var(--step-1); color: var(--color-heading); display: block; }
+@media (min-width: 48em) { .ab-promises { grid-template-columns: repeat(2, 1fr); } }
+#statement { max-width: none; margin-bottom: 1.5rem; }
+.small-print { margin-top: 1rem; }
+.small-print summary { cursor: pointer; font-weight: 700; color: var(--color-link); min-height: 44px; display: inline-flex; align-items: center; }
+.small-print summary:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+@media (prefers-reduced-motion: no-preference) {
+  .js .ab-points li.reveal:nth-child(2), .js .ab-things li.reveal:nth-child(2) { transition-delay: 0.1s; }
+  .js .ab-points li.reveal:nth-child(3), .js .ab-things li.reveal:nth-child(3) { transition-delay: 0.2s; }
+  .js .ab-things li.reveal:nth-child(4) { transition-delay: 0.3s; }
+  .js .ab-things li.reveal:nth-child(5) { transition-delay: 0.4s; }
+  .ab-things li, .ab-points li { transition-property: opacity, transform; }
+}
+/* Fuller profiles */
+.people-full { grid-template-columns: 1fr; }
+@media (min-width: 64em) { .people-full { grid-template-columns: repeat(3, 1fr); align-items: start; } }
+.people-full .person { text-align: left; }
+.people-full .avatar { margin-inline: 0; }
+.person-since { font-size: var(--step-small); color: var(--color-text-muted); }
+.people-full .person-quote { border-left: 6px solid var(--color-yes); padding-left: 0.8rem; margin-top: 1rem; }
+.person-facts { margin: 1rem 0 0; }
+.person-facts div { border-top: 2px solid var(--color-rule); padding-top: 0.6rem; margin-top: 0.6rem; }
+.person-facts dt { font-family: var(--font-heading); font-weight: 700; color: var(--color-heading); }
+.person-facts dd { margin: 0.2rem 0 0; }
+.person-facts ul { margin: 0.4rem 0 0; padding-left: 1.1rem; }
+.person-facts li { margin: 0.2rem 0; }
+/* Our plan */
+.plan { list-style: none; padding: 0; margin: 1.5rem 0; display: grid; gap: 1rem; max-width: 52em; }
+.plan-item { display: grid; grid-template-columns: auto 1fr; gap: 1rem; align-items: start; background: var(--color-surface); border: 2px solid var(--color-rule); border-left: 6px solid var(--color-yes); border-radius: 10px; padding: 1.1rem 1.25rem; max-width: none; }
+.plan-n { font-family: var(--font-heading); font-weight: 800; font-size: var(--step-3, 2rem); line-height: 1; color: var(--color-yes); min-width: 1.2em; }
+.plan-item h2 { font-size: var(--step-1); margin: 0 0 0.3rem; }
+.plan-item p { margin: 0; }
+.plan-note { font-family: var(--font-heading); font-size: var(--step-1); color: var(--color-heading); max-width: 40em; }
