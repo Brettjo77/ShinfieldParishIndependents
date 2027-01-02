@@ -28,3 +28,23 @@
   .js .ab-things li.reveal:nth-child(5) { transition-delay: 0.4s; }
   .ab-things li, .ab-points li { transition-property: opacity, transform; }
 }
+/* Fuller profiles */
+.people-full { grid-template-columns: 1fr; }
+@media (min-width: 64em) { .people-full { grid-template-columns: repeat(3, 1fr); align-items: start; } }
+.people-full .person { text-align: left; }
+.people-full .avatar { margin-inline: 0; }
+.person-since { font-size: var(--step-small); color: var(--color-text-muted); }
+.people-full .person-quote { border-left: 6px solid var(--color-yes); padding-left: 0.8rem; margin-top: 1rem; }
+.person-facts { margin: 1rem 0 0; }
+.person-facts div { border-top: 2px solid var(--color-rule); padding-top: 0.6rem; margin-top: 0.6rem; }
+.person-facts dt { font-family: var(--font-heading); font-weight: 700; color: var(--color-heading); }
+.person-facts dd { margin: 0.2rem 0 0; }
+.person-facts ul { margin: 0.4rem 0 0; padding-left: 1.1rem; }
+.person-facts li { margin: 0.2rem 0; }
+/* Our plan */
+.plan { list-style: none; padding: 0; margin: 1.5rem 0; display: grid; gap: 1rem; max-width: 52em; }
+.plan-item { display: grid; grid-template-columns: auto 1fr; gap: 1rem; align-items: start; background: var(--color-surface); border: 2px solid var(--color-rule); border-left: 6px solid var(--color-yes); border-radius: 10px; padding: 1.1rem 1.25rem; max-width: none; }
+.plan-n { font-family: var(--font-heading); font-weight: 800; font-size: var(--step-3, 2rem); line-height: 1; color: var(--color-yes); min-width: 1.2em; }
+.plan-item h2 { font-size: var(--step-1); margin: 0 0 0.3rem; }
+.plan-item p { margin: 0; }
+.plan-note { font-family: var(--font-heading); font-size: var(--step-1); color: var(--color-heading); max-width: 40em; }

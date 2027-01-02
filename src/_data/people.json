@@ -7,26 +7,48 @@
     "did": "Championed long-term investment in community facilities, including improvements to sports grounds, community buildings and plans to reduce energy costs through solar power.",
     "quote": "I believe being a parish councillor is about making a practical difference to our communities, protecting the facilities we have and investing wisely for the future.",
     "photo": "",
-    "consent": true
+    "consent": true,
+    "since": "Parish councillor. Chairman of the council since October 2025.",
+    "why": "[[Why Nigel is standing, in Nigel's own words]]",
+    "done": [
+      "Chairs the full parish council",
+      "Sits on the Facilities, Finance and Planning committees"
+    ],
+    "next": "[[What Nigel wants to get done by 2031, in Nigel's own words]]"
   },
   {
     "name": "Laurence James",
     "initials": "LJ",
     "ward": "Shinfield Village",
     "role": "Vice Chairman of the parish council",
-    "did": "[[One thing Laurence did, with the meeting date]]",
+    "did": "[[One thing Laurence has helped get done, with the meeting date]]",
     "quote": "[[One sentence in Laurence's own words]]",
     "photo": "",
-    "consent": false
+    "consent": false,
+    "since": "Parish councillor. Vice Chairman of the council.",
+    "why": "[[Why Laurence is standing, in Laurence's own words]]",
+    "done": [
+      "Chairs the Finance Committee and the Staffing Committee",
+      "Sits on the Facilities, Arts and Planning committees"
+    ],
+    "next": "[[What Laurence wants to get done by 2031, in Laurence's own words]]"
   },
   {
     "name": "Brett Johnson",
     "initials": "BJ",
     "ward": "Shinfield Village",
     "role": "Chair of the Facilities Committee",
-    "did": "Seconded the offer of High Copse cricket to Shinfield Cricket Club. The committee agreed it unanimously on 1 April 2026.",
+    "did": "Chairs the committee that looks after the parish's pitches, parks, play areas and halls.",
     "quote": "It's been rewarding, demanding and worthwhile.",
     "photo": "",
-    "consent": false
+    "consent": false,
+    "since": "Parish councillor since November 2023. Chair of the Facilities Committee since June 2025.",
+    "why": "[[Why Brett is standing, in Brett's own words]]",
+    "done": [
+      "Proposed the free community goals at High Copse (Facilities Committee, 3 June 2026)",
+      "Seconded the offer of High Copse cricket to Shinfield Cricket Club (1 April 2026)",
+      "Chairs the committee behind the High Copse fence, the Manor Trail Park and the padel consultation"
+    ],
+    "next": "[[What Brett wants to get done by 2031, in Brett's own words]]"
   }
 ]

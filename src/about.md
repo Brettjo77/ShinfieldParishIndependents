@@ -24,7 +24,7 @@ cta: vote
 <h2 id="people-h">The people</h2>
 {% set peopleFull = true %}
 {% include "partials/people.njk" %}
-<p>More local people are joining. <a href="/stand-with-us/">Could it be you?</a></p>
+<p>More local people are joining. <a href="/stand-with-us/">Could it be you?</a> · <a href="/our-plan/">What we want to get done</a></p>
 </div>
 </section>
 
@@ -47,7 +47,7 @@ cta: vote
 <li class="card reveal"><svg class="ab-icon" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false"><path d="M6 40h36M10 40V24l14-10 14 10v16"/><path d="M24 14V6M20 9h8M20 40V30h8v10"/></svg><h3>Parish only</h3><p>We stand for Shinfield Parish Council. Not the borough. Not Parliament.</p></li>
 </ul>
 <p class="why-name reveal"><strong>Why the shared name?</strong> So you can find an independent on the ballot paper. {% if site.ecRegistered %}We have registered{% else %}We are registering{% endif %} with the Electoral Commission, which protects the name and lets our candidates share one emblem. That makes it easier for you to know who you are voting for.</p>
-<p class="ab-fair reveal">We are not against any party. Party candidates are local people too, and some do good work. Four seats have gone to a national party since December 2025. We want a balance, so no one party runs the parish. How you vote for the borough or for Parliament is your business.</p>
+<p class="ab-fair reveal">We are not against any party. Party candidates are local people too, and some do good work. We want a balance, so no one party runs the parish. How you vote for the borough or for Parliament is your business.</p>
 {% if not build.isProduction %}<p><mark class="placeholder">For Brett: you were asked to stand for a national party and said no. If you are happy to say so, a line such as "One of us was asked to stand for a national party. He said no, and started this instead." would go here. Saying the parties "have been told" to recruit needs something we can show, such as a letter or a public statement.</mark></p>{% endif %}
 </div>
 </section>
@@ -69,7 +69,7 @@ cta: vote
 <li><strong>Parish before party.</strong> Decisions made by residents, answering to residents.</li>
 <li><strong>Getting things done.</strong> With whoever else is elected.</li>
 <li><strong>Straight answers</strong> about what the parish council can do, and what it can only influence. <a href="/what-a-councillor-does/">What a parish councillor can do</a></li>
-<li><strong>A short manifesto.</strong> A few shared priorities, taken from what residents tell us. <a href="/have-your-say/">Have your say</a></li>
+<li><strong>A short plan.</strong> Five things we want to get done. <a href="/our-plan/">Read our plan</a></li>
 </ul>
 </div>
 </section>

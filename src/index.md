@@ -49,8 +49,7 @@ jsonld: true
 </div>
 <div class="why-card reveal">
 <h3>What is changing</h3>
-<p>National political parties are now standing for parish council seats. Four seats on Shinfield Parish Council have gone to the Conservatives since December 2025.</p>
-<p>We are not against that. They are local people too, and some do good work.</p>
+<p>National parties are now standing for parish council seats. We are not against that. They are local people too, and some do good work.</p>
 <p class="why-balance">We want a balance, so no one party runs the parish.</p>
 <div class="why-cando">
 <h4>Know what a parish councillor can do</h4>
@@ -103,9 +102,9 @@ jsonld: true
 <section class="section" aria-labelledby="who-h">
 <div class="wrap">
 <h2 id="who-h">Who we are</h2>
-<p>We are your neighbours. Some of us are already parish councillors, elected or chosen without a party.</p>
+<p>We are your neighbours. Some of us are already parish councillors.</p>
 {% include "partials/people.njk" %}
-<p><a href="/about/">More about us</a> · <a href="/about/#committees-h">Who does the committee work</a></p>
+<p class="btns"><a class="btn btn-secondary" href="/about/">Meet us properly</a> <a class="btn btn-secondary" href="/our-plan/">Our plan: five things we want to get done</a></p>
 </div>
 </section>
 
